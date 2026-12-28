@@ -1,0 +1,103 @@
+{
+  "title": "Ovulation: the event in the middle",
+  "short_title": "Ovulation",
+  "description": "What happens when an ovary releases an egg, when it happens, how it feels, and why it is hard to predict.",
+  "intro": "An egg about a tenth of a millimeter wide leaves the ovary. Everything before it has been preparation. Everything after it depends on what happens next.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "ovulation",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "What happens during ovulation",
+      "body": "By the middle of the cycle, one follicle has outgrown the others and reached roughly two centimeters across. The estrogen it produces has been high for about two days. The pituitary gland answers with a sudden surge of LH.[1, 2]\n\nWithin about a day and a half of the surge starting, the wall of the follicle thins and opens. The egg is released near the end of the fallopian tube, and the fimbriae draw it in.[1]"
+    },
+    {
+      "type": "definition",
+      "term": "Dominant follicle",
+      "meaning": "The one follicle, out of a group that started growing, that goes on to release its egg."
+    },
+    {
+      "type": "diagram",
+      "diagram": "ovary",
+      "caption": "**Inside the ovary across one cycle.** Illustrative. In reality the ovary contains follicles at many stages at once."
+    },
+    {
+      "type": "text",
+      "heading": "When it happens",
+      "body": "In a 28-day cycle, ovulation is often drawn on day 14. In real life it moves. In the large app study, the time before ovulation averaged 16.9 days but ranged widely.[3]"
+    },
+    {
+      "type": "diagram",
+      "diagram": "ovwindow",
+      "caption": "**Estrogen, then LH.** The rise in estrogen comes first. The LH surge follows and triggers release."
+    },
+    {
+      "type": "text",
+      "heading": "The fertile window",
+      "body": "An egg can be fertilized for up to about 24 hours. Sperm can survive for several days. Pregnancy is therefore possible over about six days: the five before ovulation and the day itself.[4]\n\nOne study found that on every day from day 6 to day 21, women had at least a 10% chance of being in their fertile window.[4] The authors concluded that its timing can be highly unpredictable, even in people with regular cycles."
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "body": "**Please do not use this site to avoid or plan pregnancy.** Counting days alone is unreliable. A health professional can explain the options, including fertility awareness methods taught properly."
+    },
+    {
+      "type": "text",
+      "heading": "How it can feel",
+      "body": "Many people notice nothing. Others notice:\n\n- Clear, wet, stretchy discharge, a little like raw egg white\n- A brief ache or twinge low on one side, sometimes called mittelschmerz\n- Light spotting\n- A small rise in resting temperature afterward\n\nNone of these is proof on its own. A temperature rise only confirms ovulation once it is over."
+    },
+    {
+      "type": "text",
+      "heading": "Cycles without ovulation",
+      "body": "It is possible to bleed without having ovulated. This is common in the first years after a first period and in the years before menopause.[5] It can also happen with [PMOS](health/pmos.html), thyroid conditions, low energy intake or significant stress.\n\nWithout ovulation there is no corpus luteum and little progesterone, so bleeding may be late, prolonged or heavy."
+    },
+    {
+      "type": "text",
+      "heading": "If no pregnancy begins",
+      "body": "The egg breaks down and is reabsorbed. The corpus luteum works for around two weeks, then fades. Progesterone drops, and the next period begins.[1, 6]"
+    }
+  ],
+  "takeaways": [
+    "A surge of LH, triggered by high estrogen, causes the egg to be released.",
+    "The fertile window is about six days, and its timing is hard to predict.",
+    "Some cycles have bleeding but no ovulation."
+  ],
+  "references": [
+    {
+      "text": "Reed BG, Carr BR. The normal menstrual cycle and the control of ovulation. Endotext, NCBI Bookshelf.",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK279054/"
+    },
+    {
+      "text": "Baerwald AR, Adams GP, Pierson RA. (2012). Ovarian antral folliculogenesis during the human menstrual cycle: a review. Human Reproduction Update, 18.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/22068695/"
+    },
+    {
+      "text": "Bull JR, et al. (2019). Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles. NPJ Digital Medicine, 2.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/31482137/"
+    },
+    {
+      "text": "Wilcox AJ, Dunson D, Baird DD. (2000). The timing of the “fertile window” in the menstrual cycle: day specific estimates from a prospective study. BMJ, 321.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/11082086/"
+    },
+    {
+      "text": "ACOG Committee Opinion No. 651 (2015). Menstruation in girls and adolescents: using the menstrual cycle as a vital sign. Obstetrics & Gynecology, 126.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/26595586/"
+    },
+    {
+      "text": "Jabbour HN, et al. (2006). Endocrine regulation of menstruation. Endocrine Reviews, 27.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/16160098/"
+    }
+  ],
+  "related": [
+    "learn/cycle-lab.html",
+    "explore/hormones.html",
+    "explore/menstruation.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "what happens during ovulation when do i ovulate fertile window egg release signs of ovulation discharge pregnant"
+}

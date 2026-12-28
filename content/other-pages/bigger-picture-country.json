@@ -1,0 +1,79 @@
+{
+  "name": "Country pages: shared words",
+  "file": "bigger-picture/country.html",
+  "description": "What is known, and not known, about menstrual health in one country.",
+  "card_title": "",
+  "card_text": "",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Heading",
+      "text": "Asked directly"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Asked directly”",
+      "text": "Answers from national surveys about people’s last period. The dark line on each bar marks the middle value among countries with data."
+    },
+    {
+      "id": "t3",
+      "where": "Heading",
+      "text": "The conditions around it"
+    },
+    {
+      "id": "t4",
+      "where": "Text, under “The conditions around it”",
+      "text": "Toilets, water and soap make managing a period easier or harder. These figures cover everyone, not only people who menstruate."
+    },
+    {
+      "id": "t5",
+      "where": "Heading",
+      "text": "Law and policy"
+    },
+    {
+      "id": "t6",
+      "where": "Heading",
+      "text": "What we do not know"
+    },
+    {
+      "id": "t7",
+      "where": "Heading",
+      "text": "In the same region"
+    },
+    {
+      "id": "t8",
+      "where": "Heading",
+      "text": "Sources and references"
+    },
+    {
+      "id": "t9",
+      "where": "List item, under “Sources and references”",
+      "text": "World Bank. Gender Statistics: menstrual health indicators (SG.MHG series), from WHO/UNICEF JMP. CC BY 4.0. [databank.worldbank.org/source/gender-statistics](https://databank.worldbank.org/source/gender-statistics)"
+    },
+    {
+      "id": "t10",
+      "where": "List item, under “Sources and references”",
+      "text": "UNICEF. Menstrual hygiene. [unicef.org/wash/menstrual-hygiene](https://www.unicef.org/wash/menstrual-hygiene)"
+    },
+    {
+      "id": "t11",
+      "where": "List item, under “Sources and references”",
+      "text": "WHO/UNICEF Joint Monitoring Programme (2025). Progress on household drinking water, sanitation and hygiene 2000–2024: special focus on inequalities. [data.unicef.org/resources/jmp-report-2025](https://data.unicef.org/resources/jmp-report-2025/)"
+    },
+    {
+      "id": "t12",
+      "where": "List item, under “Sources and references”",
+      "text": "WHO/UNICEF Joint Monitoring Programme (2024). Progress on drinking water, sanitation and hygiene in schools 2015–2023: special focus on menstrual health. [data.unicef.org/resources/jmp-wash-in-schools-2024](https://data.unicef.org/resources/jmp-wash-in-schools-2024/)"
+    },
+    {
+      "id": "t13",
+      "where": "List item, under “Sources and references”",
+      "text": "Natural Earth. Public-domain map data, 1:50m. [naturalearthdata.com](https://www.naturalearthdata.com/)"
+    },
+    {
+      "id": "t14",
+      "where": "Text, under “Sources and references”",
+      "text": "Data downloaded December 2026. World Bank data is used under a CC BY 4.0 license. If you know of better data for this country, we want to hear about it."
+    }
+  ]
+}

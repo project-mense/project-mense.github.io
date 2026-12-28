@@ -1,0 +1,99 @@
+{
+  "name": "Explore: section page",
+  "file": "explore/index.html",
+  "description": "The MENSE. library of the menstrual cycle: anatomy, hormones, ovulation, menstruation, first periods, products, symptoms and conditions.",
+  "card_title": "",
+  "card_text": "",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Explore"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Explore”",
+      "text": "A library of the cycle, written for people who were never given the full explanation. Read in any order."
+    },
+    {
+      "id": "t3",
+      "where": "Heading",
+      "text": "Follow one cycle from start to finish"
+    },
+    {
+      "id": "t4",
+      "where": "Card text, under “Follow one cycle from start to finish”",
+      "text": "The place"
+    },
+    {
+      "id": "t5",
+      "where": "Card text, under “Follow one cycle from start to finish”",
+      "text": "Where it all happens"
+    },
+    {
+      "id": "t6",
+      "where": "Card text, under “Follow one cycle from start to finish”",
+      "text": "The messages"
+    },
+    {
+      "id": "t7",
+      "where": "Card text, under “Follow one cycle from start to finish”",
+      "text": "Four hormones and a loop"
+    },
+    {
+      "id": "t8",
+      "where": "Card text, under “Follow one cycle from start to finish”",
+      "text": "The event"
+    },
+    {
+      "id": "t9",
+      "where": "Card text, under “Follow one cycle from start to finish”",
+      "text": "An egg is released"
+    },
+    {
+      "id": "t10",
+      "where": "Card text, under “Follow one cycle from start to finish”",
+      "text": "The period"
+    },
+    {
+      "id": "t11",
+      "where": "Card text, under “Follow one cycle from start to finish”",
+      "text": "A lining is shed"
+    },
+    {
+      "id": "t12",
+      "where": "Card text, under “Follow one cycle from start to finish”",
+      "text": "The whole"
+    },
+    {
+      "id": "t13",
+      "where": "Card text, under “Follow one cycle from start to finish”",
+      "text": "How it fits together"
+    },
+    {
+      "id": "t14",
+      "where": "Heading",
+      "text": "Living with a cycle"
+    },
+    {
+      "id": "t15",
+      "where": "Text, under “Living with a cycle”",
+      "text": "First periods, the products on the shelf, and what your body might be telling you."
+    },
+    {
+      "id": "t16",
+      "where": "Heading",
+      "text": "Would you rather see it move?"
+    },
+    {
+      "id": "t17",
+      "where": "Text, under “Would you rather see it move?”",
+      "text": "The Cycle Lab lets you turn through a whole cycle and watch the hormones, ovary and lining change together."
+    },
+    {
+      "id": "t18",
+      "where": "Link or button, under “Would you rather see it move?”",
+      "text": "Open the Cycle Lab"
+    }
+  ]
+}

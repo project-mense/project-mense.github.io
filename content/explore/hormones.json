@@ -1,0 +1,103 @@
+{
+  "title": "The hormones that run the cycle",
+  "short_title": "Hormones",
+  "description": "Estrogen, progesterone, FSH and LH explained: where they come from, what each does, and how they signal to one another.",
+  "intro": "Hormones are messages carried in blood. Four of them pass between brain and ovary all month, and each message changes the reply.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "hormones",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Brain to ovary, and back",
+      "body": "It starts in the hypothalamus, a small region of the brain that releases **GnRH** in pulses. GnRH tells the pituitary gland to release two hormones of its own, **FSH** and **LH**. These travel to the ovaries, which respond by growing follicles and making **estrogen** and **progesterone**. Those travel back to the brain and adjust the next signal.[1]"
+    },
+    {
+      "type": "definition",
+      "term": "Pituitary gland",
+      "meaning": "A gland about the size of a pea at the base of the brain."
+    },
+    {
+      "type": "diagram",
+      "diagram": "hormones",
+      "caption": "**The pattern in a 28-day example.** Heights are relative. In the blood these hormones are measured in different units."
+    },
+    {
+      "type": "text",
+      "heading": "Estrogen",
+      "body": "Estrogen comes mainly from the growing follicles. It rebuilds the uterine lining, thins cervical mucus as ovulation approaches, and acts far beyond the reproductive organs, including on bone, blood vessels, skin and brain.[1, 2]"
+    },
+    {
+      "type": "text",
+      "heading": "Progesterone",
+      "body": "Progesterone is mostly made after ovulation, by the corpus luteum. It stops the lining from growing further and prepares it instead. It also raises resting body temperature slightly, which is why some people chart their temperature to confirm that ovulation has happened.[1]\n\nWhen progesterone falls, the lining can no longer be held in place. The fall, not the presence, of this hormone starts a period.[3, 4]"
+    },
+    {
+      "type": "text",
+      "heading": "FSH and LH",
+      "body": "**Follicle-stimulating hormone** does what its name says. A small rise at the start of each cycle recruits a group of follicles. As they make estrogen, FSH drops again, and usually only the most responsive follicle carries on.[5]\n\n**Luteinizing hormone** stays low until estrogen has been high for around two days. Then it surges, and the surge triggers ovulation.[1]"
+    },
+    {
+      "type": "text",
+      "heading": "The switch in the middle",
+      "body": "For most of the cycle, estrogen holds FSH and LH down. This is negative feedback, like a thermostat turning off a heater. Just before ovulation the same hormone does the opposite and drives LH up. That brief period of positive feedback is the hinge of the whole cycle.[1]\n\nYou can walk through it one step at a time in the [Hormone Visualizer](learn/hormone-visualizer.html)."
+    },
+    {
+      "type": "text",
+      "heading": "What hormonal contraception does",
+      "body": "Combined pills, patches and rings supply steady hormones that usually prevent the LH surge, so no egg is released. The bleed during a hormone-free break is called a withdrawal bleed. It is not a period in the usual sense.\n\nHormonal IUDs work mostly inside the uterus and often make bleeding much lighter. Some people using them have no bleeding at all, which can be an expected effect of the method."
+    },
+    {
+      "type": "text",
+      "heading": "Hormones and mood",
+      "body": "It is common to feel different at different points of the cycle, and just as common not to. The evidence suggests that people with severe premenstrual symptoms do not usually have abnormal hormone levels. They seem to be more sensitive to normal changes.[6] That is a biological difference, not a flaw of character. Read more in [PMS and PMDD](health/pms.html)."
+    },
+    {
+      "type": "note",
+      "style": "uncertain",
+      "body": "Average curves hide a great deal. Two people with healthy cycles can have very different hormone levels, and one person’s levels differ from month to month. A single blood test is rarely the whole answer."
+    }
+  ],
+  "takeaways": [
+    "The brain and ovaries regulate each other through a loop of four main hormones.",
+    "High, sustained estrogen triggers the LH surge that causes ovulation.",
+    "A fall in progesterone starts a period."
+  ],
+  "references": [
+    {
+      "text": "Reed BG, Carr BR. The normal menstrual cycle and the control of ovulation. Endotext, NCBI Bookshelf.",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK279054/"
+    },
+    {
+      "text": "Thiyagarajan DK, Basit H, Jeanmonod R. Physiology, menstrual cycle. StatPearls, NCBI Bookshelf.",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK500020/"
+    },
+    {
+      "text": "Jabbour HN, et al. (2006). Endocrine regulation of menstruation. Endocrine Reviews, 27.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/16160098/"
+    },
+    {
+      "text": "Critchley HOD, et al. (2020). Menstruation: science and society. American Journal of Obstetrics and Gynecology, 223.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/32707266/"
+    },
+    {
+      "text": "Baerwald AR, Adams GP, Pierson RA. (2012). Ovarian antral folliculogenesis during the human menstrual cycle: a review. Human Reproduction Update, 18.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/22068695/"
+    },
+    {
+      "text": "Yonkers KA, O’Brien PMS, Eriksson E. (2008). Premenstrual syndrome. The Lancet, 371.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/18395582/"
+    }
+  ],
+  "related": [
+    "learn/hormone-visualizer.html",
+    "explore/ovulation.html",
+    "health/pms.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "estrogen progesterone fsh lh gnrh hormones levels feedback oestrogen contraception pill withdrawal bleed"
+}

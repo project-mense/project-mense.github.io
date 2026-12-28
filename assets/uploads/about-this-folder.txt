@@ -1,0 +1,1 @@
+Photos uploaded in the editor are kept in this folder.

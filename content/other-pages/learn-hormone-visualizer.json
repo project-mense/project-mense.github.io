@@ -1,0 +1,854 @@
+{
+  "name": "Learn: Hormone Visualizer",
+  "file": "learn/hormone-visualizer.html",
+  "description": "Turn estrogen, progesterone, FSH and LH on and off, scrub through the days, and follow the feedback loops that drive the menstrual cycle.",
+  "card_title": "Hormone Visualizer",
+  "card_text": "Isolate each hormone and follow the chain of cause and effect.",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Hormone Visualizer"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Hormone Visualizer”",
+      "text": "Four hormones, one conversation between brain and ovary. Follow the story step by step, or switch lines on and off and explore for yourself."
+    },
+    {
+      "id": "t3",
+      "where": "Caption, under “Hormone Visualizer”",
+      "text": "Illustrative curves. Each line is scaled to its own highest point, so heights cannot be compared between hormones."
+    },
+    {
+      "id": "t4",
+      "where": "Heading",
+      "text": "Meet the four"
+    },
+    {
+      "id": "t5",
+      "where": "Label, under “Meet the four”",
+      "text": "Estrogen"
+    },
+    {
+      "id": "t6",
+      "where": "Text, under “Meet the four”",
+      "text": "**Made mainly by growing follicles in the ovary.** Rebuilds the uterine lining after a period. When it stays high for about two days, it triggers the LH surge. It also acts on bone, skin, the brain and blood vessels."
+    },
+    {
+      "id": "t7",
+      "where": "Label, under “Meet the four”",
+      "text": "Progesterone"
+    },
+    {
+      "id": "t8",
+      "where": "Text, under “Meet the four”",
+      "text": "**Made by the corpus luteum after ovulation.** Stabilizes and matures the lining. It also nudges body temperature up slightly, by around 0.3 to 0.5 °C. When it falls, a period follows."
+    },
+    {
+      "id": "t9",
+      "where": "Label, under “Meet the four”",
+      "text": "FSH"
+    },
+    {
+      "id": "t10",
+      "where": "Text, under “Meet the four”",
+      "text": "**Released by the pituitary gland.** Prompts a group of follicles to start growing. It falls as estrogen rises, so usually only one follicle keeps going."
+    },
+    {
+      "id": "t11",
+      "where": "Label, under “Meet the four”",
+      "text": "LH"
+    },
+    {
+      "id": "t12",
+      "where": "Text, under “Meet the four”",
+      "text": "**Released by the pituitary gland.** Low for most of the cycle, then surges. The surge makes the leading follicle finish maturing and open. Home ovulation tests look for it."
+    },
+    {
+      "id": "t13",
+      "where": "Text, under “Meet the four”",
+      "text": "See the chart as a table"
+    },
+    {
+      "id": "t14",
+      "where": "Table title, under “Meet the four”",
+      "text": "Relative level by day in a 28-day example (illustrative, each hormone’s own peak is 100)"
+    },
+    {
+      "id": "t15",
+      "where": "Table heading, under “Meet the four”",
+      "text": "Day"
+    },
+    {
+      "id": "t16",
+      "where": "Table heading, under “Meet the four”",
+      "text": "Estrogen"
+    },
+    {
+      "id": "t17",
+      "where": "Table heading, under “Meet the four”",
+      "text": "Progesterone"
+    },
+    {
+      "id": "t18",
+      "where": "Table heading, under “Meet the four”",
+      "text": "FSH"
+    },
+    {
+      "id": "t19",
+      "where": "Table heading, under “Meet the four”",
+      "text": "LH"
+    },
+    {
+      "id": "t20",
+      "where": "Table heading, under “Meet the four”",
+      "text": "1"
+    },
+    {
+      "id": "t21",
+      "where": "Table cell, under “Meet the four”",
+      "text": "9"
+    },
+    {
+      "id": "t22",
+      "where": "Table cell, under “Meet the four”",
+      "text": "4"
+    },
+    {
+      "id": "t23",
+      "where": "Table cell, under “Meet the four”",
+      "text": "59"
+    },
+    {
+      "id": "t24",
+      "where": "Table cell, under “Meet the four”",
+      "text": "12"
+    },
+    {
+      "id": "t25",
+      "where": "Table heading, under “Meet the four”",
+      "text": "2"
+    },
+    {
+      "id": "t26",
+      "where": "Table cell, under “Meet the four”",
+      "text": "9"
+    },
+    {
+      "id": "t27",
+      "where": "Table cell, under “Meet the four”",
+      "text": "4"
+    },
+    {
+      "id": "t28",
+      "where": "Table cell, under “Meet the four”",
+      "text": "64"
+    },
+    {
+      "id": "t29",
+      "where": "Table cell, under “Meet the four”",
+      "text": "12"
+    },
+    {
+      "id": "t30",
+      "where": "Table heading, under “Meet the four”",
+      "text": "3"
+    },
+    {
+      "id": "t31",
+      "where": "Table cell, under “Meet the four”",
+      "text": "9"
+    },
+    {
+      "id": "t32",
+      "where": "Table cell, under “Meet the four”",
+      "text": "4"
+    },
+    {
+      "id": "t33",
+      "where": "Table cell, under “Meet the four”",
+      "text": "66"
+    },
+    {
+      "id": "t34",
+      "where": "Table cell, under “Meet the four”",
+      "text": "13"
+    },
+    {
+      "id": "t35",
+      "where": "Table heading, under “Meet the four”",
+      "text": "4"
+    },
+    {
+      "id": "t36",
+      "where": "Table cell, under “Meet the four”",
+      "text": "10"
+    },
+    {
+      "id": "t37",
+      "where": "Table cell, under “Meet the four”",
+      "text": "4"
+    },
+    {
+      "id": "t38",
+      "where": "Table cell, under “Meet the four”",
+      "text": "65"
+    },
+    {
+      "id": "t39",
+      "where": "Table cell, under “Meet the four”",
+      "text": "13"
+    },
+    {
+      "id": "t40",
+      "where": "Table heading, under “Meet the four”",
+      "text": "5"
+    },
+    {
+      "id": "t41",
+      "where": "Table cell, under “Meet the four”",
+      "text": "12"
+    },
+    {
+      "id": "t42",
+      "where": "Table cell, under “Meet the four”",
+      "text": "4"
+    },
+    {
+      "id": "t43",
+      "where": "Table cell, under “Meet the four”",
+      "text": "61"
+    },
+    {
+      "id": "t44",
+      "where": "Table cell, under “Meet the four”",
+      "text": "14"
+    },
+    {
+      "id": "t45",
+      "where": "Table heading, under “Meet the four”",
+      "text": "6"
+    },
+    {
+      "id": "t46",
+      "where": "Table cell, under “Meet the four”",
+      "text": "15"
+    },
+    {
+      "id": "t47",
+      "where": "Table cell, under “Meet the four”",
+      "text": "4"
+    },
+    {
+      "id": "t48",
+      "where": "Table cell, under “Meet the four”",
+      "text": "57"
+    },
+    {
+      "id": "t49",
+      "where": "Table cell, under “Meet the four”",
+      "text": "14"
+    },
+    {
+      "id": "t50",
+      "where": "Table heading, under “Meet the four”",
+      "text": "7"
+    },
+    {
+      "id": "t51",
+      "where": "Table cell, under “Meet the four”",
+      "text": "22"
+    },
+    {
+      "id": "t52",
+      "where": "Table cell, under “Meet the four”",
+      "text": "4"
+    },
+    {
+      "id": "t53",
+      "where": "Table cell, under “Meet the four”",
+      "text": "51"
+    },
+    {
+      "id": "t54",
+      "where": "Table cell, under “Meet the four”",
+      "text": "15"
+    },
+    {
+      "id": "t55",
+      "where": "Table heading, under “Meet the four”",
+      "text": "8"
+    },
+    {
+      "id": "t56",
+      "where": "Table cell, under “Meet the four”",
+      "text": "34"
+    },
+    {
+      "id": "t57",
+      "where": "Table cell, under “Meet the four”",
+      "text": "4"
+    },
+    {
+      "id": "t58",
+      "where": "Table cell, under “Meet the four”",
+      "text": "47"
+    },
+    {
+      "id": "t59",
+      "where": "Table cell, under “Meet the four”",
+      "text": "15"
+    },
+    {
+      "id": "t60",
+      "where": "Table heading, under “Meet the four”",
+      "text": "9"
+    },
+    {
+      "id": "t61",
+      "where": "Table cell, under “Meet the four”",
+      "text": "50"
+    },
+    {
+      "id": "t62",
+      "where": "Table cell, under “Meet the four”",
+      "text": "4"
+    },
+    {
+      "id": "t63",
+      "where": "Table cell, under “Meet the four”",
+      "text": "43"
+    },
+    {
+      "id": "t64",
+      "where": "Table cell, under “Meet the four”",
+      "text": "15"
+    },
+    {
+      "id": "t65",
+      "where": "Table heading, under “Meet the four”",
+      "text": "10"
+    },
+    {
+      "id": "t66",
+      "where": "Table cell, under “Meet the four”",
+      "text": "68"
+    },
+    {
+      "id": "t67",
+      "where": "Table cell, under “Meet the four”",
+      "text": "5"
+    },
+    {
+      "id": "t68",
+      "where": "Table cell, under “Meet the four”",
+      "text": "41"
+    },
+    {
+      "id": "t69",
+      "where": "Table cell, under “Meet the four”",
+      "text": "14"
+    },
+    {
+      "id": "t70",
+      "where": "Table heading, under “Meet the four”",
+      "text": "11"
+    },
+    {
+      "id": "t71",
+      "where": "Table cell, under “Meet the four”",
+      "text": "85"
+    },
+    {
+      "id": "t72",
+      "where": "Table cell, under “Meet the four”",
+      "text": "5"
+    },
+    {
+      "id": "t73",
+      "where": "Table cell, under “Meet the four”",
+      "text": "40"
+    },
+    {
+      "id": "t74",
+      "where": "Table cell, under “Meet the four”",
+      "text": "14"
+    },
+    {
+      "id": "t75",
+      "where": "Table heading, under “Meet the four”",
+      "text": "12"
+    },
+    {
+      "id": "t76",
+      "where": "Table cell, under “Meet the four”",
+      "text": "97"
+    },
+    {
+      "id": "t77",
+      "where": "Table cell, under “Meet the four”",
+      "text": "5"
+    },
+    {
+      "id": "t78",
+      "where": "Table cell, under “Meet the four”",
+      "text": "55"
+    },
+    {
+      "id": "t79",
+      "where": "Table cell, under “Meet the four”",
+      "text": "30"
+    },
+    {
+      "id": "t80",
+      "where": "Table heading, under “Meet the four”",
+      "text": "13"
+    },
+    {
+      "id": "t81",
+      "where": "Table cell, under “Meet the four”",
+      "text": "95"
+    },
+    {
+      "id": "t82",
+      "where": "Table cell, under “Meet the four”",
+      "text": "6"
+    },
+    {
+      "id": "t83",
+      "where": "Table cell, under “Meet the four”",
+      "text": "96"
+    },
+    {
+      "id": "t84",
+      "where": "Table cell, under “Meet the four”",
+      "text": "94"
+    },
+    {
+      "id": "t85",
+      "where": "Table heading, under “Meet the four”",
+      "text": "14"
+    },
+    {
+      "id": "t86",
+      "where": "Table cell, under “Meet the four”",
+      "text": "53"
+    },
+    {
+      "id": "t87",
+      "where": "Table cell, under “Meet the four”",
+      "text": "9"
+    },
+    {
+      "id": "t88",
+      "where": "Table cell, under “Meet the four”",
+      "text": "84"
+    },
+    {
+      "id": "t89",
+      "where": "Table cell, under “Meet the four”",
+      "text": "75"
+    },
+    {
+      "id": "t90",
+      "where": "Table heading, under “Meet the four”",
+      "text": "15"
+    },
+    {
+      "id": "t91",
+      "where": "Table cell, under “Meet the four”",
+      "text": "28"
+    },
+    {
+      "id": "t92",
+      "where": "Table cell, under “Meet the four”",
+      "text": "14"
+    },
+    {
+      "id": "t93",
+      "where": "Table cell, under “Meet the four”",
+      "text": "46"
+    },
+    {
+      "id": "t94",
+      "where": "Table cell, under “Meet the four”",
+      "text": "23"
+    },
+    {
+      "id": "t95",
+      "where": "Table heading, under “Meet the four”",
+      "text": "16"
+    },
+    {
+      "id": "t96",
+      "where": "Table cell, under “Meet the four”",
+      "text": "29"
+    },
+    {
+      "id": "t97",
+      "where": "Table cell, under “Meet the four”",
+      "text": "23"
+    },
+    {
+      "id": "t98",
+      "where": "Table cell, under “Meet the four”",
+      "text": "31"
+    },
+    {
+      "id": "t99",
+      "where": "Table cell, under “Meet the four”",
+      "text": "11"
+    },
+    {
+      "id": "t100",
+      "where": "Table heading, under “Meet the four”",
+      "text": "17"
+    },
+    {
+      "id": "t101",
+      "where": "Table cell, under “Meet the four”",
+      "text": "37"
+    },
+    {
+      "id": "t102",
+      "where": "Table cell, under “Meet the four”",
+      "text": "37"
+    },
+    {
+      "id": "t103",
+      "where": "Table cell, under “Meet the four”",
+      "text": "27"
+    },
+    {
+      "id": "t104",
+      "where": "Table cell, under “Meet the four”",
+      "text": "10"
+    },
+    {
+      "id": "t105",
+      "where": "Table heading, under “Meet the four”",
+      "text": "18"
+    },
+    {
+      "id": "t106",
+      "where": "Table cell, under “Meet the four”",
+      "text": "45"
+    },
+    {
+      "id": "t107",
+      "where": "Table cell, under “Meet the four”",
+      "text": "55"
+    },
+    {
+      "id": "t108",
+      "where": "Table cell, under “Meet the four”",
+      "text": "24"
+    },
+    {
+      "id": "t109",
+      "where": "Table cell, under “Meet the four”",
+      "text": "10"
+    },
+    {
+      "id": "t110",
+      "where": "Table heading, under “Meet the four”",
+      "text": "19"
+    },
+    {
+      "id": "t111",
+      "where": "Table cell, under “Meet the four”",
+      "text": "53"
+    },
+    {
+      "id": "t112",
+      "where": "Table cell, under “Meet the four”",
+      "text": "74"
+    },
+    {
+      "id": "t113",
+      "where": "Table cell, under “Meet the four”",
+      "text": "22"
+    },
+    {
+      "id": "t114",
+      "where": "Table cell, under “Meet the four”",
+      "text": "10"
+    },
+    {
+      "id": "t115",
+      "where": "Table heading, under “Meet the four”",
+      "text": "20"
+    },
+    {
+      "id": "t116",
+      "where": "Table cell, under “Meet the four”",
+      "text": "58"
+    },
+    {
+      "id": "t117",
+      "where": "Table cell, under “Meet the four”",
+      "text": "90"
+    },
+    {
+      "id": "t118",
+      "where": "Table cell, under “Meet the four”",
+      "text": "20"
+    },
+    {
+      "id": "t119",
+      "where": "Table cell, under “Meet the four”",
+      "text": "10"
+    },
+    {
+      "id": "t120",
+      "where": "Table heading, under “Meet the four”",
+      "text": "21"
+    },
+    {
+      "id": "t121",
+      "where": "Table cell, under “Meet the four”",
+      "text": "60"
+    },
+    {
+      "id": "t122",
+      "where": "Table cell, under “Meet the four”",
+      "text": "99"
+    },
+    {
+      "id": "t123",
+      "where": "Table cell, under “Meet the four”",
+      "text": "19"
+    },
+    {
+      "id": "t124",
+      "where": "Table cell, under “Meet the four”",
+      "text": "10"
+    },
+    {
+      "id": "t125",
+      "where": "Table heading, under “Meet the four”",
+      "text": "22"
+    },
+    {
+      "id": "t126",
+      "where": "Table cell, under “Meet the four”",
+      "text": "58"
+    },
+    {
+      "id": "t127",
+      "where": "Table cell, under “Meet the four”",
+      "text": "98"
+    },
+    {
+      "id": "t128",
+      "where": "Table cell, under “Meet the four”",
+      "text": "20"
+    },
+    {
+      "id": "t129",
+      "where": "Table cell, under “Meet the four”",
+      "text": "10"
+    },
+    {
+      "id": "t130",
+      "where": "Table heading, under “Meet the four”",
+      "text": "23"
+    },
+    {
+      "id": "t131",
+      "where": "Table cell, under “Meet the four”",
+      "text": "50"
+    },
+    {
+      "id": "t132",
+      "where": "Table cell, under “Meet the four”",
+      "text": "85"
+    },
+    {
+      "id": "t133",
+      "where": "Table cell, under “Meet the four”",
+      "text": "23"
+    },
+    {
+      "id": "t134",
+      "where": "Table cell, under “Meet the four”",
+      "text": "10"
+    },
+    {
+      "id": "t135",
+      "where": "Table heading, under “Meet the four”",
+      "text": "24"
+    },
+    {
+      "id": "t136",
+      "where": "Table cell, under “Meet the four”",
+      "text": "40"
+    },
+    {
+      "id": "t137",
+      "where": "Table cell, under “Meet the four”",
+      "text": "65"
+    },
+    {
+      "id": "t138",
+      "where": "Table cell, under “Meet the four”",
+      "text": "26"
+    },
+    {
+      "id": "t139",
+      "where": "Table cell, under “Meet the four”",
+      "text": "10"
+    },
+    {
+      "id": "t140",
+      "where": "Table heading, under “Meet the four”",
+      "text": "25"
+    },
+    {
+      "id": "t141",
+      "where": "Table cell, under “Meet the four”",
+      "text": "30"
+    },
+    {
+      "id": "t142",
+      "where": "Table cell, under “Meet the four”",
+      "text": "44"
+    },
+    {
+      "id": "t143",
+      "where": "Table cell, under “Meet the four”",
+      "text": "31"
+    },
+    {
+      "id": "t144",
+      "where": "Table cell, under “Meet the four”",
+      "text": "10"
+    },
+    {
+      "id": "t145",
+      "where": "Table heading, under “Meet the four”",
+      "text": "26"
+    },
+    {
+      "id": "t146",
+      "where": "Table cell, under “Meet the four”",
+      "text": "22"
+    },
+    {
+      "id": "t147",
+      "where": "Table cell, under “Meet the four”",
+      "text": "27"
+    },
+    {
+      "id": "t148",
+      "where": "Table cell, under “Meet the four”",
+      "text": "37"
+    },
+    {
+      "id": "t149",
+      "where": "Table cell, under “Meet the four”",
+      "text": "10"
+    },
+    {
+      "id": "t150",
+      "where": "Table heading, under “Meet the four”",
+      "text": "27"
+    },
+    {
+      "id": "t151",
+      "where": "Table cell, under “Meet the four”",
+      "text": "16"
+    },
+    {
+      "id": "t152",
+      "where": "Table cell, under “Meet the four”",
+      "text": "16"
+    },
+    {
+      "id": "t153",
+      "where": "Table cell, under “Meet the four”",
+      "text": "45"
+    },
+    {
+      "id": "t154",
+      "where": "Table cell, under “Meet the four”",
+      "text": "10"
+    },
+    {
+      "id": "t155",
+      "where": "Table heading, under “Meet the four”",
+      "text": "28"
+    },
+    {
+      "id": "t156",
+      "where": "Table cell, under “Meet the four”",
+      "text": "12"
+    },
+    {
+      "id": "t157",
+      "where": "Table cell, under “Meet the four”",
+      "text": "9"
+    },
+    {
+      "id": "t158",
+      "where": "Table cell, under “Meet the four”",
+      "text": "51"
+    },
+    {
+      "id": "t159",
+      "where": "Table cell, under “Meet the four”",
+      "text": "10"
+    },
+    {
+      "id": "t160",
+      "where": "Heading",
+      "text": "Sources and references"
+    },
+    {
+      "id": "t161",
+      "where": "List item, under “Sources and references”",
+      "text": "Reed BG, Carr BR. The normal menstrual cycle and the control of ovulation. Endotext, NCBI Bookshelf. [ncbi.nlm.nih.gov/books/NBK279054](https://www.ncbi.nlm.nih.gov/books/NBK279054/)"
+    },
+    {
+      "id": "t162",
+      "where": "List item, under “Sources and references”",
+      "text": "Thiyagarajan DK, Basit H, Jeanmonod R. Physiology, menstrual cycle. StatPearls, NCBI Bookshelf. [ncbi.nlm.nih.gov/books/NBK500020](https://www.ncbi.nlm.nih.gov/books/NBK500020/)"
+    },
+    {
+      "id": "t163",
+      "where": "List item, under “Sources and references”",
+      "text": "Jabbour HN, et al. (2006). Endocrine regulation of menstruation. Endocrine Reviews, 27. [pubmed.ncbi.nlm.nih.gov/16160098](https://pubmed.ncbi.nlm.nih.gov/16160098/)"
+    },
+    {
+      "id": "t164",
+      "where": "List item, under “Sources and references”",
+      "text": "Baerwald AR, Adams GP, Pierson RA. (2012). Ovarian antral folliculogenesis during the human menstrual cycle: a review. Human Reproduction Update, 18. [pubmed.ncbi.nlm.nih.gov/22068695](https://pubmed.ncbi.nlm.nih.gov/22068695/)"
+    },
+    {
+      "id": "t165",
+      "where": "Text, under “Sources and references”",
+      "text": "**Medical disclaimer.** MENSE. provides general education. It is not a medical provider, and nothing here replaces advice from a qualified health professional."
+    },
+    {
+      "id": "t166",
+      "where": "Heading",
+      "text": "Keep exploring"
+    },
+    {
+      "id": "t167",
+      "where": "Card text, under “Keep exploring”",
+      "text": "The Cycle Lab"
+    },
+    {
+      "id": "t168",
+      "where": "Card text, under “Keep exploring”",
+      "text": "Turn a dial through the cycle and see hormones, ovary and lining move together."
+    },
+    {
+      "id": "t169",
+      "where": "Card text, under “Keep exploring”",
+      "text": "Open"
+    }
+  ]
+}

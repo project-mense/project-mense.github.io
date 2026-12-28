@@ -1,0 +1,85 @@
+{
+  "title": "Heavy menstrual bleeding",
+  "short_title": "Heavy bleeding",
+  "description": "How to recognize heavy periods, what causes them, the link with iron deficiency, and the treatments available.",
+  "intro": "You do not need to measure it in milliliters. If bleeding is running your life, it is heavy.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "heavy-bleeding",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "How to tell",
+      "body": "Heavy menstrual bleeding is now defined by its effect: bleeding that interferes with your physical, social, emotional or material quality of life.[1] Signs include:\n\n- Changing a pad or tampon every one to two hours\n- Using two products at once\n- Getting up at night to change\n- Bleeding for more than seven days\n- Passing clots larger than about 2.5 centimeters (one inch)\n- Bleeding through to clothes or bedding\n- Avoiding exercise, travel or work because of your period\n- Feeling tired or short of breath often[2, 3]\n\nUp to a third of people who menstruate are affected.[4] Many never mention it, because nobody told them it was unusual."
+    },
+    {
+      "type": "text",
+      "heading": "Why products can mislead",
+      "body": "Clinicians often ask how many pads or tampons you use. Capacity varies widely between products, and few have been tested with blood.[4] If you use a cup, disc or period underwear, describe what you see: how often you empty it, how full it is, whether you leak."
+    },
+    {
+      "type": "text",
+      "heading": "Common causes",
+      "body": "- Fibroids, polyps or adenomyosis\n- Cycles without ovulation, common in the teens and before menopause\n- Bleeding disorders such as von Willebrand disease\n- Thyroid conditions\n- A copper IUD, or medicines such as blood thinners\n- Less often, cancer of the uterus, mostly after menopause[3]\n\nSometimes no cause is found. Treatment can still help."
+    },
+    {
+      "type": "text",
+      "heading": "The iron connection",
+      "body": "Losing a lot of blood each month can drain iron stores faster than food can replace them. Low iron can cause tiredness, breathlessness, pale skin, poor concentration and restless legs."
+    },
+    {
+      "type": "definition",
+      "term": "Ferritin",
+      "meaning": "A protein that stores iron. A ferritin blood test can show low iron before anemia develops."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "ACOG advises checking for anemia, including ferritin, in teenagers with heavy bleeding.[1] If you have heavy periods and are always tired, it is reasonable to ask for these tests."
+    },
+    {
+      "type": "text",
+      "heading": "What can be done",
+      "body": "**Tranexamic acid** helps blood clot and is taken only during the period. **Anti-inflammatory medicines** can reduce flow as well as pain. **Hormonal methods**, especially the hormonal IUD, can make bleeding much lighter. **Iron** treats the deficiency. **Procedures** can remove fibroids or polyps, or treat the lining. The right choice depends on the cause, your health and whether you want to be pregnant in the future.[3, 2]"
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "body": "**Get urgent help** if you soak through a pad or tampon every hour for several hours, feel faint or dizzy, have a racing heart, or could be pregnant and are bleeding."
+    }
+  ],
+  "takeaways": [
+    "Bleeding is heavy if it interferes with your life.",
+    "Ask about iron, including ferritin, if you are often tired.",
+    "There are several effective treatments, even when no cause is found."
+  ],
+  "references": [
+    {
+      "text": "ACOG Committee Opinion No. 785 (2019). Screening and management of bleeding disorders in adolescents with heavy menstrual bleeding. Obstetrics & Gynecology, 134.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/31441825/"
+    },
+    {
+      "text": "NHS. Heavy periods.",
+      "link": "https://www.nhs.uk/conditions/heavy-periods/"
+    },
+    {
+      "text": "American College of Obstetricians and Gynecologists. Heavy menstrual bleeding.",
+      "link": "https://www.acog.org/womens-health/faqs/heavy-menstrual-bleeding"
+    },
+    {
+      "text": "DeLoughery E, et al. (2024). Red blood cell capacity of modern menstrual products: considerations for assessing heavy menstrual bleeding. BMJ Sexual & Reproductive Health, 50.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/37550075/"
+    }
+  ],
+  "related": [
+    "explore/conditions.html",
+    "explore/products.html",
+    "health/seeking-care.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "heavy periods heavy bleeding menorrhagia clots flooding iron deficiency anemia tired how much is too much"
+}

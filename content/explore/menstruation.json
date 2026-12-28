@@ -1,0 +1,102 @@
+{
+  "title": "What a period actually is",
+  "short_title": "Menstruation",
+  "description": "Menstrual fluid is not just blood, and it is not waste. How the uterine lining builds, sheds and heals.",
+  "intro": "It is not waste, not a toxin, and not only blood. It is the upper layer of a tissue that rebuilds itself every cycle.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "menstruation",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The lining",
+      "body": "Throughout the cycle, the uterus grows a layer of tissue rich in glands and blood vessels. It is a preparation for pregnancy. If no pregnancy begins, that layer is not needed, and the body lets it go.[1, 2]"
+    },
+    {
+      "type": "definition",
+      "term": "Endometrium",
+      "meaning": "The lining of the uterus. Its upper layer grows and sheds. Its deep layer remains."
+    },
+    {
+      "type": "diagram",
+      "diagram": "lining",
+      "caption": "**Three points in one cycle.** Thickness is approximate and varies between people."
+    },
+    {
+      "type": "text",
+      "heading": "Why it starts",
+      "body": "The trigger is a withdrawal. When the corpus luteum fades, progesterone and estrogen drop. The lining responds with a burst of local inflammation. Blood vessels tighten, the upper layer breaks down, and prostaglandins make the muscle wall contract.[3, 2]\n\nRepair starts almost straight away. Parts of the surface are healing while others are still shedding, and the whole process finishes without a scar.[2]"
+    },
+    {
+      "type": "text",
+      "heading": "What is in menstrual fluid",
+      "body": "In a study of 28 women, blood made up an average of 36% of menstrual fluid, though it ranged from under 2% to over 80%. Most of the remainder appeared to be fluid from the lining itself.[4]\n\nIt is not dirty. It is no more a toxin than blood from a cut finger. The idea that it is poisonous has [a strange history of its own](stories/menotoxin.html)."
+    },
+    {
+      "type": "text",
+      "heading": "Color, clots and amount",
+      "body": "**Color** changes with time and flow. Bright red usually means fresh and quick. Brown usually means slower and older. Both are ordinary.\n\n**Small clots** are common on heavier days. Clots larger than about 2.5 centimeters (one inch) are worth mentioning to a health professional.[5]\n\n**Amount** is hard to judge by eye. It is more useful to notice how often you need to change and whether bleeding limits your life. Changing a pad or tampon every one to two hours, or bleeding for more than seven days, counts as heavy.[5] See [heavy menstrual bleeding](health/heavy-bleeding.html)."
+    },
+    {
+      "type": "text",
+      "heading": "How long it lasts",
+      "body": "Between 2 and 7 days is common.[6] For adults, up to 8 days is within the range international guidance describes as normal.[7]"
+    },
+    {
+      "type": "text",
+      "heading": "Why humans menstruate at all",
+      "body": "Few mammals do. Humans, some other primates, some bats, the elephant shrew and the spiny mouse are the known exceptions.[2] In these species the lining begins to transform itself every cycle, without waiting for an embryo. When none arrives, the changed tissue has to be shed."
+    },
+    {
+      "type": "note",
+      "style": "uncertain",
+      "body": "Scientists still debate why this evolved. Menstrual fluid itself is also under-studied. Researchers are investigating whether it could help detect conditions such as endometriosis, but no such test is part of routine care yet."
+    }
+  ],
+  "takeaways": [
+    "A period is the upper layer of the uterine lining being shed.",
+    "Blood averaged about a third of menstrual fluid in one small study.",
+    "The lining repairs itself each cycle without scarring."
+  ],
+  "references": [
+    {
+      "text": "Thiyagarajan DK, Basit H, Jeanmonod R. Physiology, menstrual cycle. StatPearls, NCBI Bookshelf.",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK500020/"
+    },
+    {
+      "text": "Critchley HOD, et al. (2020). Menstruation: science and society. American Journal of Obstetrics and Gynecology, 223.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/32707266/"
+    },
+    {
+      "text": "Jabbour HN, et al. (2006). Endocrine regulation of menstruation. Endocrine Reviews, 27.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/16160098/"
+    },
+    {
+      "text": "Fraser IS, et al. (1985). Blood and total fluid content of menstrual discharge. Obstetrics & Gynecology, 65.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/3969232/"
+    },
+    {
+      "text": "NHS. Heavy periods.",
+      "link": "https://www.nhs.uk/conditions/heavy-periods/"
+    },
+    {
+      "text": "American College of Obstetricians and Gynecologists. Your first period.",
+      "link": "https://www.acog.org/womens-health/faqs/your-first-period"
+    },
+    {
+      "text": "Munro MG, et al. (2018). The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes. International Journal of Gynecology & Obstetrics, 143.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/30198563/"
+    }
+  ],
+  "related": [
+    "health/heavy-bleeding.html",
+    "explore/products.html",
+    "stories/menotoxin.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "menstruation period blood what is a period color clots how much blood uterine lining endometrium why do we have periods"
+}

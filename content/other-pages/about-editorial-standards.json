@@ -1,0 +1,164 @@
+{
+  "name": "About: Editorial standards",
+  "file": "about/editorial-standards.html",
+  "description": "How MENSE. chooses sources, writes about evidence, corrects mistakes and handles medical review.",
+  "card_title": "",
+  "card_text": "",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Editorial standards"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Editorial standards”",
+      "text": "What you can expect from us, and how to tell when we fall short."
+    },
+    {
+      "id": "t3",
+      "where": "Heading",
+      "text": "How we choose sources"
+    },
+    {
+      "id": "t4",
+      "where": "Text, under “How we choose sources”",
+      "text": "We look for sources in this order:"
+    },
+    {
+      "id": "t5",
+      "where": "List item, under “How we choose sources”",
+      "text": "Official guidance and data from bodies such as the World Health Organization, UNICEF, the NHS and the American College of Obstetricians and Gynecologists"
+    },
+    {
+      "id": "t6",
+      "where": "List item, under “How we choose sources”",
+      "text": "Systematic reviews and clinical guidelines"
+    },
+    {
+      "id": "t7",
+      "where": "List item, under “How we choose sources”",
+      "text": "Individual peer-reviewed studies, described as single studies"
+    },
+    {
+      "id": "t8",
+      "where": "List item, under “How we choose sources”",
+      "text": "Established news organizations, museums and archives, for history and policy"
+    },
+    {
+      "id": "t9",
+      "where": "Text, under “How we choose sources”",
+      "text": "We do not use product marketing as evidence. Every article ends with a numbered list, and every important claim should lead back to it."
+    },
+    {
+      "id": "t10",
+      "where": "Heading",
+      "text": "How we describe evidence"
+    },
+    {
+      "id": "t11",
+      "where": "List item, under “How we describe evidence”",
+      "text": "We separate what is well established from what is new or disputed. Look for notes headed “What is still uncertain”."
+    },
+    {
+      "id": "t12",
+      "where": "List item, under “How we describe evidence”",
+      "text": "We give the size and setting of a study when it matters."
+    },
+    {
+      "id": "t13",
+      "where": "List item, under “How we describe evidence”",
+      "text": "We do not turn a link between two things into a cause."
+    },
+    {
+      "id": "t14",
+      "where": "List item, under “How we describe evidence”",
+      "text": "If numbers conflict, we say so."
+    },
+    {
+      "id": "t15",
+      "where": "List item, under “How we describe evidence”",
+      "text": "If we cannot find an answer, we say that too."
+    },
+    {
+      "id": "t16",
+      "where": "Heading",
+      "text": "Medical review policy"
+    },
+    {
+      "id": "t17",
+      "where": "Text, under “Medical review policy”",
+      "text": "**No page on this site has been medically reviewed yet.** The articles were researched and written from published sources. They have not been checked by a clinician. We show this at the top of every health article, because you deserve to know."
+    },
+    {
+      "id": "t18",
+      "where": "Text, under “Medical review policy”",
+      "text": "When a qualified professional reviews a page, we will add their name, their qualifications and the date, with their permission. We will not use words such as “medically approved” before then. Our aim is to have the Health pages reviewed first."
+    },
+    {
+      "id": "t19",
+      "where": "Text, under “Medical review policy”",
+      "text": "Until a page carries a reviewer’s name, treat it as careful student research: useful for learning, and a good starting point for a conversation with a professional."
+    },
+    {
+      "id": "t20",
+      "where": "Heading",
+      "text": "Language"
+    },
+    {
+      "id": "t21",
+      "where": "Text, under “Language”",
+      "text": "We write “people who menstruate” when we mean everyone who does. We write “women” or “girls” when a study, law or dataset refers to them. We explain medical terms the first time they appear."
+    },
+    {
+      "id": "t22",
+      "where": "Heading",
+      "text": "Images and diagrams"
+    },
+    {
+      "id": "t23",
+      "where": "Text, under “Images and diagrams”",
+      "text": "Our diagrams are original drawings, simplified for teaching. Hormone curves are illustrative, not measured data. We say so wherever they appear."
+    },
+    {
+      "id": "t24",
+      "where": "Heading",
+      "text": "Stories"
+    },
+    {
+      "id": "t25",
+      "where": "Text, under “Stories”",
+      "text": "We do not invent quotes, testimonials or people. Personal stories will be published only with informed consent."
+    },
+    {
+      "id": "t26",
+      "where": "Heading",
+      "text": "Corrections"
+    },
+    {
+      "id": "t27",
+      "where": "Text, under “Corrections”",
+      "text": "If we get something wrong, we will fix it, note the change on the page if it affects the meaning, and update the date. [Contact page](about/contact.html)."
+    },
+    {
+      "id": "t28",
+      "where": "Heading",
+      "text": "Independence"
+    },
+    {
+      "id": "t29",
+      "where": "Text, under “Independence”",
+      "text": "MENSE. has no advertisers, sponsors or commercial partners. Naming a product, organization or law is not an endorsement."
+    },
+    {
+      "id": "t30",
+      "where": "Heading",
+      "text": "How this site was made"
+    },
+    {
+      "id": "t31",
+      "where": "Text, under “How this site was made”",
+      "text": "The site was built with the help of an AI assistant, which was used for research, drafting, illustration code and programming. Like any source, it can make mistakes. That is one more reason why medical review matters."
+    }
+  ]
+}

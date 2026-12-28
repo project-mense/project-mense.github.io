@@ -1,0 +1,74 @@
+[
+  {
+    "claim": "A normal cycle is 28 days long.",
+    "answer": "myth",
+    "explanation": "Twenty-eight days is an average that became a rule. For adults, 24 to 38 days is typical. In one study of more than 600,000 cycles the average was 29.3 days, with wide variation around it.",
+    "link": "explore/menstrual-cycle.html"
+  },
+  {
+    "claim": "You should not exercise during your period.",
+    "answer": "myth",
+    "explanation": "There is no medical reason to stop. Reviews suggest regular exercise may reduce period pain, though the evidence is still low in certainty. Rest is also fine if that is what you need.",
+    "link": "health/period-pain.html"
+  },
+  {
+    "claim": "You can get pregnant from sex during your period.",
+    "answer": "fact",
+    "explanation": "It is less likely, but possible. Sperm can survive for several days, and if you ovulate early the timing can overlap.",
+    "link": "explore/ovulation.html"
+  },
+  {
+    "claim": "Period blood is dirty blood the body needs to flush out.",
+    "answer": "myth",
+    "explanation": "Menstrual fluid is ordinary blood mixed with tissue from the uterine lining and mucus. It is not a toxin and it does not detox anything.",
+    "link": "explore/menstruation.html"
+  },
+  {
+    "claim": "People who live together sync their cycles.",
+    "answer": "myth",
+    "explanation": "A 1971 study started this idea. Later research that followed people more carefully found no synchronizing. Cycles of different lengths simply overlap now and then.",
+    "link": "explore/menstrual-cycle.html"
+  },
+  {
+    "claim": "Pain that stops you going to school or work is worth a medical appointment.",
+    "answer": "fact",
+    "explanation": "Common is not the same as acceptable. Pain that disrupts daily life can be treated, and may point to a condition such as endometriosis.",
+    "link": "health/period-pain.html"
+  },
+  {
+    "claim": "Using a tampon means you are no longer a virgin.",
+    "answer": "myth",
+    "explanation": "Virginity is a social idea, not a medical one, and no product changes it. The hymen is a flexible fold of tissue that varies widely and says nothing about sexual history.",
+    "link": "explore/products.html"
+  },
+  {
+    "claim": "Tampons can cause toxic shock syndrome.",
+    "answer": "fact",
+    "explanation": "It is rare but real, and it is serious. Change tampons every 4 to 8 hours, use the lowest absorbency you need, and know the warning signs.",
+    "link": "explore/products.html"
+  },
+  {
+    "claim": "Every person who menstruates is a woman, and every woman menstruates.",
+    "answer": "myth",
+    "explanation": "Some trans men and non-binary people menstruate. Many women do not, because of age, pregnancy, contraception, medical conditions or being transgender.",
+    "link": "explore/first-periods.html"
+  },
+  {
+    "claim": "PMS is made up.",
+    "answer": "myth",
+    "explanation": "Premenstrual symptoms are well documented and follow the timing of the luteal phase. A severe form, PMDD, is a recognized diagnosis with effective treatments.",
+    "link": "health/pms.html"
+  },
+  {
+    "claim": "The bleed on the combined pill is not a true period.",
+    "answer": "fact",
+    "explanation": "It is a withdrawal bleed, caused by the drop in hormones during the hormone-free days. Combined pills usually prevent ovulation, so there is no natural cycle behind it.",
+    "link": "explore/hormones.html"
+  },
+  {
+    "claim": "Endometriosis is just bad period pain.",
+    "answer": "myth",
+    "explanation": "It is a disease in which tissue similar to the uterine lining grows outside the uterus. Pain can occur at any time of the month, and it can affect the bowel, bladder and fertility.",
+    "link": "health/endometriosis.html"
+  }
+]

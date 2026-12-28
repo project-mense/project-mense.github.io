@@ -1,0 +1,95 @@
+{
+  "title": "PMOS: the condition once called PCOS",
+  "short_title": "PMOS (formerly PCOS)",
+  "description": "Polyendocrine metabolic ovarian syndrome, known until 2026 as polycystic ovary syndrome: symptoms, diagnosis, treatment, and why the name changed.",
+  "intro": "In May 2026 one of the most common hormonal conditions in the world got a new name. The old one had been misleading people for decades.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "pmos",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "A new name for a familiar condition",
+      "body": "Polyendocrine metabolic ovarian syndrome, or **PMOS**, is the condition that used to be called polycystic ovary syndrome, or PCOS. The new name was agreed after a global process that included 14,360 survey responses from patients and health professionals.[1]\n\nNothing about the condition itself has changed. If you were diagnosed with PCOS, you have PMOS. Both names will be in use for some years, and many websites, clinics and records still say PCOS."
+    },
+    {
+      "type": "note",
+      "style": "plain",
+      "body": "**Why change it?** The word “polycystic” pointed at the wrong thing. The “cysts” seen on ultrasound are small follicles that have paused in their growth. You do not need to have them to have the condition. The authors argued that the old name contributed to delayed diagnosis, fragmented care and stigma.[1]"
+    },
+    {
+      "type": "text",
+      "heading": "What it is",
+      "body": "PMOS affects about one in eight women.[1] It involves hormones, metabolism and the ovaries. Two features are common: higher than usual levels of androgens, and insulin resistance."
+    },
+    {
+      "type": "definition",
+      "term": "Androgens",
+      "meaning": "A group of hormones, including testosterone, that everyone makes. Higher levels can affect hair, skin and ovulation."
+    },
+    {
+      "type": "definition",
+      "term": "Insulin resistance",
+      "meaning": "When the body’s cells respond less well to insulin, so it has to make more."
+    },
+    {
+      "type": "text",
+      "heading": "How it can show up",
+      "body": "- Irregular or absent periods\n- Extra hair on the face or body, or thinning hair on the head\n- Oily skin or acne\n- Weight gain, or difficulty losing weight\n- Difficulty getting pregnant\n- Dark, thickened patches of skin\n- Tiredness, low mood or anxiety[2]\n\nPeople of any body size can have it. Not everyone has every sign."
+    },
+    {
+      "type": "text",
+      "heading": "How it is diagnosed",
+      "body": "For adults, diagnosis generally needs two out of three: irregular ovulation, signs or blood results showing high androgens, and either polycystic-looking ovaries on ultrasound or a raised level of anti-Müllerian hormone (AMH). Other causes have to be ruled out first. Teenagers need both of the first two, and ultrasound is not recommended for them, because young ovaries often look this way.[3]"
+    },
+    {
+      "type": "text",
+      "heading": "Long-term health",
+      "body": "PMOS is linked to a higher risk of type 2 diabetes, high blood pressure and sleep apnea, and of thickening of the uterine lining when periods are rare.[4, 3] It is also linked to depression and anxiety. Regular checks help, and so does having someone treat it as more than a fertility problem."
+    },
+    {
+      "type": "text",
+      "heading": "Treatment",
+      "body": "There is no cure, and care is matched to what matters to you.\n\n- **Irregular periods:** combined pills or other hormonal treatment\n- **Hair and skin:** hormonal pills, creams, laser hair removal or other medicines\n- **Metabolic health:** enjoyable movement, balanced eating, and sometimes metformin\n- **Fertility:** medicines that trigger ovulation. Many people with PMOS become pregnant, with or without help[2, 3]\n\nThe 2023 international guideline asks health professionals to recognize weight stigma and to talk about weight only with respect and permission.[3] Thinner people with PMOS exist, and they are often missed."
+    },
+    {
+      "type": "note",
+      "style": "uncertain",
+      "body": "The cause is not fully understood. Genes play a part, and so may the environment before and after birth. Most research has been done in high-income countries."
+    }
+  ],
+  "takeaways": [
+    "PMOS is the new name for PCOS. The condition is the same.",
+    "Ovarian “cysts” are not required for a diagnosis.",
+    "It affects metabolism and mental health as well as periods, so care should cover all three."
+  ],
+  "references": [
+    {
+      "text": "Teede HJ, et al. (2026). Polyendocrine metabolic ovarian syndrome, the new name for polycystic ovary syndrome: a multistep global consensus process. The Lancet, 407.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42119588/"
+    },
+    {
+      "text": "NHS. Polyendocrine metabolic ovarian syndrome (PMOS).",
+      "link": "https://www.nhs.uk/conditions/polyendocrine-metabolic-ovarian-syndrome-pmos/"
+    },
+    {
+      "text": "Teede HJ, et al. (2023). Recommendations from the 2023 international evidence-based guideline for the assessment and management of polycystic ovary syndrome. Fertility and Sterility, 120.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/37589624/"
+    },
+    {
+      "text": "World Health Organization. Polycystic ovary syndrome: fact sheet.",
+      "link": "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome"
+    }
+  ],
+  "related": [
+    "health/irregular-periods.html",
+    "explore/hormones.html",
+    "health/seeking-care.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "pcos polycystic ovary syndrome pmos polyendocrine metabolic ovarian syndrome cysts irregular periods hair acne insulin fertility"
+}

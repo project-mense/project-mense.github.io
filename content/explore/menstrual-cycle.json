@@ -1,0 +1,133 @@
+{
+  "title": "Understanding the menstrual cycle",
+  "short_title": "The menstrual cycle",
+  "description": "Your period is the most visible part of a longer cycle. A clear guide to its phases, its timing, and what counts as typical.",
+  "intro": "A period is the part you can see. Around it runs a longer conversation between the brain, the ovaries and the uterus, repeated some hundreds of times in a lifetime.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "menstrual-cycle",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "One cycle, two stories",
+      "body": "The menstrual cycle is easiest to understand as two stories told at once. In the **ovaries**, an egg matures and is released. In the **uterus**, a lining grows, waits, and is shed if there is no pregnancy. Hormones keep the two in step.[1, 2]"
+    },
+    {
+      "type": "definition",
+      "term": "Menstrual cycle",
+      "meaning": "The time from the first day of one period to the day before the next."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "Day 1 is always the first day of bleeding. That makes counting simple, even though it puts the end of one lining and the start of the next follicle on the same day."
+    },
+    {
+      "type": "diagram",
+      "diagram": "hormones",
+      "caption": "**Four hormones across a 28-day example.** The curves are illustrative. Each is drawn on its own scale to show timing, not amount."
+    },
+    {
+      "type": "text",
+      "heading": "The phases",
+      "body": "**Menstruation** is the bleeding itself, usually lasting between 2 and 7 days. The upper layer of the uterine lining sheds after progesterone and estrogen fall.[2, 3]\n\n**The follicular phase** runs from day 1 to ovulation, so it overlaps with the period. Follicles in the ovary grow and make estrogen, and estrogen rebuilds the lining.[1]\n\n**Ovulation** is a single event. A surge of luteinizing hormone (LH) prompts the leading follicle to open and release its egg.[1]\n\n**The luteal phase** runs from ovulation to the next period. The emptied follicle makes progesterone. If no pregnancy starts, it fades, hormone levels drop, and the lining is shed.[1, 3]\n\nYou can see each of these unfold in the [Cycle Lab](learn/cycle-lab.html)."
+    },
+    {
+      "type": "text",
+      "heading": "Why 28 days is not the rule",
+      "body": "Twenty-eight is a tidy number, and it is close to an average. It is not a target. International guidance describes cycles of 24 to 38 days as normal for adults.[4] For teenagers, 21 to 45 days is typical while the system settles.[5, 6]"
+    },
+    {
+      "type": "diagram",
+      "diagram": "range",
+      "caption": "**What counts as typical.** Ranges from FIGO (adults) and ACOG (adolescents)."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "When researchers analyzed 612,613 ovulatory cycles recorded in an app, the mean length was 29.3 days. The time before ovulation averaged 16.9 days and the time after it averaged 12.4 days, and both varied.[7] Most of the stretch in a long cycle happens before the egg is released.\n\nThat has a practical meaning. Ovulation cannot be assumed to fall on day 14. In a study that tracked hormones in 221 women, only about 30% had a fertile window that fell entirely between days 10 and 17.[8]"
+    },
+    {
+      "type": "text",
+      "heading": "What can change a cycle",
+      "body": "Cycles respond to the rest of your life. Stress, illness, significant weight change, intense exercise, breastfeeding, some medicines and conditions such as thyroid disease or [PMOS](health/pmos.html) can all shift the timing.[9, 10] Hormonal contraception changes the pattern or stops it altogether.\n\nCycles also change with age. They are often unpredictable in the first few years of periods and again in the years before menopause.[9]"
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "body": "**When to ask.** It is worth speaking to a health professional if your cycles are usually shorter than 21 days or longer than 35, if you have missed three periods in a row, or if your usual pattern changes. [How to seek care](health/seeking-care.html)."
+    },
+    {
+      "type": "text",
+      "heading": "The myth of synchronized cycles",
+      "body": "Many people are sure that housemates or friends fall into step. The idea came from a 1971 study. When later researchers followed groups of women over time, they found no synchronizing, only cycles of different lengths drifting in and out of overlap.[11]"
+    },
+    {
+      "type": "note",
+      "style": "uncertain",
+      "body": "Large app studies have improved our picture of real cycles, but the people who use period apps are not a cross-section of the world. Good data from many regions, age groups and health backgrounds is still missing."
+    }
+  ],
+  "takeaways": [
+    "Day 1 is the first day of bleeding.",
+    "For adults, 24 to 38 days is typical. For teenagers, 21 to 45.",
+    "Most variation happens before ovulation, so day 14 is only an example."
+  ],
+  "references": [
+    {
+      "text": "Reed BG, Carr BR. The normal menstrual cycle and the control of ovulation. Endotext, NCBI Bookshelf.",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK279054/"
+    },
+    {
+      "text": "Thiyagarajan DK, Basit H, Jeanmonod R. Physiology, menstrual cycle. StatPearls, NCBI Bookshelf.",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK500020/"
+    },
+    {
+      "text": "Jabbour HN, et al. (2006). Endocrine regulation of menstruation. Endocrine Reviews, 27.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/16160098/"
+    },
+    {
+      "text": "Munro MG, et al. (2018). The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes. International Journal of Gynecology & Obstetrics, 143.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/30198563/"
+    },
+    {
+      "text": "ACOG Committee Opinion No. 651 (2015). Menstruation in girls and adolescents: using the menstrual cycle as a vital sign. Obstetrics & Gynecology, 126.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/26595586/"
+    },
+    {
+      "text": "American College of Obstetricians and Gynecologists. Your first period.",
+      "link": "https://www.acog.org/womens-health/faqs/your-first-period"
+    },
+    {
+      "text": "Bull JR, et al. (2019). Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles. NPJ Digital Medicine, 2.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/31482137/"
+    },
+    {
+      "text": "Wilcox AJ, Dunson D, Baird DD. (2000). The timing of the “fertile window” in the menstrual cycle: day specific estimates from a prospective study. BMJ, 321.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/11082086/"
+    },
+    {
+      "text": "NHS. Irregular periods.",
+      "link": "https://www.nhs.uk/symptoms/irregular-periods/"
+    },
+    {
+      "text": "NHS. Missed or late periods.",
+      "link": "https://www.nhs.uk/symptoms/missed-or-late-periods/"
+    },
+    {
+      "text": "Yang Z, Schank JC. (2006). Women do not synchronize their menstrual cycles. Human Nature, 17.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/26181612/"
+    }
+  ],
+  "related": [
+    "learn/cycle-lab.html",
+    "explore/hormones.html",
+    "health/irregular-periods.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "what are the phases of the menstrual cycle length average 28 days normal how long cycle irregular"
+}

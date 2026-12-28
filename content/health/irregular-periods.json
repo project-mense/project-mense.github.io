@@ -1,0 +1,95 @@
+{
+  "title": "Irregular and missing periods",
+  "short_title": "Irregular periods and amenorrhea",
+  "description": "Why periods can be irregular or stop altogether, which causes are ordinary, and when to get checked.",
+  "intro": "A cycle can shift for good reasons, ordinary reasons, and reasons that need attention. Here is how to tell them apart.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "irregular-periods",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "What counts as irregular",
+      "body": "It is normal for cycles to vary by a few days. Periods are usually described as irregular when the gap between them keeps changing, or is shorter than 21 days or longer than 35.[1]"
+    },
+    {
+      "type": "diagram",
+      "diagram": "range",
+      "caption": "**Typical cycle lengths.** What is usual depends on age."
+    },
+    {
+      "type": "text",
+      "heading": "Why periods can be irregular",
+      "body": "**Age.** Cycles are often unpredictable in the first years of periods and in the years before menopause, which usually comes between 45 and 55.[1]\n\n**Pregnancy and breastfeeding.** Take a test if there is any chance.\n\n**Contraception.** Hormonal methods can cause irregular bleeding, very light bleeding or none.\n\n**Stress, illness, travel, weight change and intense exercise.** These can delay ovulation, and the period with it.[1, 2]\n\n**Health conditions.** [PMOS](health/pmos.html) and thyroid disease are common ones.[1]"
+    },
+    {
+      "type": "text",
+      "heading": "When periods are missing",
+      "body": "The medical word is **amenorrhea**."
+    },
+    {
+      "type": "definition",
+      "term": "Amenorrhea",
+      "meaning": "Primary: periods have not started by age 15. Secondary: periods have stopped for three months or more."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "About 1 in 25 women who are not pregnant, breastfeeding or going through menopause experience it at some point.[3]\n\nSome causes are expected. Others need attention: low body weight, rapid weight loss, eating disorders, thyroid problems, early loss of ovarian function, or conditions affecting the pituitary gland.[3]"
+    },
+    {
+      "type": "text",
+      "heading": "When the body is running on too little",
+      "body": "If you eat too little for the energy you use, your brain may pause the cycle. This is called functional hypothalamic amenorrhea. It is linked to stress, weight loss and heavy training, often in combination.[4] It can happen at any body size and is common among athletes and dancers.\n\nIt is not a sign of being fit. Without enough estrogen, bones can lose strength, and fertility can be affected.[4] Recovery usually involves eating more, training less, and support for the stress behind it."
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "body": "**If food, weight or exercise is taking over your thoughts, that is reason enough to talk to someone.** You do not need to wait until your periods stop."
+    },
+    {
+      "type": "text",
+      "heading": "When to see someone",
+      "body": "- You have missed three periods in a row[2]\n- Periods have not started by 15\n- Your cycles are often shorter than 21 days or longer than 35\n- Your usual pattern changes and stays changed\n- You also have weight change, tiredness, new facial hair, or milky discharge from the nipples\n\nA clinician will usually ask about your health and medicines, offer a pregnancy test, and may arrange blood tests or an ultrasound."
+    },
+    {
+      "type": "note",
+      "style": "plain",
+      "body": "Irregular periods do not mean you cannot get pregnant. Ovulation can still happen, just less predictably."
+    }
+  ],
+  "takeaways": [
+    "Cycles outside 21 to 35 days, or that keep changing, are worth a conversation.",
+    "Missing three periods in a row is a reason to get checked.",
+    "Losing your period through under-eating or over-training is a warning sign, not an achievement."
+  ],
+  "references": [
+    {
+      "text": "NHS. Irregular periods.",
+      "link": "https://www.nhs.uk/symptoms/irregular-periods/"
+    },
+    {
+      "text": "NHS. Missed or late periods.",
+      "link": "https://www.nhs.uk/symptoms/missed-or-late-periods/"
+    },
+    {
+      "text": "American College of Obstetricians and Gynecologists. Amenorrhea: absence of periods.",
+      "link": "https://www.acog.org/womens-health/faqs/amenorrhea-absence-of-periods"
+    },
+    {
+      "text": "Gordon CM, et al. (2017). Functional hypothalamic amenorrhea: an Endocrine Society clinical practice guideline. Journal of Clinical Endocrinology & Metabolism, 102.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/28368518/"
+    }
+  ],
+  "related": [
+    "health/pmos.html",
+    "explore/menstrual-cycle.html",
+    "health/seeking-care.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "why can periods be irregular amenorrhea missed period late period no period absent stopped exercise weight stress thyroid"
+}

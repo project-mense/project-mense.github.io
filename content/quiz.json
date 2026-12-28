@@ -1,0 +1,170 @@
+[
+  {
+    "question": "What marks day 1 of a menstrual cycle?",
+    "right": "The first day of bleeding",
+    "wrong": [
+      "The day after a period ends",
+      "The day of ovulation",
+      "The first day of premenstrual symptoms"
+    ],
+    "explanation": "Cycles are counted from the first day of bleeding to the day before the next period begins.",
+    "link": "explore/menstrual-cycle.html",
+    "position": 1
+  },
+  {
+    "question": "Which part of the cycle varies most in length?",
+    "right": "The follicular phase, before ovulation",
+    "wrong": [
+      "Menstruation",
+      "The luteal phase, after ovulation",
+      "They all vary equally"
+    ],
+    "explanation": "When a cycle runs long or short, it is usually because ovulation came later or earlier.",
+    "link": "explore/menstrual-cycle.html",
+    "position": 1
+  },
+  {
+    "question": "What directly triggers ovulation?",
+    "right": "A surge of LH",
+    "wrong": [
+      "A drop in progesterone",
+      "The start of bleeding",
+      "A rise in prostaglandins"
+    ],
+    "explanation": "Sustained high estrogen prompts the pituitary to release a surge of luteinizing hormone.",
+    "link": "explore/ovulation.html",
+    "position": 1
+  },
+  {
+    "question": "Which hormone peaks about a week after ovulation?",
+    "right": "Progesterone",
+    "wrong": [
+      "FSH",
+      "LH",
+      "GnRH"
+    ],
+    "explanation": "Progesterone comes from the corpus luteum, the gland left behind by the emptied follicle.",
+    "link": "explore/hormones.html",
+    "position": 2
+  },
+  {
+    "question": "What is a typical cycle length for adults?",
+    "right": "24 to 38 days",
+    "wrong": [
+      "Exactly 28 days",
+      "21 to 25 days",
+      "30 to 45 days"
+    ],
+    "explanation": "International guidance describes 24 to 38 days as the normal range for adults. Teenagers’ cycles can be more variable.",
+    "link": "explore/menstrual-cycle.html",
+    "position": 2
+  },
+  {
+    "question": "What is menstrual fluid made of?",
+    "right": "Blood, uterine lining and mucus",
+    "wrong": [
+      "Only blood",
+      "An unfertilized egg and water",
+      "Waste filtered from the bloodstream"
+    ],
+    "explanation": "In one small study blood averaged 36% of the total. Most of the rest was fluid from the lining itself.",
+    "link": "explore/menstruation.html",
+    "position": 1
+  },
+  {
+    "question": "What are prostaglandins mainly responsible for during a period?",
+    "right": "Making the uterus contract",
+    "wrong": [
+      "Releasing the egg",
+      "Thickening the lining",
+      "Stopping bleeding"
+    ],
+    "explanation": "They cause the muscle of the uterus to squeeze. Anti-inflammatory medicines work by reducing them.",
+    "link": "health/period-pain.html",
+    "position": 1
+  },
+  {
+    "question": "Which sign suggests bleeding may be heavy enough to see someone about?",
+    "right": "Soaking through a pad or tampon every hour or two",
+    "wrong": [
+      "Changing a pad every 4 to 6 hours",
+      "Bleeding for 4 days",
+      "Blood that looks brown"
+    ],
+    "explanation": "Needing to change every hour or two, passing large clots, or bleeding for more than 7 days are all reasons to ask for help.",
+    "link": "health/heavy-bleeding.html",
+    "position": 2
+  },
+  {
+    "question": "What was PCOS renamed in 2026?",
+    "right": "PMOS",
+    "wrong": [
+      "PMDD",
+      "Adenomyosis",
+      "Oligomenorrhea"
+    ],
+    "explanation": "Polyendocrine metabolic ovarian syndrome. The old name put the focus on “cysts”, which are not needed for a diagnosis.",
+    "link": "health/pmos.html",
+    "position": 1
+  },
+  {
+    "question": "How long can you safely leave a tampon in?",
+    "right": "Up to 8 hours",
+    "wrong": [
+      "Up to 12 hours",
+      "Up to 24 hours",
+      "Until it feels full"
+    ],
+    "explanation": "Change every 4 to 8 hours, and use the lowest absorbency that works for you.",
+    "link": "explore/products.html",
+    "position": 0
+  },
+  {
+    "question": "About what share of schools worldwide provide menstrual health education?",
+    "right": "2 in 5",
+    "wrong": [
+      "1 in 10",
+      "3 in 5",
+      "9 in 10"
+    ],
+    "explanation": "WHO and UNICEF put it at about 39% in their 2024 report.",
+    "link": "bigger-picture/menstrual-education.html",
+    "position": 1
+  },
+  {
+    "question": "Which country was first to protect the right to free period products in law?",
+    "right": "Scotland",
+    "wrong": [
+      "Kenya",
+      "New Zealand",
+      "Canada"
+    ],
+    "explanation": "The Period Products (Free Provision) (Scotland) Act was passed in 2020 and came fully into force in August 2022.",
+    "link": "stories/scotland.html",
+    "position": 2
+  },
+  {
+    "question": "Roughly how many women and girls of reproductive age live with endometriosis?",
+    "right": "1 in 10",
+    "wrong": [
+      "1 in 1,000",
+      "1 in 100",
+      "1 in 3"
+    ],
+    "explanation": "The World Health Organization estimates about 10%, or 190 million people.",
+    "link": "health/endometriosis.html",
+    "position": 2
+  },
+  {
+    "question": "Where does fertilization usually take place?",
+    "right": "In a fallopian tube",
+    "wrong": [
+      "In the ovary",
+      "In the cervix",
+      "In the vagina"
+    ],
+    "explanation": "The egg is met by sperm in the tube, then travels to the uterus over several days.",
+    "link": "explore/anatomy.html",
+    "position": 1
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "title": "What a period costs",
+  "short_title": "Period poverty",
+  "description": "Period poverty is about more than pads. It is about money, water, privacy, knowledge and time, in rich countries as well as poor ones.",
+  "intro": "A period cannot be postponed until payday. For hundreds of millions of people, that makes an ordinary body function a recurring crisis.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "period-poverty",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "More than a missing product",
+      "body": "**Period poverty** usually means not being able to afford menstrual products. The wider meaning includes everything you need to manage a period with dignity: products, clean water, soap, a private toilet, somewhere to dispose of or wash materials, pain relief, and accurate information.\n\nThe World Bank estimates that about 500 million people lack access to menstrual products and adequate facilities.[1] Treat that as an order of magnitude, not a count. No country counts period poverty in a way that adds up neatly across the world."
+    },
+    {
+      "type": "definition",
+      "term": "Menstrual health",
+      "meaning": "Complete physical, mental and social well-being in relation to the menstrual cycle. The definition covers information, materials, facilities, care, respect and participation."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "That definition was published in 2021 after consultation across research, policy and advocacy.[2] It matters because problems tend to be funded in the shape they are described. If the problem is “no pads”, the answer is a box of pads. If the problem is dignity and health, a box is only a start."
+    },
+    {
+      "type": "text",
+      "heading": "It is not only elsewhere",
+      "body": "It is tempting to picture period poverty as something that happens far away. In a US survey of 471 college students, 14.2% had struggled to afford products at some point in the past year, and a further 10% struggled every month. Those who struggled monthly were more likely to report moderate or severe depression.[3] A survey like this cannot show which causes which.\n\nPeople who are homeless, in prison, displaced, disabled, undocumented or living with someone who controls their money face the hardest version of the problem and are the least likely to be surveyed."
+    },
+    {
+      "type": "text",
+      "heading": "What people do without",
+      "body": "When products run out, people use what is there: cloth, paper, tissue, leaves, one pad for a whole day. Reviews of studies from low- and middle-income countries describe the same pattern again and again. Poor materials, poor facilities, secrecy and too little information combine, and the results reach into health, education and social life.[4]\n\nA cloth is not a failure. Clean, dry cloth or reusable pads can be a good choice. The problem is having no choice, or no private place to wash and dry them."
+    },
+    {
+      "type": "text",
+      "heading": "What the numbers miss",
+      "body": "In the 51 countries with data, most women and girls say they used some kind of menstrual material during their last period. The middle figure is 97%.[5] That sounds like success.\n\nThe question does not ask whether they had enough, whether the material was comfortable or whether they went without something else to get it. It is a floor, not a finish line. You can look at each country on [the world map](bigger-picture/world-map.html)."
+    },
+    {
+      "type": "text",
+      "heading": "Tax and price",
+      "body": "Kenya stopped charging value-added tax on pads and tampons in 2004, the first country to do so. By 2023, at least 17 others had followed, and 17 more had reduced the rate. Tanzania and Nicaragua removed the tax and brought it back in 2019.[6]\n\nRemoving a tax is fair and symbolically clear. On its own it does not make products affordable for people with almost no money, and shops do not always pass on the saving."
+    },
+    {
+      "type": "text",
+      "heading": "What seems to help",
+      "body": "- **Free products where people already are:** schools, libraries, clinics, shelters, workplaces\n- **Choice**, including reusable products, without forms to fill in or a reason to give\n- **Toilets that work**, with locks, water, soap and bins\n- **Education** for everyone, not only girls\n- **Asking people** what they need before deciding for them"
+    },
+    {
+      "type": "note",
+      "style": "uncertain",
+      "body": "Good trials of period products are few. Some show better well-being or knowledge. Effects on school attendance are mixed. That is not an argument against providing products. Dignity does not need to prove itself with attendance figures."
+    }
+  ],
+  "takeaways": [
+    "Period poverty includes water, privacy, information and care, not only products.",
+    "It exists in high-income countries too.",
+    "High figures for “using materials” can hide a lack of choice, quality or quantity."
+  ],
+  "references": [
+    {
+      "text": "World Bank (2022). Menstrual health and hygiene.",
+      "link": "https://www.worldbank.org/en/brief/2022/05/12/menstrual-health-and-hygiene"
+    },
+    {
+      "text": "Hennegan J, et al. (2021). Menstrual health: a definition for policy, practice, and research. Sexual and Reproductive Health Matters, 29.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/33910492/"
+    },
+    {
+      "text": "Cardoso LF, et al. (2021). Period poverty and mental health implications among college-aged women in the United States. BMC Women’s Health, 21.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/33407330/"
+    },
+    {
+      "text": "Hennegan J, et al. (2019). Women’s and girls’ experiences of menstruation in low- and middle-income countries: a systematic review and qualitative metasynthesis. PLoS Medicine, 16.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/31095568/"
+    },
+    {
+      "text": "World Bank. Gender Statistics: menstrual health indicators (SG.MHG series), from WHO/UNICEF JMP. CC BY 4.0.",
+      "link": "https://databank.worldbank.org/source/gender-statistics"
+    },
+    {
+      "text": "Christian Science Monitor / Thomson Reuters Foundation (2023). Wealth over health: why countries continue to tax tampons.",
+      "link": "https://www.csmonitor.com/Business/2023/0602/Wealth-over-health-Why-countries-continue-to-tax-tampons"
+    }
+  ],
+  "related": [
+    "bigger-picture/world-map.html",
+    "stories/scotland.html",
+    "explore/products.html"
+  ],
+  "health_information": false,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "period poverty afford pads tampon tax cost homeless school refugees prison products free"
+}

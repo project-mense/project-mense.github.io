@@ -1,0 +1,19 @@
+{
+  "name": "Learn: Quiz, top of page",
+  "file": "learn/quiz.html",
+  "description": "Ten questions about menstrual health with instant explanations. No sign-up, no score saved, nothing collected.",
+  "card_title": "Knowledge Quiz",
+  "card_text": "Ten questions, instant explanations, nothing stored.",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Knowledge Quiz"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Knowledge Quiz”",
+      "text": "Ten questions, drawn at random. Each answer comes with an explanation and a place to read more. Your answers stay on this page and disappear when you leave."
+    }
+  ]
+}

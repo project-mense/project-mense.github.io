@@ -1,0 +1,81 @@
+{
+  "title": "What schools leave out",
+  "short_title": "Menstrual education",
+  "description": "Most schools worldwide do not teach menstrual health. What good menstrual education includes, who it is for, and what students can do.",
+  "intro": "About two in five schools worldwide teach menstrual health. The rest leave it to luck, rumor and whoever happens to be in the bathroom.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "menstrual-education",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The scale of the gap",
+      "body": "In 2024, WHO and UNICEF published the first global look at menstrual health in schools. They found that 39% of schools provide menstrual health education.[1, 2]\n\nFacilities lag too. Fewer than one in three schools (31%) have bins for menstrual waste in girls’ toilets. In the least developed countries it is 17%, and in sub-Saharan Africa 11%.[2]"
+    },
+    {
+      "type": "table",
+      "caption": "Schools and menstrual health, 2024 report",
+      "table": "| Measure | Share of schools |\n| --- | --- |\n| Provide menstrual health education, worldwide | 39% |\n| Have bins for menstrual waste in girls’ toilets, worldwide | 31% |\n| Have bins, least developed countries | 17% |\n| Have bins, sub-Saharan Africa | 11% |\n| Provide menstrual materials, free or for purchase, sub-Saharan Africa | 12% |"
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "Few countries report these figures, so the global numbers are early estimates.[3]"
+    },
+    {
+      "type": "text",
+      "heading": "Often too late",
+      "body": "Many people learn what a period is by having one. UNICEF describes a study in Ethiopia in which fewer than half of the girls surveyed knew about periods before their first.[2] In primary schools the subject is less likely to be taught than in secondary schools, even though many first periods arrive at primary-school age.\n\nIt is hard to overstate how frightening unexplained bleeding can be. It is also easy to prevent."
+    },
+    {
+      "type": "text",
+      "heading": "What good teaching includes",
+      "body": "- What happens in the cycle and why, including that 28 days is not a rule\n- Correct names for body parts\n- How to use different products safely\n- What helps with pain, and when to ask for help\n- Myths, and where they came from\n- Respect: no teasing, no shame, no assumptions about who menstruates\n- Where to find products, a private toilet and a trusted adult"
+    },
+    {
+      "type": "text",
+      "heading": "Everyone in the room",
+      "body": "Splitting the class and teaching only girls sends a message: this is a secret, and boys should not know it. Future partners, parents, teachers, managers, doctors and lawmakers are in that other room.\n\nTeaching everyone also helps transgender and non-binary students, who may be left out of both halves of a divided class."
+    },
+    {
+      "type": "text",
+      "heading": "Teachers need support",
+      "body": "There is no national data anywhere on how many teachers have been trained to teach menstrual health.[2] Many were never taught it themselves. A teacher who is embarrassed is usually a teacher who has been left without materials."
+    },
+    {
+      "type": "text",
+      "heading": "If you are a student",
+      "body": "You can start small, and it counts:\n\n1. **Look around.** Do the toilets lock? Is there soap? Are there bins? Are products available without having to ask?\n2. **Ask others**, anonymously, what would help.\n3. **Find an ally:** a nurse, teacher, coach or parent.\n4. **Make one specific request.** “Bins and free pads in every toilet by next term” is easier to agree to than “do more”.\n5. **Share what happened**, including what did not work.\n\nYou are welcome to use MENSE. in lessons, clubs and assemblies. The [Cycle Lab](learn/cycle-lab.html) and [Myth vs. Fact](learn/myth-vs-fact.html) work well on a shared screen."
+    }
+  ],
+  "takeaways": [
+    "About 39% of schools worldwide provide menstrual health education.",
+    "Teaching should start before first periods and include everyone.",
+    "Working toilets, bins and products are part of education too."
+  ],
+  "references": [
+    {
+      "text": "WHO and UNICEF (28 May 2024). Global report reveals major gaps in menstrual health and hygiene in schools.",
+      "link": "https://www.who.int/news/item/28-05-2024-global-report-reveals-major-gaps-in-menstrual-health-and-hygiene-in-schools"
+    },
+    {
+      "text": "UNICEF (2024). 10 fast facts: menstrual health in schools.",
+      "link": "https://www.unicef.org/press-releases/10-fast-facts-menstrual-health-schools"
+    },
+    {
+      "text": "WHO/UNICEF Joint Monitoring Programme (2024). Progress on drinking water, sanitation and hygiene in schools 2015–2023: special focus on menstrual health.",
+      "link": "https://data.unicef.org/resources/jmp-wash-in-schools-2024/"
+    }
+  ],
+  "related": [
+    "explore/first-periods.html",
+    "learn/myth-vs-fact.html",
+    "bigger-picture/stigma.html"
+  ],
+  "health_information": false,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "school education teach menstrual health curriculum students teachers toilets bins boys sex education"
+}

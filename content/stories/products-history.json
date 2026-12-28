@@ -1,0 +1,70 @@
+{
+  "title": "Bandages, belts and a stolen chance",
+  "short_title": "A short history of period products",
+  "description": "From wartime bandages to adhesive pads: the inventors, accidents and prejudices behind the products we use.",
+  "intro": "Nearly every product on the shelf has a story behind it. Some are about ingenuity. One is about a company that changed its mind when it saw the inventor.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "products-history",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Before the store",
+      "body": "For most of history, people made do with what they had. In Europe in the 18th and 19th centuries, that usually meant woven cloth or flannel, folded, washed and used again.[1] Because it was private and domestic, little of it survives. Historians piece the record together from letters, advertisements and the occasional patent.[2]"
+    },
+    {
+      "type": "text",
+      "heading": "A timeline",
+      "body": "**1896.** Johnson & Johnson sells Lister’s Towels, probably the first disposable pads on the market. They sell badly. Many people are too embarrassed to ask for them.[1, 2]\n\n**World War I.** Nurses notice that cellulose bandages absorb blood better than cotton. After the war, the material is sold as Kotex.[2]\n\n**1931.** Earle Haas, a doctor in Colorado, applies for a patent on a tampon with an applicator. Gertrude Tendrich buys the patent and founds Tampax.[1]\n\n**1937.** Leona Chalmers, an American actress and author, designs an early menstrual cup. It arrives ahead of its time and struggles to sell.[3]\n\n**1956.** Mary Beatrice Davidson Kenner receives a patent for an adjustable belt to hold a pad in place.[4]\n\n**1969.** Stayfree introduces a pad with an adhesive strip. The belt soon disappears.[1]\n\n**2010s.** Period underwear reaches a mass market, and interest in reusable cups and pads returns.[1]"
+    },
+    {
+      "type": "text",
+      "heading": "Mary Kenner’s belt",
+      "body": "Mary Beatrice Davidson Kenner was born in North Carolina in 1912 into a family of inventors. As a child in Washington, D.C., Kenner walked the halls of the patent office to see whether an idea had already been taken.[4]\n\nThe idea for the belt came in the 1920s. It took until 1956 to raise the money for the patent. A company then got in touch, keen to sell it. When its representative found out that Kenner was Black, the company lost interest.[4]\n\nKenner went on to file five patents in all, including one for a carrier that attaches to a walking frame. They never brought wealth, and for a long time they brought little recognition."
+    },
+    {
+      "type": "text",
+      "heading": "What the shelf hides",
+      "body": "Look at the timeline again and two things stand out. The first is how late it all is. Flight, radio and penicillin all came before the adhesive pad.\n\nThe second is how much was held back by embarrassment instead of engineering. The materials existed. The need was obvious. What was missing was the willingness to talk about it."
+    },
+    {
+      "type": "note",
+      "style": "plain",
+      "body": "“First” is a slippery word in the history of products that people were ashamed to describe. We have used “probably” where our sources do, and dates refer to patents or to first sale where known."
+    }
+  ],
+  "takeaways": [
+    "Disposable pads existed in 1896 but failed at first because of stigma.",
+    "Kotex grew out of wartime bandage material.",
+    "Mary Kenner’s invention was turned away because of racism."
+  ],
+  "references": [
+    {
+      "text": "Victoria and Albert Museum. A brief history of menstrual products.",
+      "link": "https://www.vam.ac.uk/articles/a-brief-history-of-menstrual-products"
+    },
+    {
+      "text": "Popular Science. How WWI and WWII revolutionized period products.",
+      "link": "https://www.popsci.com/health/period-product-history/"
+    },
+    {
+      "text": "Science Museum Group. Leona W. Chalmers.",
+      "link": "https://collection.sciencemuseumgroup.org.uk/people/cp167799/leona-w-chalmers"
+    },
+    {
+      "text": "Science Museum Group. Happy birthday, Mary Kenner.",
+      "link": "https://blog.sciencemuseumgroup.org.uk/happy-birthday-mary-kenner"
+    }
+  ],
+  "related": [
+    "explore/products.html",
+    "stories/one-hundred-tampons.html",
+    "bigger-picture/stigma.html"
+  ],
+  "health_information": false,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "history of pads tampons sanitary belt mary kenner menstrual cup leona chalmers kotex tampax earle haas invention"
+}

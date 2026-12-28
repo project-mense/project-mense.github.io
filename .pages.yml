@@ -1,0 +1,661 @@
+# MENSE. — what people see when they edit the site at pagescms.org.
+# Guide for editors: EDITING.md. This file never holds anyone's email address.
+media:
+  input: assets/uploads
+  output: assets/uploads
+  extensions: [jpg, jpeg, png, webp]
+  rename: safe
+  maxsize: 2MB
+
+settings:
+  content:
+    merge: true
+  commit:
+    # Editors' names and emails must not appear in the public history.
+    identity: app
+    templates:
+      create: "New page or file: {filename}"
+      update: "Edit: {filename}"
+
+components:
+  sections:
+    type: block
+    label: Page content
+    description: "Build the page from blocks. To cite a source, type its number in square brackets after the sentence, like [1] or [1, 3]."
+    list: true
+    blockKey: type
+    blocks:
+      - name: text
+        label: Text
+        fields:
+          - name: "heading"
+            label: "Heading"
+            type: "string"
+            description: "Leave empty to continue the section above."
+          - name: "body"
+            label: "Text"
+            type: "rich-text"
+            options: {media: false}
+      - name: definition
+        label: Definition
+        fields:
+          - name: "term"
+            label: "Word"
+            type: "string"
+            required: true
+          - name: "meaning"
+            label: "What it means"
+            type: "text"
+            required: true
+      - name: note
+        label: Highlighted note
+        fields:
+          - name: "style"
+            label: "Kind of note"
+            type: "select"
+            default: "plain"
+            options: {values: [{value: plain, label: Plain note}, {value: uncertain, label: What is still uncertain}, {value: care, label: Get medical help}]}
+          - name: "body"
+            label: "Text"
+            type: "rich-text"
+            options: {media: false}
+      - name: photo
+        label: Photo
+        fields:
+          - name: "image"
+            label: "Photo"
+            type: "image"
+            description: "Only use photos you took or have permission to use."
+          - name: "alt"
+            label: "Describe the photo"
+            type: "string"
+            required: true
+            description: "For people who cannot see it."
+          - name: "caption"
+            label: "Caption"
+            type: "string"
+      - name: diagram
+        label: Diagram from our library
+        fields:
+          - name: "diagram"
+            label: "Diagram"
+            type: "select"
+            required: true
+            options: {values: [{value: anatomy, label: "The reproductive system, labeled"}, {value: hormones, label: "Four hormones across a cycle"}, {value: ovwindow, label: "Hormones around ovulation"}, {value: feedback, label: "Hormone feedback"}, {value: lining, label: "The uterine lining in three stages"}, {value: ovary, label: "The ovary in four stages"}, {value: shed, label: "The lining during a period"}, {value: range, label: "Typical cycle lengths"}]}
+          - name: "caption"
+            label: "Caption"
+            type: "text"
+      - name: table
+        label: Table
+        fields:
+          - name: "caption"
+            label: "Table title"
+            type: "string"
+            required: true
+          - name: "table"
+            label: "Table"
+            type: "rich-text"
+            description: "Use one table only. The first row holds the headings."
+            options: {media: false}
+  references:
+    type: object
+    label: Sources
+    description: "The first source is number 1, the second is number 2, and so on. If you reorder them, update the numbers in the text."
+    list:
+      collapsible:
+        summary: "{fields.text}"
+    fields:
+      - name: "text"
+        label: "Source"
+        type: "string"
+        required: true
+        description: "Author or organization. (Year). Title. Publication."
+      - name: "link"
+        label: "Web address"
+        type: "string"
+        required: true
+        pattern: "^https?://.+"
+
+content:
+  - name: information
+    label: Information pages
+    type: group
+    items:
+      - name: explore
+        label: Explore
+        type: collection
+        path: content/explore
+        subfolders: false
+        filename:
+          template: "{primary}.json"
+          field: create
+        operations:
+          rename: false
+          delete: false
+        create:
+          label: Add a page to Explore
+        view:
+          primary: title
+          fields: [title, updated, show]
+          search: [title, description]
+        fields:
+          - name: "title"
+            label: "Title"
+            type: "string"
+            required: true
+          - name: "short_title"
+            label: "Short title"
+            type: "string"
+            description: "Used in the trail at the top of the page. Optional."
+          - name: "description"
+            label: "One-sentence summary"
+            type: "text"
+            required: true
+            description: "Shown in lists, in our search and in search engines."
+          - name: "intro"
+            label: "Introduction"
+            type: "text"
+            required: true
+            description: "One or two sentences under the title."
+          - name: "show"
+            label: "Show this page on the website"
+            type: "boolean"
+            default: true
+            description: "Turn this off while you are still writing. Turning it off later hides the page again."
+          - name: "updated"
+            label: "Last updated"
+            type: "date"
+            required: true
+            description: "Change this whenever the meaning of the page changes."
+          - name: "illustration"
+            label: "Illustration at the top"
+            type: "select"
+            options: {values: [{value: anatomy, label: "Anatomy"}, {value: endometriosis, label: "Endometriosis"}, {value: first-periods, label: "First periods"}, {value: healthcare-and-research, label: "Healthcare and research"}, {value: heavy-bleeding, label: "Heavy bleeding"}, {value: hormones, label: "Hormones"}, {value: irregular-periods, label: "Irregular periods"}, {value: menotoxin, label: "Menotoxin"}, {value: menstrual-cycle, label: "Menstrual cycle"}, {value: menstrual-education, label: "Menstrual education"}, {value: menstruation, label: "Menstruation"}, {value: one-hundred-tampons, label: "One hundred tampons"}, {value: ovulation, label: "Ovulation"}, {value: period-pain, label: "Period pain"}, {value: period-poverty, label: "Period poverty"}, {value: pmos, label: "Pmos"}, {value: pms, label: "Pms"}, {value: products, label: "Products"}, {value: products-history, label: "Products history"}, {value: rights-and-policy, label: "Rights and policy"}, {value: scotland, label: "Scotland"}, {value: seeking-care, label: "Seeking care"}, {value: stigma, label: "Stigma"}, {value: symptoms, label: "Symptoms"}, {value: world, label: "World"}]}
+          - name: "photo"
+            label: "Or use a photo at the top"
+            type: "image"
+          - name: "photo_alt"
+            label: "Describe that photo"
+            type: "string"
+            description: "For people who cannot see it."
+          - name: "sections"
+            component: "sections"
+          - name: "takeaways"
+            label: "Key takeaways"
+            type: "string"
+            list: true
+          - name: "references"
+            component: "references"
+          - name: "related"
+            label: "Pages to suggest at the end"
+            type: "string"
+            list: true
+            description: "The end of the web address, such as health/pms.html. Leave empty to choose three automatically."
+          - name: "health_information"
+            label: "This page gives health information"
+            type: "boolean"
+            default: true
+            description: "Adds the medical disclaimer and the review status."
+          - name: "reviewed_by"
+            label: "Medical reviewer"
+            type: "string"
+            description: "Leave empty until a qualified clinician has really read this page and agreed to be named. Then write their name and qualifications."
+          - name: "reviewed_on"
+            label: "Date of medical review"
+            type: "date"
+          - name: "search_words"
+            label: "Extra search words"
+            type: "text"
+            description: "Words or questions people might type to find this page."
+      - name: health
+        label: Health
+        type: collection
+        path: content/health
+        subfolders: false
+        filename:
+          template: "{primary}.json"
+          field: create
+        operations:
+          rename: false
+          delete: false
+        create:
+          label: Add a page to Health
+        view:
+          primary: title
+          fields: [title, updated, show]
+          search: [title, description]
+        fields:
+          - name: "title"
+            label: "Title"
+            type: "string"
+            required: true
+          - name: "short_title"
+            label: "Short title"
+            type: "string"
+            description: "Used in the trail at the top of the page. Optional."
+          - name: "description"
+            label: "One-sentence summary"
+            type: "text"
+            required: true
+            description: "Shown in lists, in our search and in search engines."
+          - name: "intro"
+            label: "Introduction"
+            type: "text"
+            required: true
+            description: "One or two sentences under the title."
+          - name: "show"
+            label: "Show this page on the website"
+            type: "boolean"
+            default: true
+            description: "Turn this off while you are still writing. Turning it off later hides the page again."
+          - name: "updated"
+            label: "Last updated"
+            type: "date"
+            required: true
+            description: "Change this whenever the meaning of the page changes."
+          - name: "illustration"
+            label: "Illustration at the top"
+            type: "select"
+            options: {values: [{value: anatomy, label: "Anatomy"}, {value: endometriosis, label: "Endometriosis"}, {value: first-periods, label: "First periods"}, {value: healthcare-and-research, label: "Healthcare and research"}, {value: heavy-bleeding, label: "Heavy bleeding"}, {value: hormones, label: "Hormones"}, {value: irregular-periods, label: "Irregular periods"}, {value: menotoxin, label: "Menotoxin"}, {value: menstrual-cycle, label: "Menstrual cycle"}, {value: menstrual-education, label: "Menstrual education"}, {value: menstruation, label: "Menstruation"}, {value: one-hundred-tampons, label: "One hundred tampons"}, {value: ovulation, label: "Ovulation"}, {value: period-pain, label: "Period pain"}, {value: period-poverty, label: "Period poverty"}, {value: pmos, label: "Pmos"}, {value: pms, label: "Pms"}, {value: products, label: "Products"}, {value: products-history, label: "Products history"}, {value: rights-and-policy, label: "Rights and policy"}, {value: scotland, label: "Scotland"}, {value: seeking-care, label: "Seeking care"}, {value: stigma, label: "Stigma"}, {value: symptoms, label: "Symptoms"}, {value: world, label: "World"}]}
+          - name: "photo"
+            label: "Or use a photo at the top"
+            type: "image"
+          - name: "photo_alt"
+            label: "Describe that photo"
+            type: "string"
+            description: "For people who cannot see it."
+          - name: "sections"
+            component: "sections"
+          - name: "takeaways"
+            label: "Key takeaways"
+            type: "string"
+            list: true
+          - name: "references"
+            component: "references"
+          - name: "related"
+            label: "Pages to suggest at the end"
+            type: "string"
+            list: true
+            description: "The end of the web address, such as health/pms.html. Leave empty to choose three automatically."
+          - name: "health_information"
+            label: "This page gives health information"
+            type: "boolean"
+            default: true
+            description: "Adds the medical disclaimer and the review status."
+          - name: "reviewed_by"
+            label: "Medical reviewer"
+            type: "string"
+            description: "Leave empty until a qualified clinician has really read this page and agreed to be named. Then write their name and qualifications."
+          - name: "reviewed_on"
+            label: "Date of medical review"
+            type: "date"
+          - name: "search_words"
+            label: "Extra search words"
+            type: "text"
+            description: "Words or questions people might type to find this page."
+      - name: bigger-picture
+        label: The Bigger Picture
+        type: collection
+        path: content/bigger-picture
+        subfolders: false
+        filename:
+          template: "{primary}.json"
+          field: create
+        operations:
+          rename: false
+          delete: false
+        create:
+          label: Add a page to The Bigger Picture
+        view:
+          primary: title
+          fields: [title, updated, show]
+          search: [title, description]
+        fields:
+          - name: "title"
+            label: "Title"
+            type: "string"
+            required: true
+          - name: "short_title"
+            label: "Short title"
+            type: "string"
+            description: "Used in the trail at the top of the page. Optional."
+          - name: "description"
+            label: "One-sentence summary"
+            type: "text"
+            required: true
+            description: "Shown in lists, in our search and in search engines."
+          - name: "intro"
+            label: "Introduction"
+            type: "text"
+            required: true
+            description: "One or two sentences under the title."
+          - name: "show"
+            label: "Show this page on the website"
+            type: "boolean"
+            default: true
+            description: "Turn this off while you are still writing. Turning it off later hides the page again."
+          - name: "updated"
+            label: "Last updated"
+            type: "date"
+            required: true
+            description: "Change this whenever the meaning of the page changes."
+          - name: "illustration"
+            label: "Illustration at the top"
+            type: "select"
+            options: {values: [{value: anatomy, label: "Anatomy"}, {value: endometriosis, label: "Endometriosis"}, {value: first-periods, label: "First periods"}, {value: healthcare-and-research, label: "Healthcare and research"}, {value: heavy-bleeding, label: "Heavy bleeding"}, {value: hormones, label: "Hormones"}, {value: irregular-periods, label: "Irregular periods"}, {value: menotoxin, label: "Menotoxin"}, {value: menstrual-cycle, label: "Menstrual cycle"}, {value: menstrual-education, label: "Menstrual education"}, {value: menstruation, label: "Menstruation"}, {value: one-hundred-tampons, label: "One hundred tampons"}, {value: ovulation, label: "Ovulation"}, {value: period-pain, label: "Period pain"}, {value: period-poverty, label: "Period poverty"}, {value: pmos, label: "Pmos"}, {value: pms, label: "Pms"}, {value: products, label: "Products"}, {value: products-history, label: "Products history"}, {value: rights-and-policy, label: "Rights and policy"}, {value: scotland, label: "Scotland"}, {value: seeking-care, label: "Seeking care"}, {value: stigma, label: "Stigma"}, {value: symptoms, label: "Symptoms"}, {value: world, label: "World"}]}
+          - name: "photo"
+            label: "Or use a photo at the top"
+            type: "image"
+          - name: "photo_alt"
+            label: "Describe that photo"
+            type: "string"
+            description: "For people who cannot see it."
+          - name: "sections"
+            component: "sections"
+          - name: "takeaways"
+            label: "Key takeaways"
+            type: "string"
+            list: true
+          - name: "references"
+            component: "references"
+          - name: "related"
+            label: "Pages to suggest at the end"
+            type: "string"
+            list: true
+            description: "The end of the web address, such as health/pms.html. Leave empty to choose three automatically."
+          - name: "health_information"
+            label: "This page gives health information"
+            type: "boolean"
+            default: false
+            description: "Adds the medical disclaimer and the review status."
+          - name: "reviewed_by"
+            label: "Medical reviewer"
+            type: "string"
+            description: "Leave empty until a qualified clinician has really read this page and agreed to be named. Then write their name and qualifications."
+          - name: "reviewed_on"
+            label: "Date of medical review"
+            type: "date"
+          - name: "search_words"
+            label: "Extra search words"
+            type: "text"
+            description: "Words or questions people might type to find this page."
+      - name: stories
+        label: Stories
+        type: collection
+        path: content/stories
+        subfolders: false
+        filename:
+          template: "{primary}.json"
+          field: create
+        operations:
+          rename: false
+          delete: false
+        create:
+          label: Add a page to Stories
+        view:
+          primary: title
+          fields: [title, updated, show]
+          search: [title, description]
+        fields:
+          - name: "title"
+            label: "Title"
+            type: "string"
+            required: true
+          - name: "short_title"
+            label: "Short title"
+            type: "string"
+            description: "Used in the trail at the top of the page. Optional."
+          - name: "description"
+            label: "One-sentence summary"
+            type: "text"
+            required: true
+            description: "Shown in lists, in our search and in search engines."
+          - name: "intro"
+            label: "Introduction"
+            type: "text"
+            required: true
+            description: "One or two sentences under the title."
+          - name: "show"
+            label: "Show this page on the website"
+            type: "boolean"
+            default: true
+            description: "Turn this off while you are still writing. Turning it off later hides the page again."
+          - name: "updated"
+            label: "Last updated"
+            type: "date"
+            required: true
+            description: "Change this whenever the meaning of the page changes."
+          - name: "illustration"
+            label: "Illustration at the top"
+            type: "select"
+            options: {values: [{value: anatomy, label: "Anatomy"}, {value: endometriosis, label: "Endometriosis"}, {value: first-periods, label: "First periods"}, {value: healthcare-and-research, label: "Healthcare and research"}, {value: heavy-bleeding, label: "Heavy bleeding"}, {value: hormones, label: "Hormones"}, {value: irregular-periods, label: "Irregular periods"}, {value: menotoxin, label: "Menotoxin"}, {value: menstrual-cycle, label: "Menstrual cycle"}, {value: menstrual-education, label: "Menstrual education"}, {value: menstruation, label: "Menstruation"}, {value: one-hundred-tampons, label: "One hundred tampons"}, {value: ovulation, label: "Ovulation"}, {value: period-pain, label: "Period pain"}, {value: period-poverty, label: "Period poverty"}, {value: pmos, label: "Pmos"}, {value: pms, label: "Pms"}, {value: products, label: "Products"}, {value: products-history, label: "Products history"}, {value: rights-and-policy, label: "Rights and policy"}, {value: scotland, label: "Scotland"}, {value: seeking-care, label: "Seeking care"}, {value: stigma, label: "Stigma"}, {value: symptoms, label: "Symptoms"}, {value: world, label: "World"}]}
+          - name: "photo"
+            label: "Or use a photo at the top"
+            type: "image"
+          - name: "photo_alt"
+            label: "Describe that photo"
+            type: "string"
+            description: "For people who cannot see it."
+          - name: "sections"
+            component: "sections"
+          - name: "takeaways"
+            label: "Key takeaways"
+            type: "string"
+            list: true
+          - name: "references"
+            component: "references"
+          - name: "related"
+            label: "Pages to suggest at the end"
+            type: "string"
+            list: true
+            description: "The end of the web address, such as health/pms.html. Leave empty to choose three automatically."
+          - name: "health_information"
+            label: "This page gives health information"
+            type: "boolean"
+            default: false
+            description: "Adds the medical disclaimer and the review status."
+          - name: "reviewed_by"
+            label: "Medical reviewer"
+            type: "string"
+            description: "Leave empty until a qualified clinician has really read this page and agreed to be named. Then write their name and qualifications."
+          - name: "reviewed_on"
+            label: "Date of medical review"
+            type: "date"
+          - name: "search_words"
+            label: "Extra search words"
+            type: "text"
+            description: "Words or questions people might type to find this page."
+  - name: tools
+    label: Learning tools and data
+    type: group
+    items:
+      - name: glossary
+        label: Glossary
+        type: file
+        path: content/glossary.json
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.term}"
+        fields:
+          - name: "term"
+            label: "Word"
+            type: "string"
+            required: true
+          - name: "meaning"
+            label: "What it means"
+            type: "text"
+            required: true
+      - name: myths
+        label: Myth vs. Fact
+        type: file
+        path: content/myths.json
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.claim}"
+        fields:
+          - name: "claim"
+            label: "What people say"
+            type: "string"
+            required: true
+            description: "Without quotation marks."
+          - name: "answer"
+            label: "Is it a myth or a fact?"
+            type: "select"
+            required: true
+            options: {values: [{value: myth, label: Myth}, {value: fact, label: Fact}]}
+          - name: "explanation"
+            label: "Explanation"
+            type: "text"
+            required: true
+          - name: "link"
+            label: "Page to read next"
+            type: "string"
+            description: "Such as health/pms.html."
+      - name: quiz
+        label: Quiz
+        type: file
+        path: content/quiz.json
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.question}"
+        fields:
+          - name: "question"
+            label: "Question"
+            type: "string"
+            required: true
+          - name: "right"
+            label: "Right answer"
+            type: "string"
+            required: true
+          - name: "wrong"
+            label: "Wrong answers"
+            type: "string"
+            list: {min: 2, max: 4}
+          - name: "explanation"
+            label: "Explanation"
+            type: "text"
+            required: true
+          - name: "link"
+            label: "Page to read next"
+            type: "string"
+          - name: "position"
+            type: "number"
+            hidden: true
+      - name: laws
+        label: Law and policy notes on country pages
+        type: file
+        path: content/laws.json
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.country}"
+        fields:
+          - name: "country"
+            label: "Country"
+            type: "select"
+            required: true
+            options: {values: [{value: "AFG", label: "Afghanistan"}, {value: "ALB", label: "Albania"}, {value: "DZA", label: "Algeria"}, {value: "ASM", label: "American Samoa"}, {value: "AND", label: "Andorra"}, {value: "AGO", label: "Angola"}, {value: "ATG", label: "Antigua and Barbuda"}, {value: "ARG", label: "Argentina"}, {value: "ARM", label: "Armenia"}, {value: "ABW", label: "Aruba"}, {value: "AUS", label: "Australia"}, {value: "AUT", label: "Austria"}, {value: "AZE", label: "Azerbaijan"}, {value: "BHR", label: "Bahrain"}, {value: "BGD", label: "Bangladesh"}, {value: "BRB", label: "Barbados"}, {value: "BLR", label: "Belarus"}, {value: "BEL", label: "Belgium"}, {value: "BLZ", label: "Belize"}, {value: "BEN", label: "Benin"}, {value: "BMU", label: "Bermuda"}, {value: "BTN", label: "Bhutan"}, {value: "BOL", label: "Bolivia"}, {value: "BIH", label: "Bosnia and Herzegovina"}, {value: "BWA", label: "Botswana"}, {value: "BRA", label: "Brazil"}, {value: "VGB", label: "British Virgin Islands"}, {value: "BRN", label: "Brunei"}, {value: "BGR", label: "Bulgaria"}, {value: "BFA", label: "Burkina Faso"}, {value: "BDI", label: "Burundi"}, {value: "CPV", label: "Cabo Verde"}, {value: "KHM", label: "Cambodia"}, {value: "CMR", label: "Cameroon"}, {value: "CAN", label: "Canada"}, {value: "CYM", label: "Cayman Islands"}, {value: "CAF", label: "Central African Republic"}, {value: "TCD", label: "Chad"}, {value: "CHI", label: "Channel Islands"}, {value: "CHL", label: "Chile"}, {value: "CHN", label: "China"}, {value: "COL", label: "Colombia"}, {value: "COM", label: "Comoros"}, {value: "CRI", label: "Costa Rica"}, {value: "HRV", label: "Croatia"}, {value: "CUB", label: "Cuba"}, {value: "CUW", label: "Curaçao"}, {value: "CYP", label: "Cyprus"}, {value: "CZE", label: "Czechia"}, {value: "CIV", label: "Côte d’Ivoire"}, {value: "COD", label: "DR Congo"}, {value: "DNK", label: "Denmark"}, {value: "DJI", label: "Djibouti"}, {value: "DMA", label: "Dominica"}, {value: "DOM", label: "Dominican Republic"}, {value: "ECU", label: "Ecuador"}, {value: "EGY", label: "Egypt"}, {value: "SLV", label: "El Salvador"}, {value: "GNQ", label: "Equatorial Guinea"}, {value: "ERI", label: "Eritrea"}, {value: "EST", label: "Estonia"}, {value: "SWZ", label: "Eswatini"}, {value: "ETH", label: "Ethiopia"}, {value: "FRO", label: "Faroe Islands"}, {value: "FJI", label: "Fiji"}, {value: "FIN", label: "Finland"}, {value: "FRA", label: "France"}, {value: "PYF", label: "French Polynesia"}, {value: "GAB", label: "Gabon"}, {value: "GEO", label: "Georgia"}, {value: "DEU", label: "Germany"}, {value: "GHA", label: "Ghana"}, {value: "GIB", label: "Gibraltar"}, {value: "GRC", label: "Greece"}, {value: "GRL", label: "Greenland"}, {value: "GRD", label: "Grenada"}, {value: "GUM", label: "Guam"}, {value: "GTM", label: "Guatemala"}, {value: "GIN", label: "Guinea"}, {value: "GNB", label: "Guinea-Bissau"}, {value: "GUY", label: "Guyana"}, {value: "HTI", label: "Haiti"}, {value: "HND", label: "Honduras"}, {value: "HKG", label: "Hong Kong"}, {value: "HUN", label: "Hungary"}, {value: "ISL", label: "Iceland"}, {value: "IND", label: "India"}, {value: "IDN", label: "Indonesia"}, {value: "IRN", label: "Iran"}, {value: "IRQ", label: "Iraq"}, {value: "IRL", label: "Ireland"}, {value: "IMN", label: "Isle of Man"}, {value: "ISR", label: "Israel"}, {value: "ITA", label: "Italy"}, {value: "JAM", label: "Jamaica"}, {value: "JPN", label: "Japan"}, {value: "JOR", label: "Jordan"}, {value: "KAZ", label: "Kazakhstan"}, {value: "KEN", label: "Kenya"}, {value: "KIR", label: "Kiribati"}, {value: "XKX", label: "Kosovo"}, {value: "KWT", label: "Kuwait"}, {value: "KGZ", label: "Kyrgyzstan"}, {value: "LAO", label: "Laos"}, {value: "LVA", label: "Latvia"}, {value: "LBN", label: "Lebanon"}, {value: "LSO", label: "Lesotho"}, {value: "LBR", label: "Liberia"}, {value: "LBY", label: "Libya"}, {value: "LIE", label: "Liechtenstein"}, {value: "LTU", label: "Lithuania"}, {value: "LUX", label: "Luxembourg"}, {value: "MAC", label: "Macao"}, {value: "MDG", label: "Madagascar"}, {value: "MWI", label: "Malawi"}, {value: "MYS", label: "Malaysia"}, {value: "MDV", label: "Maldives"}, {value: "MLI", label: "Mali"}, {value: "MLT", label: "Malta"}, {value: "MHL", label: "Marshall Islands"}, {value: "MRT", label: "Mauritania"}, {value: "MUS", label: "Mauritius"}, {value: "MEX", label: "Mexico"}, {value: "FSM", label: "Micronesia"}, {value: "MDA", label: "Moldova"}, {value: "MCO", label: "Monaco"}, {value: "MNG", label: "Mongolia"}, {value: "MNE", label: "Montenegro"}, {value: "MAR", label: "Morocco"}, {value: "MOZ", label: "Mozambique"}, {value: "MMR", label: "Myanmar"}, {value: "NAM", label: "Namibia"}, {value: "NRU", label: "Naoero"}, {value: "NPL", label: "Nepal"}, {value: "NLD", label: "Netherlands"}, {value: "NCL", label: "New Caledonia"}, {value: "NZL", label: "New Zealand"}, {value: "NIC", label: "Nicaragua"}, {value: "NER", label: "Niger"}, {value: "NGA", label: "Nigeria"}, {value: "PRK", label: "North Korea"}, {value: "MKD", label: "North Macedonia"}, {value: "MNP", label: "Northern Mariana Islands"}, {value: "NOR", label: "Norway"}, {value: "OMN", label: "Oman"}, {value: "PAK", label: "Pakistan"}, {value: "PLW", label: "Palau"}, {value: "PSE", label: "Palestine"}, {value: "PAN", label: "Panama"}, {value: "PNG", label: "Papua New Guinea"}, {value: "PRY", label: "Paraguay"}, {value: "PER", label: "Peru"}, {value: "PHL", label: "Philippines"}, {value: "POL", label: "Poland"}, {value: "PRT", label: "Portugal"}, {value: "PRI", label: "Puerto Rico"}, {value: "QAT", label: "Qatar"}, {value: "COG", label: "Republic of the Congo"}, {value: "ROU", label: "Romania"}, {value: "RUS", label: "Russia"}, {value: "RWA", label: "Rwanda"}, {value: "MAF", label: "Saint Martin"}, {value: "WSM", label: "Samoa"}, {value: "SMR", label: "San Marino"}, {value: "SAU", label: "Saudi Arabia"}, {value: "SEN", label: "Senegal"}, {value: "SRB", label: "Serbia"}, {value: "SYC", label: "Seychelles"}, {value: "SLE", label: "Sierra Leone"}, {value: "SGP", label: "Singapore"}, {value: "SXM", label: "Sint Maarten"}, {value: "SVK", label: "Slovakia"}, {value: "SVN", label: "Slovenia"}, {value: "SLB", label: "Solomon Islands"}, {value: "SOM", label: "Somalia"}, {value: "ZAF", label: "South Africa"}, {value: "KOR", label: "South Korea"}, {value: "SSD", label: "South Sudan"}, {value: "ESP", label: "Spain"}, {value: "LKA", label: "Sri Lanka"}, {value: "KNA", label: "St. Kitts and Nevis"}, {value: "LCA", label: "St. Lucia"}, {value: "VCT", label: "St. Vincent and the Grenadines"}, {value: "SDN", label: "Sudan"}, {value: "SUR", label: "Suriname"}, {value: "SWE", label: "Sweden"}, {value: "CHE", label: "Switzerland"}, {value: "SYR", label: "Syria"}, {value: "STP", label: "São Tomé and Príncipe"}, {value: "TWN", label: "Taiwan"}, {value: "TJK", label: "Tajikistan"}, {value: "TZA", label: "Tanzania"}, {value: "THA", label: "Thailand"}, {value: "BHS", label: "The Bahamas"}, {value: "GMB", label: "The Gambia"}, {value: "TLS", label: "Timor-Leste"}, {value: "TGO", label: "Togo"}, {value: "TON", label: "Tonga"}, {value: "TTO", label: "Trinidad and Tobago"}, {value: "TUN", label: "Tunisia"}, {value: "TKM", label: "Turkmenistan"}, {value: "TCA", label: "Turks and Caicos Islands"}, {value: "TUV", label: "Tuvalu"}, {value: "TUR", label: "Türkiye"}, {value: "VIR", label: "U.S. Virgin Islands"}, {value: "UGA", label: "Uganda"}, {value: "UKR", label: "Ukraine"}, {value: "ARE", label: "United Arab Emirates"}, {value: "GBR", label: "United Kingdom"}, {value: "USA", label: "United States"}, {value: "URY", label: "Uruguay"}, {value: "UZB", label: "Uzbekistan"}, {value: "VUT", label: "Vanuatu"}, {value: "VEN", label: "Venezuela"}, {value: "VNM", label: "Vietnam"}, {value: "YEM", label: "Yemen"}, {value: "ZMB", label: "Zambia"}, {value: "ZWE", label: "Zimbabwe"}]}
+          - name: "note"
+            label: "Note"
+            type: "text"
+            required: true
+          - name: "source"
+            label: "Source name and year"
+            type: "string"
+            required: true
+          - name: "link"
+            label: "Source web address"
+            type: "string"
+            required: true
+            pattern: "^https?://.+"
+      - name: more-sources
+        label: Other sources
+        type: file
+        path: content/more-sources.json
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.text}"
+        fields:
+          - name: "text"
+            label: "Source"
+            type: "string"
+            required: true
+          - name: "link"
+            label: "Web address"
+            type: "string"
+            required: true
+            pattern: "^https?://.+"
+  - name: people
+    label: Contributors
+    type: file
+    path: content/people.json
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{fields.name}"
+    fields:
+      - name: "key"
+        type: "string"
+        hidden: true
+      - name: "name"
+        label: "Name"
+        type: "string"
+        required: true
+      - name: "role"
+        label: "Role"
+        type: "string"
+      - name: "intro"
+        label: "Introduction"
+        type: "text"
+      - name: "photo"
+        label: "Photo"
+        type: "image"
+  - name: other-pages
+    label: Words on all other pages
+    type: collection
+    path: content/other-pages
+    subfolders: false
+    operations: false
+    view:
+      primary: name
+      fields: [name]
+    fields:
+      - name: "name"
+        label: "Page"
+        type: "string"
+        readonly: true
+      - name: "file"
+        type: "string"
+        hidden: true
+      - name: "description"
+        label: "Summary for search engines"
+        type: "text"
+      - name: "card_title"
+        label: "Title when other pages suggest this one"
+        type: "string"
+      - name: "card_text"
+        label: "Text when other pages suggest this one"
+        type: "text"
+      - name: text
+        label: Words on the page, from top to bottom
+        description: "Change the words, not the number of rows. Added rows are ignored, and removed rows keep their old words."
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.text}"
+        fields:
+          - name: "id"
+            type: "string"
+            hidden: true
+          - name: "where"
+            label: "Where it is"
+            type: "string"
+            readonly: true
+          - name: "text"
+            label: "Words"
+            type: "text"

@@ -1,0 +1,86 @@
+{
+  "title": "First periods, without the panic",
+  "short_title": "Puberty and first periods",
+  "description": "When periods usually start, what the first ones are like, what to pack, and what to say if you are the adult in the room.",
+  "intro": "For anyone waiting for a first period, already having one, or trying to work out how to talk about it.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "first-periods",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "When it happens",
+      "body": "Most people get a first period between 12 and 13. Some are as young as 8 and some are older.[1, 2] It usually arrives two to three years after breasts begin to develop.[1]"
+    },
+    {
+      "type": "definition",
+      "term": "Menarche",
+      "meaning": "The medical word for a first period. It is said “MEN-ar-kee”."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "Earlier or later than your friends is usually just your own timing. It is worth seeing a health professional if periods have not started by 15, or by 13 if there are no other signs of puberty.[2]"
+    },
+    {
+      "type": "text",
+      "heading": "What to expect",
+      "body": "A first period can be a few spots of reddish-brown on underwear. It may not look like blood. It might last a couple of days or a week.[1]\n\nThe next one may come in three weeks, or six, or later. Cycles of 21 to 45 days are typical in the early years, and it can take six years or more to settle into a pattern.[1, 3]\n\nSome cramping is common. Pain that keeps you out of school is not something to put up with. [Read about period pain](health/period-pain.html)."
+    },
+    {
+      "type": "text",
+      "heading": "A small kit",
+      "body": "Keep a few things in a bag before you need them:\n\n- Two or three pads, or period underwear\n- A spare pair of underwear in a sealable bag\n- Wipes or tissues\n- A pain reliever, if a parent or guardian agrees and your school allows it\n\nIf it starts and you have nothing, folded toilet paper will do for a while. Ask a friend, a teacher or the school nurse. They have been asked before."
+    },
+    {
+      "type": "text",
+      "heading": "Things you can still do",
+      "body": "Swim, run, dance, play sport, take a bath, wash your hair, touch plants, cook. None of these is harmful during a period. Do what feels comfortable."
+    },
+    {
+      "type": "text",
+      "heading": "If you are the adult",
+      "body": "Start before it happens. The NHS suggests treating it as an ongoing conversation instead of one formal talk.[2] These help:\n\n- Use real words: period, vagina, uterus.\n- Show the products and open one up.\n- Say what you wish someone had told you.\n- Admit when you do not know, and look it up together.\n\n**Include boys.** They will have friends, classmates, sisters, partners and colleagues who menstruate. Learning early makes teasing less likely and kindness more so.[2]"
+    },
+    {
+      "type": "text",
+      "heading": "If it feels wrong for you",
+      "body": "Not everyone who gets a period is a girl. For some transgender and non-binary young people, a first period can be distressing. It can help to have a trusted adult, a choice of products and neutral words. A health professional can talk through options, including ways to manage or pause bleeding."
+    },
+    {
+      "type": "note",
+      "style": "plain",
+      "body": "You do not have to celebrate your first period or hide it. You are allowed to simply have it."
+    }
+  ],
+  "takeaways": [
+    "Most first periods come between 12 and 13, but the range is wide.",
+    "Unpredictable cycles are normal in the early years.",
+    "See someone if periods have not started by 15."
+  ],
+  "references": [
+    {
+      "text": "American College of Obstetricians and Gynecologists. Your first period.",
+      "link": "https://www.acog.org/womens-health/faqs/your-first-period"
+    },
+    {
+      "text": "NHS. Starting your periods.",
+      "link": "https://www.nhs.uk/conditions/periods/starting-periods/"
+    },
+    {
+      "text": "ACOG Committee Opinion No. 651 (2015). Menstruation in girls and adolescents: using the menstrual cycle as a vital sign. Obstetrics & Gynecology, 126.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/26595586/"
+    }
+  ],
+  "related": [
+    "explore/products.html",
+    "bigger-picture/menstrual-education.html",
+    "health/period-pain.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "transgender nonbinary first period menarche puberty what age do periods start teenager signs of first period school parents teachers boys"
+}

@@ -1,0 +1,94 @@
+{
+  "name": "World map",
+  "file": "bigger-picture/world-map.html",
+  "description": "An interactive world map. Choose a country to see what is known about menstrual health there, how it compares, and what has never been measured.",
+  "card_title": "The world map of menstrual health",
+  "card_text": "Choose a country and see what is known, what is not, and how it compares.",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Choose a country"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Choose a country”",
+      "text": "Select any country to see its page. Start with the striping: it marks the places where nobody has published an answer."
+    },
+    {
+      "id": "t3",
+      "where": "Heading",
+      "text": "Show on the map"
+    },
+    {
+      "id": "t4",
+      "where": "Text, under “Show on the map”",
+      "text": "Small countries and territories appear as dots. Borders come from Natural Earth and are simplified. They do not express any opinion on legal status or disputed boundaries. The map can be used with a mouse or touch; the list below has the same information for keyboard and screen reader users."
+    },
+    {
+      "id": "t5",
+      "where": "Heading",
+      "text": "Find a country"
+    },
+    {
+      "id": "t6",
+      "where": "Heading",
+      "text": "How to read this map"
+    },
+    {
+      "id": "t7",
+      "where": "Text, under “How to read this map”",
+      "text": "Of the 218 countries and territories here, 61 have published at least one of four direct measures of menstrual health. Most are low- and middle-income countries, where household surveys have started to ask. In most wealthy countries, the question has not been asked in a way that can be compared."
+    },
+    {
+      "id": "t8",
+      "where": "Text, under “How to read this map”",
+      "text": "So a blank does not mean “fine”, and a figure does not mean “worse than a blank”. It often means that someone bothered to ask."
+    },
+    {
+      "id": "t9",
+      "where": "Text, under “How to read this map”",
+      "text": "Surveys took place in different years and are not perfectly comparable. Figures for toilets and handwashing describe conditions that shape menstrual health. They do not measure it."
+    },
+    {
+      "id": "t10",
+      "where": "Heading",
+      "text": "Sources and references"
+    },
+    {
+      "id": "t11",
+      "where": "List item, under “Sources and references”",
+      "text": "World Bank. Gender Statistics: menstrual health indicators (SG.MHG series), from WHO/UNICEF JMP. CC BY 4.0. [databank.worldbank.org/source/gender-statistics](https://databank.worldbank.org/source/gender-statistics)"
+    },
+    {
+      "id": "t12",
+      "where": "List item, under “Sources and references”",
+      "text": "UNICEF. Menstrual hygiene. [unicef.org/wash/menstrual-hygiene](https://www.unicef.org/wash/menstrual-hygiene)"
+    },
+    {
+      "id": "t13",
+      "where": "List item, under “Sources and references”",
+      "text": "WHO/UNICEF Joint Monitoring Programme (2025). Progress on household drinking water, sanitation and hygiene 2000–2024: special focus on inequalities. [data.unicef.org/resources/jmp-report-2025](https://data.unicef.org/resources/jmp-report-2025/)"
+    },
+    {
+      "id": "t14",
+      "where": "List item, under “Sources and references”",
+      "text": "WHO/UNICEF Joint Monitoring Programme (2024). Progress on drinking water, sanitation and hygiene in schools 2015–2023: special focus on menstrual health. [data.unicef.org/resources/jmp-wash-in-schools-2024](https://data.unicef.org/resources/jmp-wash-in-schools-2024/)"
+    },
+    {
+      "id": "t15",
+      "where": "List item, under “Sources and references”",
+      "text": "Natural Earth. Public-domain map data, 1:50m. [naturalearthdata.com](https://www.naturalearthdata.com/)"
+    },
+    {
+      "id": "t16",
+      "where": "Text, under “Sources and references”",
+      "text": "Data downloaded December 2026. World Bank data is used under a CC BY 4.0 license. Regions follow World Bank groupings."
+    },
+    {
+      "id": "t17",
+      "where": "Heading",
+      "text": "Keep exploring"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "title": "PMS and PMDD: when the week before is the hard part",
+  "short_title": "PMS and PMDD",
+  "description": "What premenstrual syndrome and premenstrual dysphoric disorder are, why they happen, and the treatments that work.",
+  "intro": "Premenstrual symptoms have been a punchline for decades. They are also measurable, common, and, for some people, severe.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "pms",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "What PMS is",
+      "body": "Many people notice changes in body or mood before a period. When these happen month after month and affect normal life, they are called premenstrual syndrome.[1]"
+    },
+    {
+      "type": "definition",
+      "term": "Luteal phase",
+      "meaning": "The days between ovulation and the next period. Premenstrual symptoms appear in this phase."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "The pattern matters more than any one symptom. Clinicians look for symptoms that are there in the five days before a period, end within four days of it starting, and repeat for at least three cycles in a row.[1]"
+    },
+    {
+      "type": "text",
+      "heading": "What it can feel like",
+      "body": "- Irritability, sadness, anxiety or feeling overwhelmed\n- Trouble sleeping or concentrating\n- Tiredness\n- Bloating, breast tenderness or headache\n- Changes in appetite, or food cravings"
+    },
+    {
+      "type": "text",
+      "heading": "PMDD is different in degree",
+      "body": "**Premenstrual dysphoric disorder** is a severe form in which mood symptoms seriously disrupt work, relationships or safety. Around 5% to 8% of women have severe premenstrual symptoms, and most of them meet the criteria for PMDD.[2]\n\nIt is a recognized medical diagnosis. It is not a personality, and it is not a failure to cope."
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "body": "**If you think about harming yourself or ending your life, contact your local emergency number or a crisis line now.** This is true even if you expect the feeling to pass when your period starts. You deserve help before then."
+    },
+    {
+      "type": "text",
+      "heading": "Why it happens",
+      "body": "People with severe symptoms do not usually have unusual hormone levels. The current understanding is that normal changes in hormones trigger symptoms in those who are more sensitive to them, probably through brain chemicals such as serotonin.[2]"
+    },
+    {
+      "type": "diagram",
+      "diagram": "hormones",
+      "caption": "**The timing of symptoms.** Premenstrual symptoms fall in the second half of the cycle, as progesterone rises and then drops."
+    },
+    {
+      "type": "text",
+      "heading": "What helps",
+      "body": "**Keep a daily record** for at least two cycles before an appointment.[3] It shows whether symptoms follow the cycle or are there all month. That matters, because depression and anxiety can look similar and are treated differently.[1]\n\n**Everyday measures.** Regular exercise, enough sleep, regular meals and less alcohol help some people.[3]\n\n**Talking therapy.** Cognitive behavioral therapy is a recommended option.[3, 4]\n\n**SSRIs.** These antidepressants are well supported for severe PMS and PMDD. Some people take them only in the luteal phase.[2]\n\n**Hormonal treatment.** Some combined pills help by suppressing ovulation. Specialist treatments exist for severe cases.[2, 4]"
+    },
+    {
+      "type": "note",
+      "style": "uncertain",
+      "body": "Evidence for vitamins and herbal products is mixed and often of low quality. If you want to try one, check with a pharmacist first, since some interact with other medicines."
+    },
+    {
+      "type": "text",
+      "heading": "On being dismissed",
+      "body": "Premenstrual symptoms are often used to wave away legitimate anger. Two things can be true: someone’s symptoms can be real, and they can also be right. A diagnosis should lead to care, never to being taken less seriously."
+    }
+  ],
+  "takeaways": [
+    "PMS is defined by its timing: before a period, easing soon after it starts.",
+    "PMDD is a severe, recognized form with effective treatments.",
+    "A daily record over two cycles is the most useful thing you can bring to an appointment."
+  ],
+  "references": [
+    {
+      "text": "American College of Obstetricians and Gynecologists. Premenstrual syndrome (PMS).",
+      "link": "https://www.acog.org/womens-health/faqs/premenstrual-syndrome"
+    },
+    {
+      "text": "Yonkers KA, O’Brien PMS, Eriksson E. (2008). Premenstrual syndrome. The Lancet, 371.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/18395582/"
+    },
+    {
+      "text": "NHS. PMS (premenstrual syndrome).",
+      "link": "https://www.nhs.uk/conditions/pre-menstrual-syndrome/"
+    },
+    {
+      "text": "ACOG Clinical Practice Guideline No. 7 (2023). Management of premenstrual disorders. Obstetrics & Gynecology, 142.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/37973069/"
+    }
+  ],
+  "related": [
+    "explore/hormones.html",
+    "health/seeking-care.html",
+    "bigger-picture/stigma.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "pms pmdd premenstrual syndrome dysphoric mood swings anxiety depression before period ssri"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "About: Sources, page text",
+  "file": "about/sources.html",
+  "description": "Every source cited on MENSE., in one list.",
+  "card_title": "",
+  "card_text": "",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Sources and references"
+    },
+    {
+      "id": "t2",
+      "where": "Heading",
+      "text": "Data behind the map"
+    },
+    {
+      "id": "t3",
+      "where": "Text, under “Data behind the map”",
+      "text": "Country figures were downloaded in December 2026 from the World Bank’s open data service and UNICEF’s data warehouse, which republish estimates from the WHO/UNICEF Joint Monitoring Programme. World Bank data is licensed under CC BY 4.0. We use the most recent year available for each country and show that year beside each figure."
+    },
+    {
+      "id": "t4",
+      "where": "Text, under “Data behind the map”",
+      "text": "We removed one value: 0% of women in Nepal taking part in activities during menstruation (2019), because it contradicts another figure from the same year."
+    },
+    {
+      "id": "t5",
+      "where": "Heading",
+      "text": "Typefaces"
+    },
+    {
+      "id": "t6",
+      "where": "Text, under “Typefaces”",
+      "text": "DM Serif Display, DM Sans and Space Grotesk are used under the SIL Open Font License. The license texts are included with the site."
+    }
+  ]
+}

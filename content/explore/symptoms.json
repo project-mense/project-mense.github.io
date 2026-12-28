@@ -1,0 +1,84 @@
+{
+  "title": "Common menstrual symptoms, decoded",
+  "short_title": "Menstrual symptoms",
+  "description": "Cramps, bloating, headaches, fatigue, mood changes and digestive upset: why they happen, what helps, and when to get checked.",
+  "intro": "What your body is doing when it aches, swells, tires or sends you to the bathroom, and how to tell ordinary from worth checking.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "symptoms",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "A whole-body event",
+      "body": "The hormones that drive the cycle act on many tissues. So do the prostaglandins released by the uterine lining. That is why a period can be felt in the back, the gut and the head.\n\nIn a Dutch survey of 32,748 women and girls aged 15 to 45, more than 80% said they had been less productive at work or school because of menstrual symptoms.[1] When they called in sick for a period, only one in five gave the real reason."
+    },
+    {
+      "type": "text",
+      "heading": "What people commonly notice",
+      "body": ""
+    },
+    {
+      "type": "table",
+      "caption": "Common symptoms, likely reasons and first steps",
+      "table": "| Symptom | Why it may happen | What often helps |\n| --- | --- | --- |\n| Cramps | Prostaglandins make the uterus contract | Heat, movement, anti-inflammatory pain relief if safe for you |\n| Bloating | Fluid shifts and slower digestion before a period | Gentle movement, regular meals, less salt for some |\n| Loose stools | Prostaglandins act on the bowel too | Fluids, plain food, time |\n| Headache or migraine | Often linked to the fall in estrogen | Rest, fluids, pain relief; see someone if frequent |\n| Tender breasts | Hormone changes in the luteal phase | A supportive bra, cool or warm compress |\n| Tiredness | Poor sleep, pain, or low iron | Rest; ask for a blood test if it persists |\n| Mood changes | Sensitivity to normal hormone shifts | See [PMS and PMDD](health/pms.html) |\n| Acne | Skin oil responds to hormones | Gentle care; treatment if it bothers you |"
+    },
+    {
+      "type": "text",
+      "heading": "Before, during or all the time",
+      "body": "Timing is the most useful clue you have.\n\n**In the week or two before**, easing once bleeding starts: this fits a premenstrual pattern.[2]\n\n**In the first two or three days of bleeding**: this fits prostaglandin-driven symptoms such as cramps and loose stools.[3, 4]\n\n**At any time of the month**, or getting worse over time: this is worth investigating. It may have nothing to do with your cycle, or it may point to a condition such as [endometriosis](health/endometriosis.html)."
+    },
+    {
+      "type": "text",
+      "heading": "Keep a simple record",
+      "body": "A note of the date, the symptom, how bad it was out of ten, and what you could not do because of it is enough. Two or three cycles can show a pattern that is hard to remember in a short appointment.[5] Paper is fine. If you use an app, check who can see your data."
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "body": "**Get checked soon** if you have pain that medicine does not touch, bleeding between periods or after sex, bleeding after menopause, very heavy bleeding, or symptoms that stop you living normally. **Get urgent help** for sudden severe pain, fainting, or any chance of pregnancy with pain or bleeding."
+    },
+    {
+      "type": "text",
+      "heading": "A word about “normal”",
+      "body": "Common means many people have it. Normal means it does not need attention. Those are different things, and the gap between them is where a lot of people have been left to cope alone."
+    }
+  ],
+  "takeaways": [
+    "Timing is the best clue to what is causing a symptom.",
+    "Two or three cycles of simple notes can change an appointment.",
+    "Common does not mean you have to put up with it."
+  ],
+  "references": [
+    {
+      "text": "Schoep ME, et al. (2019). Productivity loss due to menstruation-related symptoms: a nationwide cross-sectional survey among 32 748 women. BMJ Open, 9.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/31248919/"
+    },
+    {
+      "text": "American College of Obstetricians and Gynecologists. Premenstrual syndrome (PMS).",
+      "link": "https://www.acog.org/womens-health/faqs/premenstrual-syndrome"
+    },
+    {
+      "text": "NHS. Period pain.",
+      "link": "https://www.nhs.uk/symptoms/period-pain/"
+    },
+    {
+      "text": "Iacovides S, Avidon I, Baker FC. (2015). What we know about primary dysmenorrhea today: a critical review. Human Reproduction Update, 21.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/26346058/"
+    },
+    {
+      "text": "NHS. PMS (premenstrual syndrome).",
+      "link": "https://www.nhs.uk/conditions/pre-menstrual-syndrome/"
+    }
+  ],
+  "related": [
+    "health/period-pain.html",
+    "health/pms.html",
+    "health/seeking-care.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "symptoms bloating fatigue tired headache migraine breast tenderness acne diarrhea nausea back pain cramps before period"
+}

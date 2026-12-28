@@ -1,0 +1,94 @@
+{
+  "name": "About: Privacy and disclaimer",
+  "file": "about/privacy.html",
+  "description": "MENSE. collects no personal data, sets no cookies and uses no analytics. Read our medical disclaimer.",
+  "card_title": "",
+  "card_text": "",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Privacy and disclaimer"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Privacy and disclaimer”",
+      "text": "The short version: we do not know you were here."
+    },
+    {
+      "id": "t3",
+      "where": "Heading",
+      "text": "What we collect"
+    },
+    {
+      "id": "t4",
+      "where": "Text, under “What we collect”",
+      "text": "Nothing. This site has no accounts, no forms that send information, no cookies, no advertising and no analytics."
+    },
+    {
+      "id": "t5",
+      "where": "Heading",
+      "text": "The interactive tools"
+    },
+    {
+      "id": "t6",
+      "where": "Text, under “The interactive tools”",
+      "text": "The Cycle Lab, quiz and other tools run entirely in your browser. What you choose is not saved or sent. When you close the page, it is gone."
+    },
+    {
+      "id": "t7",
+      "where": "Text, under “The interactive tools”",
+      "text": "Search also runs in your browser. Your search words may appear in the address bar if you use the full search page, and so in your own browser history."
+    },
+    {
+      "id": "t8",
+      "where": "Heading",
+      "text": "Your host and your browser"
+    },
+    {
+      "id": "t9",
+      "where": "Text, under “Your host and your browser”",
+      "text": "The company that hosts this website may keep standard technical logs, such as IP addresses, for security. We do not control those logs. If someone else uses your device, remember that your browser keeps a history. A private window avoids this."
+    },
+    {
+      "id": "t10",
+      "where": "Heading",
+      "text": "Links to other sites"
+    },
+    {
+      "id": "t11",
+      "where": "Text, under “Links to other sites”",
+      "text": "We link to sources we trust, but other sites have their own privacy practices."
+    },
+    {
+      "id": "t12",
+      "where": "Heading",
+      "text": "Medical disclaimer"
+    },
+    {
+      "id": "t13",
+      "where": "Text, under “Medical disclaimer”",
+      "text": "MENSE. provides general education. It is not a medical provider, and nothing here replaces advice from a qualified health professional."
+    },
+    {
+      "id": "t14",
+      "where": "Text, under “Medical disclaimer”",
+      "text": "Do not delay seeking advice because of something you read here. Do not use this site to diagnose yourself or anyone else, to avoid or plan a pregnancy, or to start or stop a medicine."
+    },
+    {
+      "id": "t15",
+      "where": "Text, under “Medical disclaimer”",
+      "text": "In an emergency, contact your local emergency services."
+    },
+    {
+      "id": "t16",
+      "where": "Heading",
+      "text": "Accuracy"
+    },
+    {
+      "id": "t17",
+      "where": "Text, under “Accuracy”",
+      "text": "We check our sources carefully, but medical knowledge changes and we can make mistakes. Each article shows the date it was last updated."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "name": "Health: section page",
+  "file": "health/index.html",
+  "description": "Clear guides to period pain, PMS, irregular and heavy periods, endometriosis and PMOS (formerly PCOS), and how to seek care.",
+  "card_title": "",
+  "card_text": "",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Health"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Health”",
+      "text": "Common does not mean trivial. These guides explain what might be going on, what helps, and when to ask for more."
+    },
+    {
+      "id": "t3",
+      "where": "Text, under “Health”",
+      "text": "**Need help now?** For severe pain, very heavy bleeding, fainting, or pain or bleeding when you could be pregnant, contact your local emergency services."
+    },
+    {
+      "id": "t4",
+      "where": "Link or button, under “Health”",
+      "text": "When to seek care"
+    },
+    {
+      "id": "t5",
+      "where": "Heading",
+      "text": "Start with what you notice"
+    },
+    {
+      "id": "t6",
+      "where": "Card text, under “Start with what you notice”",
+      "text": "Cramps that stop you doing things"
+    },
+    {
+      "id": "t7",
+      "where": "Card text, under “Start with what you notice”",
+      "text": "Pain when it is not your period"
+    },
+    {
+      "id": "t8",
+      "where": "Card text, under “Start with what you notice”",
+      "text": "Bleeding through pads or tampons"
+    },
+    {
+      "id": "t9",
+      "where": "Card text, under “Start with what you notice”",
+      "text": "Periods that come whenever they like"
+    },
+    {
+      "id": "t10",
+      "where": "Card text, under “Start with what you notice”",
+      "text": "No period for three months"
+    },
+    {
+      "id": "t11",
+      "where": "Card text, under “Start with what you notice”",
+      "text": "Low, anxious or angry before a period"
+    },
+    {
+      "id": "t12",
+      "where": "Card text, under “Start with what you notice”",
+      "text": "New facial hair, acne and irregular periods"
+    },
+    {
+      "id": "t13",
+      "where": "Card text, under “Start with what you notice”",
+      "text": "Tired all the time"
+    },
+    {
+      "id": "t14",
+      "where": "Card text, under “Start with what you notice”",
+      "text": "Something else, or not sure"
+    },
+    {
+      "id": "t15",
+      "where": "Text, under “Start with what you notice”",
+      "text": "These links point to reading, not to a diagnosis. Many causes share the same signs."
+    },
+    {
+      "id": "t16",
+      "where": "Heading",
+      "text": "Or look something up"
+    },
+    {
+      "id": "t17",
+      "where": "Text, under “Or look something up”",
+      "text": "None of these pages has been reviewed by a clinician yet. Each one lists its sources. [Read our review policy](about/editorial-standards.html#medical-review-policy)."
+    },
+    {
+      "id": "t18",
+      "where": "Card text, under “Or look something up”",
+      "text": "Seeking care, and being heard"
+    },
+    {
+      "id": "t19",
+      "where": "Card text, under “Or look something up”",
+      "text": "What to write down, what to ask, and what to say if the first answer is “that’s normal”."
+    },
+    {
+      "id": "t20",
+      "where": "Card text, under “Or look something up”",
+      "text": "Prepare for an appointment"
+    }
+  ]
+}

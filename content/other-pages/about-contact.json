@@ -1,0 +1,84 @@
+{
+  "name": "About: Contact",
+  "file": "about/contact.html",
+  "description": "How to reach MENSE. with corrections, ideas and offers to review or translate.",
+  "card_title": "",
+  "card_text": "",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Contact"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Contact”",
+      "text": "We are setting up a contact address, and it will appear on this page. Until then, there is no way to write to us through the site."
+    },
+    {
+      "id": "t3",
+      "where": "Heading",
+      "text": "What we would like to hear about"
+    },
+    {
+      "id": "t4",
+      "where": "Text, under “What we would like to hear about”",
+      "text": "If any of these is you, please come back."
+    },
+    {
+      "id": "t5",
+      "where": "Label, under “What we would like to hear about”",
+      "text": "Mistakes"
+    },
+    {
+      "id": "t6",
+      "where": "Text, under “What we would like to hear about”",
+      "text": "A wrong fact, a broken link, a word that hurts or excludes. Tell us which page and, if you can, point us to a better source."
+    },
+    {
+      "id": "t7",
+      "where": "Label, under “What we would like to hear about”",
+      "text": "Medical review"
+    },
+    {
+      "id": "t8",
+      "where": "Text, under “What we would like to hear about”",
+      "text": "If you are a qualified clinician and could review even one page, that would make a real difference."
+    },
+    {
+      "id": "t9",
+      "where": "Label, under “What we would like to hear about”",
+      "text": "Country data"
+    },
+    {
+      "id": "t10",
+      "where": "Text, under “What we would like to hear about”",
+      "text": "If you know of national data or policy that our world map is missing, send us the source."
+    },
+    {
+      "id": "t11",
+      "where": "Label, under “What we would like to hear about”",
+      "text": "Stories and translations"
+    },
+    {
+      "id": "t12",
+      "where": "Text, under “What we would like to hear about”",
+      "text": "If you would like to share an experience, record an interview or help with another language."
+    },
+    {
+      "id": "t13",
+      "where": "Heading",
+      "text": "What we cannot do"
+    },
+    {
+      "id": "t14",
+      "where": "Text, under “What we cannot do”",
+      "text": "We cannot answer questions about your own symptoms, results or treatment. Please ask a health professional. If you need help urgently, contact your local emergency services."
+    },
+    {
+      "id": "t15",
+      "where": "Link or button, under “What we cannot do”",
+      "text": "When and how to seek care"
+    }
+  ]
+}

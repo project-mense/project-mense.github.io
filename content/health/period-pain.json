@@ -1,0 +1,95 @@
+{
+  "title": "Period pain: what is ordinary and what is not",
+  "short_title": "Period pain",
+  "description": "Why cramps happen, what relieves them according to the evidence, and the signs that pain needs medical attention.",
+  "intro": "Cramps are common. Being told to put up with them is common too. Only one of those is a fact of biology.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "period-pain",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why cramps happen",
+      "body": "As the lining begins to shed, it releases chemicals called prostaglandins. These make the muscle of the uterus squeeze, which helps push the lining out. Strong contractions can briefly press on nearby blood vessels and reduce the oxygen reaching the muscle, and that hurts.[1, 2]"
+    },
+    {
+      "type": "definition",
+      "term": "Dysmenorrhea",
+      "meaning": "The medical word for painful periods, from Greek roots meaning “difficult monthly flow”."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "People with painful periods tend to have higher levels of prostaglandins.[3] That is why pain can come with nausea, loose stools or a headache: the same chemicals act elsewhere."
+    },
+    {
+      "type": "diagram",
+      "diagram": "shed",
+      "caption": "**Where the pain begins.** The upper layer of the lining breaks down and releases prostaglandins, and the muscle beneath contracts."
+    },
+    {
+      "type": "text",
+      "heading": "Two kinds of period pain",
+      "body": "**Primary dysmenorrhea** has no underlying disease. It usually starts within a few years of the first period, arrives with bleeding or just before, and lasts up to three days.[2, 1]\n\n**Secondary dysmenorrhea** is caused by something else, such as [endometriosis](health/endometriosis.html), adenomyosis, fibroids or infection.[2] It may begin later in life, last longer than the period, or get worse with time.\n\nEstimates of how many people have painful periods run from 45% to 95%, depending on how pain is defined and who is asked.[1] The width of that range tells you how inconsistently pain has been measured."
+    },
+    {
+      "type": "text",
+      "heading": "What helps",
+      "body": "**Anti-inflammatory medicines.** Drugs such as ibuprofen and naproxen reduce prostaglandins. A Cochrane review found them very effective for period pain, and probably better than acetaminophen (also called paracetamol).[3] They can have side effects and are not suitable for everyone, including some people with asthma, stomach ulcers or kidney problems, or who may be pregnant. Check with a pharmacist, and follow the label.\n\n**Heat.** A heat pad or a wrapped hot water bottle on the lower abdomen is widely recommended.[2]\n\n**Movement.** Regular exercise, about 45 to 60 minutes three times a week, may reduce pain. The studies are small and the certainty is low, but the overall benefits are good and the risks are few.[4]\n\n**Hormonal methods.** Pills, implants, injections and hormonal IUDs can thin the lining, so there is less to shed and less pain.[2]\n\n**TENS.** A small device that sends mild electrical pulses through the skin helps some people.[2]"
+    },
+    {
+      "type": "note",
+      "style": "uncertain",
+      "body": "Supplements, special diets and herbal remedies are heavily marketed for cramps. Evidence for most of them is weak or inconsistent, and “natural” does not mean free of side effects."
+    },
+    {
+      "type": "text",
+      "heading": "When to see someone",
+      "body": "Make an appointment if:\n\n- Pain stops you doing ordinary things\n- Pain relief does not work\n- Periods are becoming more painful, heavier or less regular\n- You have pain during sex, or when you urinate or have a bowel movement\n- You bleed between periods"
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "body": "**Get urgent help** if pelvic pain is sudden or severe, if you have a fever or feel faint, or if you could be pregnant."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "If you are told that it is normal and you do not agree, you can ask again. [How to prepare for an appointment](health/seeking-care.html#preparing-for-an-appointment) may help."
+    }
+  ],
+  "takeaways": [
+    "Cramps are caused by prostaglandins making the uterus contract.",
+    "Anti-inflammatory medicines have the strongest evidence for relief.",
+    "Pain that disrupts your life is a reason to get checked, not a test of endurance."
+  ],
+  "references": [
+    {
+      "text": "Iacovides S, Avidon I, Baker FC. (2015). What we know about primary dysmenorrhea today: a critical review. Human Reproduction Update, 21.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/26346058/"
+    },
+    {
+      "text": "NHS. Period pain.",
+      "link": "https://www.nhs.uk/symptoms/period-pain/"
+    },
+    {
+      "text": "Marjoribanks J, et al. (2015). Nonsteroidal anti-inflammatory drugs for dysmenorrhoea. Cochrane Database of Systematic Reviews.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/26224322/"
+    },
+    {
+      "text": "Armour M, et al. (2019). Exercise for dysmenorrhoea. Cochrane Database of Systematic Reviews.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/31538328/"
+    }
+  ],
+  "related": [
+    "health/endometriosis.html",
+    "health/heavy-bleeding.html",
+    "explore/symptoms.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "why do i get cramps period pain dysmenorrhea relief ibuprofen heat exercise severe pain"
+}

@@ -1,0 +1,434 @@
+{
+  "name": "Home page",
+  "file": "index.html",
+  "description": "MENSE. is an independent educational initiative on menstrual health: the science of the cycle, the realities of access and stigma, and interactive tools to explore both.",
+  "card_title": "",
+  "card_text": "",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "It’s time we talked about what matters."
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “It’s time we talked about what matters.”",
+      "text": "The science of your body. The realities of menstrual health. The knowledge everyone deserves."
+    },
+    {
+      "id": "t3",
+      "where": "Link or button, under “It’s time we talked about what matters.”",
+      "text": "Explore the science"
+    },
+    {
+      "id": "t4",
+      "where": "Link or button, under “It’s time we talked about what matters.”",
+      "text": "Discover our mission"
+    },
+    {
+      "id": "t5",
+      "where": "Heading",
+      "text": "We know so much about the human body. *So why is menstrual health still misunderstood?*"
+    },
+    {
+      "id": "t6",
+      "where": "Text, under “We know so much about the human body.  So why …”",
+      "text": "Most of us learned about periods in a single lesson, a leaflet, or a whispered conversation. Many people learned nothing at all until the day they started bleeding."
+    },
+    {
+      "id": "t7",
+      "where": "Text, under “We know so much about the human body.  So why …”",
+      "text": "That silence has consequences. Severe pain gets dismissed as normal. Conditions take years to be named. Students miss school for want of a private bathroom. Myths fill the space where facts should be."
+    },
+    {
+      "id": "t8",
+      "where": "Text, under “We know so much about the human body.  So why …”",
+      "text": "MENSE. exists to fill that space with something better: clear science, honest about what is still unknown, and free for anyone to read."
+    },
+    {
+      "id": "t9",
+      "where": "Text, under “We know so much about the human body.  So why …”",
+      "text": "Your body is worth understanding."
+    },
+    {
+      "id": "t10",
+      "where": "Heading",
+      "text": "Explore the science"
+    },
+    {
+      "id": "t11",
+      "where": "Text, under “Explore the science”",
+      "text": "Four ways in. Start with the anatomy, follow the hormones, or go straight to the conditions that deserve more attention than they get."
+    },
+    {
+      "id": "t12",
+      "where": "Card text, under “Explore the science”",
+      "text": "The reproductive system"
+    },
+    {
+      "id": "t13",
+      "where": "Card text, under “Explore the science”",
+      "text": "Where everything is, what it does, and why the uterus is mostly muscle."
+    },
+    {
+      "id": "t14",
+      "where": "Card text, under “Explore the science”",
+      "text": "Hormones"
+    },
+    {
+      "id": "t15",
+      "where": "Card text, under “Explore the science”",
+      "text": "Four chemical messages that run the whole cycle."
+    },
+    {
+      "id": "t16",
+      "where": "Card text, under “Explore the science”",
+      "text": "The menstrual cycle"
+    },
+    {
+      "id": "t17",
+      "where": "Card text, under “Explore the science”",
+      "text": "Your period is one part of a longer story."
+    },
+    {
+      "id": "t18",
+      "where": "Card text, under “Explore the science”",
+      "text": "Menstrual conditions"
+    },
+    {
+      "id": "t19",
+      "where": "Card text, under “Explore the science”",
+      "text": "Endometriosis, PMOS (until 2026 called PCOS), heavy bleeding, and pain that should not be waved away."
+    },
+    {
+      "id": "t20",
+      "where": "Heading",
+      "text": "The Cycle Lab"
+    },
+    {
+      "id": "t21",
+      "where": "Text, under “The Cycle Lab”",
+      "text": "Turn the dial. Watch the hormones, the ovary and the uterine lining change together, day by day."
+    },
+    {
+      "id": "t22",
+      "where": "Link or button, under “The Cycle Lab”",
+      "text": "Explore your cycle"
+    },
+    {
+      "id": "t23",
+      "where": "Text, under “The Cycle Lab”",
+      "text": "Drawn as a 28-day example. Real cycles vary: anywhere from 24 to 38 days is typical for adults, and few people match the textbook every month."
+    },
+    {
+      "id": "t24",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "Health"
+    },
+    {
+      "id": "t25",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "Endometriosis: when pain takes years to be believed"
+    },
+    {
+      "id": "t26",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "About one in ten women and girls of reproductive age live with it. Here is what is known, what is not, and why diagnosis is slow."
+    },
+    {
+      "id": "t27",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "Read article, 3 minutes"
+    },
+    {
+      "id": "t28",
+      "where": "Heading",
+      "text": "Start reading"
+    },
+    {
+      "id": "t29",
+      "where": "Card text, under “Start reading”",
+      "text": "Explore, 3 min"
+    },
+    {
+      "id": "t30",
+      "where": "Card text, under “Start reading”",
+      "text": "What a period actually is"
+    },
+    {
+      "id": "t31",
+      "where": "Card text, under “Start reading”",
+      "text": "It is not just blood, and it is not waste. How the lining builds, sheds and heals without a scar."
+    },
+    {
+      "id": "t32",
+      "where": "Card text, under “Start reading”",
+      "text": "Explore, 3 min"
+    },
+    {
+      "id": "t33",
+      "where": "Card text, under “Start reading”",
+      "text": "First periods, without the panic"
+    },
+    {
+      "id": "t34",
+      "where": "Card text, under “Start reading”",
+      "text": "What usually happens, when, and what to say if you are the adult in the room."
+    },
+    {
+      "id": "t35",
+      "where": "Card text, under “Start reading”",
+      "text": "Stories, 3 min"
+    },
+    {
+      "id": "t36",
+      "where": "Card text, under “Start reading”",
+      "text": "The flowers that did not wilt"
+    },
+    {
+      "id": "t37",
+      "where": "Card text, under “Start reading”",
+      "text": "How a wilted bouquet became decades of bad science."
+    },
+    {
+      "id": "t38",
+      "where": "Link or button, under “Start reading”",
+      "text": "See the whole library"
+    },
+    {
+      "id": "t39",
+      "where": "Heading",
+      "text": "Myth or fact?"
+    },
+    {
+      "id": "t40",
+      "where": "Text, under “Myth or fact?”",
+      "text": "“A normal cycle is 28 days long.”"
+    },
+    {
+      "id": "t41",
+      "where": "Text, under “Myth or fact?”",
+      "text": "Myth. Anywhere from 24 to 38 days is typical for adults."
+    },
+    {
+      "id": "t42",
+      "where": "Link or button, under “Myth or fact?”",
+      "text": "Test your knowledge"
+    },
+    {
+      "id": "t43",
+      "where": "Link or button, under “Myth or fact?”",
+      "text": "See every myth"
+    },
+    {
+      "id": "t44",
+      "where": "Heading",
+      "text": "The bigger picture"
+    },
+    {
+      "id": "t45",
+      "where": "Text, under “The bigger picture”",
+      "text": "61 of 218"
+    },
+    {
+      "id": "t46",
+      "where": "Card text, under “The bigger picture”",
+      "text": "countries and territories in our atlas have any comparable national data on menstrual health. For the rest, including almost every high-income country, the page is blank."
+    },
+    {
+      "id": "t47",
+      "where": "Link or button, under “The bigger picture”",
+      "text": "Explore the bigger picture"
+    },
+    {
+      "id": "t48",
+      "where": "Link or button, under “The bigger picture”",
+      "text": "Open the world map"
+    },
+    {
+      "id": "t49",
+      "where": "Card text, under “The bigger picture”",
+      "text": "Period poverty"
+    },
+    {
+      "id": "t50",
+      "where": "Card text, under “The bigger picture”",
+      "text": "An estimated 500 million people lack access to menstrual products and adequate facilities."
+    },
+    {
+      "id": "t51",
+      "where": "Source name, under “The bigger picture”",
+      "text": "World Bank"
+    },
+    {
+      "id": "t52",
+      "where": "Card text, under “The bigger picture”",
+      "text": "Menstrual education"
+    },
+    {
+      "id": "t53",
+      "where": "Card text, under “The bigger picture”",
+      "text": "Only about two in five schools worldwide teach menstrual health."
+    },
+    {
+      "id": "t54",
+      "where": "Source name, under “The bigger picture”",
+      "text": "WHO/UNICEF, 2024"
+    },
+    {
+      "id": "t55",
+      "where": "Card text, under “The bigger picture”",
+      "text": "Healthcare inequality"
+    },
+    {
+      "id": "t56",
+      "where": "Card text, under “The bigger picture”",
+      "text": "Endometriosis can take years to diagnose, and research money does not follow the burden of disease."
+    },
+    {
+      "id": "t57",
+      "where": "Card text, under “The bigger picture”",
+      "text": "Cultural stigma"
+    },
+    {
+      "id": "t58",
+      "where": "Card text, under “The bigger picture”",
+      "text": "From period huts to euphemisms, silence is a health problem in every country."
+    },
+    {
+      "id": "t59",
+      "where": "Heading",
+      "text": "Stories"
+    },
+    {
+      "id": "t60",
+      "where": "Card text, under “Stories”",
+      "text": "How Scotland made period products a right"
+    },
+    {
+      "id": "t61",
+      "where": "Card text, under “Stories”",
+      "text": "“Is 100 the right number?”"
+    },
+    {
+      "id": "t62",
+      "where": "Card text, under “Stories”",
+      "text": "Belts, cups and patents"
+    },
+    {
+      "id": "t63",
+      "where": "Text, under “Stories”",
+      "text": "Every story here so far is drawn from the public record. We are now looking for real voices: clinicians, researchers, teachers, and people with something to say about their own cycle. We will never invent one."
+    },
+    {
+      "id": "t64",
+      "where": "Link or button, under “Stories”",
+      "text": "Take part"
+    },
+    {
+      "id": "t65",
+      "where": "Heading",
+      "text": "Research and resources"
+    },
+    {
+      "id": "t66",
+      "where": "Text, under “Research and resources”",
+      "text": "Go to the source. These are the documents we return to most."
+    },
+    {
+      "id": "t67",
+      "where": "Card text, under “Research and resources”",
+      "text": "2019"
+    },
+    {
+      "id": "t68",
+      "where": "Card text, under “Research and resources”",
+      "text": "What 600,000 real cycles look like"
+    },
+    {
+      "id": "t69",
+      "where": "Card text, under “Research and resources”",
+      "text": "App data from over 124,000 users found an average cycle of 29.3 days. Most of the variation came before ovulation."
+    },
+    {
+      "id": "t70",
+      "where": "Card text, under “Research and resources”",
+      "text": "NPJ Digital Medicine"
+    },
+    {
+      "id": "t71",
+      "where": "Card text, under “Research and resources”",
+      "text": "2021"
+    },
+    {
+      "id": "t72",
+      "where": "Card text, under “Research and resources”",
+      "text": "Defining menstrual health"
+    },
+    {
+      "id": "t73",
+      "where": "Card text, under “Research and resources”",
+      "text": "The definition now used across global health: complete physical, mental and social well-being in relation to the menstrual cycle."
+    },
+    {
+      "id": "t74",
+      "where": "Card text, under “Research and resources”",
+      "text": "Sexual and Reproductive Health Matters"
+    },
+    {
+      "id": "t75",
+      "where": "Card text, under “Research and resources”",
+      "text": "2024"
+    },
+    {
+      "id": "t76",
+      "where": "Card text, under “Research and resources”",
+      "text": "Menstrual health in the world’s schools"
+    },
+    {
+      "id": "t77",
+      "where": "Card text, under “Research and resources”",
+      "text": "The first global look at whether schools teach it, stock products and provide a bin."
+    },
+    {
+      "id": "t78",
+      "where": "Card text, under “Research and resources”",
+      "text": "WHO and UNICEF"
+    },
+    {
+      "id": "t79",
+      "where": "Card text, under “Research and resources”",
+      "text": "2026"
+    },
+    {
+      "id": "t80",
+      "where": "Card text, under “Research and resources”",
+      "text": "Why PCOS is now called PMOS"
+    },
+    {
+      "id": "t81",
+      "where": "Card text, under “Research and resources”",
+      "text": "A global consensus renamed the condition, because ovarian “cysts” were never the point."
+    },
+    {
+      "id": "t82",
+      "where": "Card text, under “Research and resources”",
+      "text": "The Lancet"
+    },
+    {
+      "id": "t83",
+      "where": "Link or button, under “Research and resources”",
+      "text": "All sources and references"
+    },
+    {
+      "id": "t84",
+      "where": "Heading",
+      "text": "A better-informed world starts with understanding."
+    },
+    {
+      "id": "t85",
+      "where": "Text, under “A better-informed world starts with understand…”",
+      "text": "Making menstrual health matter."
+    }
+  ]
+}

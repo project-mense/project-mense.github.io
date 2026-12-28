@@ -1,0 +1,103 @@
+{
+  "title": "Seeking care, and being heard",
+  "short_title": "When and how to seek care",
+  "description": "Signs that a period problem needs attention, and a practical guide to preparing for an appointment.",
+  "intro": "When to ask for help, what to bring, and what to say if the first answer is “that’s normal”.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "seeking-care",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Get help now",
+      "body": ""
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "body": "**Contact local emergency services or go to an emergency department** if you have:"
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "- Sudden, severe pelvic or abdominal pain\n- Bleeding that soaks a pad or tampon every hour for several hours\n- Fainting, confusion, or a racing heart with heavy bleeding\n- Pain or bleeding, and you are or could be pregnant\n- A sudden high fever with rash, vomiting or dizziness while using a tampon, cup or disc[1]\n- Thoughts of harming yourself"
+    },
+    {
+      "type": "text",
+      "heading": "Make an appointment soon",
+      "body": "- Periods stop you doing normal things\n- Pain relief does not work\n- You bleed for more than seven days, or pass large clots[2, 3]\n- You bleed between periods or after sex\n- You have missed three periods in a row, or periods have not started by 15[4, 5]\n- Cycles are often shorter than 21 days or longer than 35[6]\n- Mood symptoms before your period affect your life or safety\n- You have any bleeding after menopause\n- Something has changed and you are worried\n\nThe last one counts. You do not need to reach a threshold to ask a question."
+    },
+    {
+      "type": "text",
+      "heading": "Preparing for an appointment",
+      "body": "**Before you go,** write down:\n\n1. The date your last period started\n2. How long your periods and cycles usually are\n3. Your main symptom, and when in the cycle it happens\n4. What it stops you from doing, in concrete terms\n5. What you have already tried\n6. Medicines, contraception, allergies and conditions\n7. Family history: endometriosis, fibroids, bleeding or clotting problems, PMOS\n8. The one thing you most want from this visit\n\nSay the most important thing first. Appointments are short.\n\n**Swap general words for specific ones.** “My periods are bad” is easy to pass over. “I missed four days of school last month and changed pads every hour” is not."
+    },
+    {
+      "type": "text",
+      "heading": "Questions you can ask",
+      "body": "- What do you think is causing this? What else could it be?\n- What tests would help, and what will they not show?\n- What are my options, including doing nothing for now?\n- What are the benefits and side effects?\n- Could you check my iron levels?\n- When should I come back if this does not work?"
+    },
+    {
+      "type": "text",
+      "heading": "About examinations",
+      "body": "You may be offered a pelvic examination or an internal ultrasound. You can ask why it is needed, ask for a chaperone or someone you trust, ask for a smaller speculum, stop at any point, or say no. Many problems can be investigated without one, especially in young people."
+    },
+    {
+      "type": "text",
+      "heading": "If you are not taken seriously",
+      "body": "It happens, and it is not your fault. You can:\n\n- Say plainly: “This is affecting my daily life, and I would like to know what is causing it.”\n- Ask: “What would need to happen for you to refer me?”\n- Ask for your concern, and any decision not to investigate, to be written in your notes.\n- Bring someone with you.\n- See a different professional."
+    },
+    {
+      "type": "text",
+      "heading": "If care is hard to reach",
+      "body": "Cost, distance, language, disability, immigration status and discrimination can all stand in the way. Depending on where you live, community health centers, school nurses, sexual health clinics, pharmacists and charities may offer free or low-cost support. If you are transgender or non-binary, local LGBTQ+ organizations may know clinicians who are informed and respectful."
+    },
+    {
+      "type": "note",
+      "style": "plain",
+      "body": "MENSE. cannot give individual medical advice or tell you whether your symptoms are serious. If you are unsure, it is always reasonable to ask a health professional."
+    }
+  ],
+  "takeaways": [
+    "Pain or bleeding that limits your life is reason enough to ask for help.",
+    "Dates, patterns and concrete examples make an appointment more useful.",
+    "You can ask for reasons, ask for company, and ask again."
+  ],
+  "references": [
+    {
+      "text": "NHS. Toxic shock syndrome.",
+      "link": "https://www.nhs.uk/conditions/toxic-shock-syndrome/"
+    },
+    {
+      "text": "NHS. Heavy periods.",
+      "link": "https://www.nhs.uk/conditions/heavy-periods/"
+    },
+    {
+      "text": "American College of Obstetricians and Gynecologists. Heavy menstrual bleeding.",
+      "link": "https://www.acog.org/womens-health/faqs/heavy-menstrual-bleeding"
+    },
+    {
+      "text": "NHS. Missed or late periods.",
+      "link": "https://www.nhs.uk/symptoms/missed-or-late-periods/"
+    },
+    {
+      "text": "NHS. Starting your periods.",
+      "link": "https://www.nhs.uk/conditions/periods/starting-periods/"
+    },
+    {
+      "text": "NHS. Irregular periods.",
+      "link": "https://www.nhs.uk/symptoms/irregular-periods/"
+    }
+  ],
+  "related": [
+    "health/period-pain.html",
+    "health/heavy-bleeding.html",
+    "learn/glossary.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "transgender when to see a doctor appointment prepare questions to ask gynecologist urgent help warning signs what to say"
+}

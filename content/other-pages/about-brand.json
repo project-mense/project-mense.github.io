@@ -1,0 +1,164 @@
+{
+  "name": "About: Brand guide",
+  "file": "about/brand.html",
+  "description": "The MENSE. logo, colors, typefaces and section motifs, with guidance on how to use them.",
+  "card_title": "",
+  "card_text": "",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Brand guide"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Brand guide”",
+      "text": "How MENSE. looks and sounds, for anyone making a poster, slide or lesson with it."
+    },
+    {
+      "id": "t3",
+      "where": "Heading",
+      "text": "The logo"
+    },
+    {
+      "id": "t4",
+      "where": "Text, under “The logo”",
+      "text": "The name is always written **MENSE.**, in capitals, with the period. The period is the point. It is a full stop to the whispering, and it is a joke we are happy for you to notice."
+    },
+    {
+      "id": "t5",
+      "where": "List item, under “The logo”",
+      "text": "Leave clear space around the logo equal to the height of the letter M."
+    },
+    {
+      "id": "t6",
+      "where": "List item, under “The logo”",
+      "text": "Use it in oxide, ink or bone. Do not add effects, outlines or gradients."
+    },
+    {
+      "id": "t7",
+      "where": "List item, under “The logo”",
+      "text": "Do not use it to suggest that MENSE. endorses a product or event."
+    },
+    {
+      "id": "t8",
+      "where": "Text, under “The logo”",
+      "text": "Oxide"
+    },
+    {
+      "id": "t9",
+      "where": "Text, under “The logo”",
+      "text": "Bone"
+    },
+    {
+      "id": "t10",
+      "where": "Text, under “The logo”",
+      "text": "Botanical"
+    },
+    {
+      "id": "t11",
+      "where": "Text, under “The logo”",
+      "text": "Clay"
+    },
+    {
+      "id": "t12",
+      "where": "Text, under “The logo”",
+      "text": "Lavender"
+    },
+    {
+      "id": "t13",
+      "where": "Text, under “The logo”",
+      "text": "Ink"
+    },
+    {
+      "id": "t14",
+      "where": "Heading",
+      "text": "Color"
+    },
+    {
+      "id": "t15",
+      "where": "Text, under “Color”",
+      "text": "Bone does most of the work. Oxide is for emphasis. The three softer colors mark sections and phases, one at a time. Text is ink on light colors, and bone on oxide or ink."
+    },
+    {
+      "id": "t16",
+      "where": "Text, under “Color”",
+      "text": "DM Serif Display"
+    },
+    {
+      "id": "t17",
+      "where": "Text, under “Color”",
+      "text": "Headlines and short statements. Sentence case."
+    },
+    {
+      "id": "t18",
+      "where": "Text, under “Color”",
+      "text": "Space Grotesk"
+    },
+    {
+      "id": "t19",
+      "where": "Text, under “Color”",
+      "text": "Labels, buttons, diagrams and data."
+    },
+    {
+      "id": "t20",
+      "where": "Text, under “Color”",
+      "text": "DM Sans, for reading"
+    },
+    {
+      "id": "t21",
+      "where": "Text, under “Color”",
+      "text": "Body text, at 17 pixels or larger."
+    },
+    {
+      "id": "t22",
+      "where": "Heading",
+      "text": "Section motifs"
+    },
+    {
+      "id": "t23",
+      "where": "Text, under “Section motifs”",
+      "text": "Each section has its own pattern, drawn from cells, tissue and tides. None shows a uterus or a drop of blood, on purpose."
+    },
+    {
+      "id": "t24",
+      "where": "Card text, under “Section motifs”",
+      "text": "Explore"
+    },
+    {
+      "id": "t25",
+      "where": "Card text, under “Section motifs”",
+      "text": "Learn"
+    },
+    {
+      "id": "t26",
+      "where": "Card text, under “Section motifs”",
+      "text": "Health"
+    },
+    {
+      "id": "t27",
+      "where": "Card text, under “Section motifs”",
+      "text": "The Bigger Picture"
+    },
+    {
+      "id": "t28",
+      "where": "Card text, under “Section motifs”",
+      "text": "Stories"
+    },
+    {
+      "id": "t29",
+      "where": "Card text, under “Section motifs”",
+      "text": "About"
+    },
+    {
+      "id": "t30",
+      "where": "Heading",
+      "text": "Voice"
+    },
+    {
+      "id": "t31",
+      "where": "Text, under “Voice”",
+      "text": "Clear, calm and direct. We say “period” and “vagina”. We do not say “feminine hygiene” or “that time of the month”. We do not frighten people to get their attention, and we do not cheer them up when they are in pain."
+    }
+  ]
+}

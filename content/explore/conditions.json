@@ -1,0 +1,99 @@
+{
+  "title": "Conditions that affect menstruation",
+  "short_title": "Menstrual conditions",
+  "description": "A map of the most common conditions behind painful, heavy, irregular or missing periods, and where to read more about each.",
+  "intro": "A change in your period is often the first sign that something else is going on. These are the names worth knowing.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "home-conditions",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Why periods are a useful signal",
+      "body": "The American College of Obstetricians and Gynecologists suggests that clinicians treat the menstrual cycle as a vital sign in young people, alongside things like pulse and blood pressure.[1] A cycle depends on the brain, ovaries, thyroid, uterus, blood clotting and nutrition all doing their part. When one of them struggles, the period often shows it."
+    },
+    {
+      "type": "note",
+      "style": "plain",
+      "body": "This page is a map, not a diagnosis. Many of these conditions share symptoms, and it is possible to have more than one."
+    },
+    {
+      "type": "text",
+      "heading": "Conditions at a glance",
+      "body": ""
+    },
+    {
+      "type": "table",
+      "caption": "Common conditions and how they may show up",
+      "table": "| Condition | What it is | Signs people often notice |\n| --- | --- | --- |\n| [Endometriosis](health/endometriosis.html) | Tissue similar to the uterine lining grows outside the uterus | Severe pain in or between periods, pain with sex or bowel movements, fatigue |\n| [PMOS, formerly PCOS](health/pmos.html) | A hormonal and metabolic condition | Irregular or absent periods, extra facial or body hair, acne |\n| Fibroids | Non-cancerous growths in or around the uterus | Heavy or painful periods, pressure, frequent urination |\n| Adenomyosis | Tissue like the lining grows into the muscle of the uterus | Heavy, painful periods, a tender or enlarged uterus |\n| Polyps | Small growths on the lining of the uterus or cervix | Bleeding between periods or after sex |\n| [PMDD](health/pms.html) | Severe premenstrual mood symptoms | Despair, anger or anxiety that lifts after bleeding starts |\n| Bleeding disorders | Blood does not clot as it should | Very heavy periods from the start, easy bruising, nosebleeds |\n| Thyroid disease | Too much or too little thyroid hormone | Changes in timing or flow, with tiredness, weight or temperature changes |"
+    },
+    {
+      "type": "text",
+      "heading": "Fibroids",
+      "body": "Fibroids are growths of muscle and fibrous tissue. They are common and are not cancer. Many people never know they have them. When they do cause trouble, it can be heavy or painful periods, back pain, or a need to urinate often.[2] Treatment depends on symptoms and may not be needed at all."
+    },
+    {
+      "type": "text",
+      "heading": "Adenomyosis",
+      "body": "In adenomyosis, tissue like the lining grows into the muscle wall of the uterus. It can occur alongside endometriosis or fibroids and is often confused with them.[3, 4]"
+    },
+    {
+      "type": "text",
+      "heading": "Bleeding disorders",
+      "body": "For some teenagers, very heavy periods are the first sign of a clotting condition such as von Willebrand disease. ACOG advises clinicians to consider testing adolescents who have heavy bleeding.[5] If heavy periods run in your family, say so. “We all bleed like this” can be a clue."
+    },
+    {
+      "type": "text",
+      "heading": "Infection and other causes",
+      "body": "Pelvic inflammatory disease can cause pelvic pain and bleeding between periods and needs prompt antibiotics. Some medicines, including blood thinners, and the copper IUD can also make periods heavier.[4]"
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "body": "**Any bleeding after menopause should be checked promptly.** So should bleeding after sex or between periods that keeps happening. Most causes are not serious, and the ones that are respond better when found early."
+    },
+    {
+      "type": "note",
+      "style": "uncertain",
+      "body": "Many of these conditions have been studied far less than their impact deserves. Causes are often only partly understood, and diagnosis can take years. Read about [the research gap](bigger-picture/healthcare-and-research.html)."
+    }
+  ],
+  "takeaways": [
+    "A change in your cycle can be an early sign of a wider health condition.",
+    "Several conditions share symptoms, so diagnosis needs a professional.",
+    "Bleeding after menopause always needs to be checked."
+  ],
+  "references": [
+    {
+      "text": "ACOG Committee Opinion No. 651 (2015). Menstruation in girls and adolescents: using the menstrual cycle as a vital sign. Obstetrics & Gynecology, 126.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/26595586/"
+    },
+    {
+      "text": "NHS. Fibroids.",
+      "link": "https://www.nhs.uk/conditions/fibroids/"
+    },
+    {
+      "text": "NHS. Endometriosis.",
+      "link": "https://www.nhs.uk/conditions/endometriosis/"
+    },
+    {
+      "text": "American College of Obstetricians and Gynecologists. Heavy menstrual bleeding.",
+      "link": "https://www.acog.org/womens-health/faqs/heavy-menstrual-bleeding"
+    },
+    {
+      "text": "ACOG Committee Opinion No. 785 (2019). Screening and management of bleeding disorders in adolescents with heavy menstrual bleeding. Obstetrics & Gynecology, 134.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/31441825/"
+    }
+  ],
+  "related": [
+    "health/endometriosis.html",
+    "health/pmos.html",
+    "health/seeking-care.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "conditions disorders fibroids adenomyosis polyps endometriosis pcos pmos pmdd thyroid bleeding disorder von willebrand"
+}

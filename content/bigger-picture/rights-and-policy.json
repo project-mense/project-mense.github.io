@@ -1,0 +1,126 @@
+{
+  "title": "Whose right is it?",
+  "short_title": "Rights, policy and advocacy",
+  "description": "How menstrual health became a human rights question, what governments have tried, and how to push for change where you live.",
+  "intro": "No human rights treaty mentions menstruation by name. Courts, parliaments and campaigners have been reading between the lines.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "rights-and-policy",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "A health issue, not a hygiene issue",
+      "body": "In 2022, the World Health Organization called for menstrual health to be recognized as a matter of health and human rights, rather than hygiene.[1] The distinction is practical. Hygiene is a private chore. Health is something governments have duties about.\n\nIn July 2024 the UN Human Rights Council adopted a resolution on menstrual hygiene management, human rights and gender equality. It calls for access to affordable products, adequate water and sanitation, lower or no taxes on products, and education.[2, 3]\n\nThe rights involved are familiar ones: health, education, water and sanitation, work, dignity, and freedom from discrimination.[4]"
+    },
+    {
+      "type": "text",
+      "heading": "What governments have tried",
+      "body": ""
+    },
+    {
+      "type": "table",
+      "caption": "Policy approaches and what to ask about them",
+      "table": "| Approach | Example | Worth asking |\n| --- | --- | --- |\n| Remove tax | Kenya, 2004, the first country to do so[5] | Did prices fall? Does it reach people with no money? |\n| Free products for everyone | Scotland, in force from August 2022[6] | Are they easy to find, and is there a choice? |\n| Free products in schools | Kenya’s 2017 law;[7] New Zealand’s Ikura program[8] | Is the supply reliable? What about holidays? |\n| Free products at work | Canada, federally regulated workplaces, 2023[9] | Who is left out? |\n| Insurance cover | France, reusable products, from October 2026[10] | Can people find approved products? |\n| Court rulings | India, Supreme Court, January 2026[11] | Who checks that it happens? |\n| Menstrual leave | Spain, 2023; Japan, since 1947[12] | Do people feel safe using it? |"
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "You can find more notes by country on [the world map](bigger-picture/world-map.html)."
+    },
+    {
+      "type": "text",
+      "heading": "India: a right to life",
+      "body": "On January 30, 2026, India’s Supreme Court linked menstrual health to the constitutional right to life and to the right to education. It directed the national government and the states to provide free pads and separate toilets in schools, and kept the case open so that it could check on progress.[11]"
+    },
+    {
+      "type": "text",
+      "heading": "The argument about leave",
+      "body": "Menstrual leave divides people who agree on almost everything else. Supporters say it recognizes real pain. Critics worry that it gives employers a reason not to hire women, a concern raised by unions in Spain.\n\nUse is often low. In Japan, a 2020 government survey found that 0.9% of eligible workers had taken it.[12] A right that people are afraid to use is not much of a right. Flexible work, good sick pay and proper treatment for pain may help more people, with less exposure."
+    },
+    {
+      "type": "text",
+      "heading": "A law is a beginning",
+      "body": "The gap between passing a law and living under it is where much of the work lies. Products need budgets, storage, transport and bins. In Kenya, campaigners say supplies to schools are patchy.[5] In Nepal, making chhaupadi a crime did not reliably change behavior.[13]"
+    },
+    {
+      "type": "text",
+      "heading": "How to push for change",
+      "body": "- **Find out what already exists.** Many places have rules that nobody follows.\n- **Choose one decision-maker** and one request.\n- **Bring evidence and people.** One figure, one story, shared with permission.\n- **Cost it.** Someone will ask.\n- **Work with those most affected**, and pay them for their time if you can.\n- **Follow up** in three months, and again in six."
+    },
+    {
+      "type": "note",
+      "style": "uncertain",
+      "body": "Many policies are new and few have been carefully evaluated. We know far more about what governments have promised than about what has worked."
+    }
+  ],
+  "takeaways": [
+    "WHO and the UN Human Rights Council treat menstrual health as a rights issue.",
+    "Tax cuts, free products, court rulings and leave each solve different problems.",
+    "Budgets and follow-up decide whether a law changes anything."
+  ],
+  "references": [
+    {
+      "text": "World Health Organization (2022). WHO statement on menstrual health and rights.",
+      "link": "https://www.who.int/news/item/22-06-2022-who-statement-on-menstrual-health-and-rights"
+    },
+    {
+      "text": "United Nations Human Rights Council (2024). Resolution 56/11: Menstrual hygiene management, human rights and gender equality.",
+      "link": "https://docs.un.org/en/A/HRC/RES/56/11"
+    },
+    {
+      "text": "WHO Regional Office for Europe (2024). Menstrual health is a fundamental human right.",
+      "link": "https://www.who.int/europe/news/item/15-08-2024-menstrual-health-is-a-fundamental-human-right"
+    },
+    {
+      "text": "Babbar K, et al. (2022). Menstrual health is a public health and human rights issue. The Lancet Public Health, 7.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/34717798/"
+    },
+    {
+      "text": "Christian Science Monitor / Thomson Reuters Foundation (2023). Wealth over health: why countries continue to tax tampons.",
+      "link": "https://www.csmonitor.com/Business/2023/0602/Wealth-over-health-Why-countries-continue-to-tax-tampons"
+    },
+    {
+      "text": "Scottish Government (15 August 2022). Period Products Act comes into force.",
+      "link": "https://www.gov.scot/news/period-products-act-comes-into-force/"
+    },
+    {
+      "text": "BBC News (22 June 2017). Kenya’s schoolgirls to get free sanitary pads from government.",
+      "link": "https://www.bbc.com/news/world-africa-40365691"
+    },
+    {
+      "text": "New Zealand Ministry of Education. Period products in schools (Ikura | Manaakitia te whare tangata).",
+      "link": "https://www.education.govt.nz/education-professionals/schools-year-0-13/administration-and-management/period-products-schools"
+    },
+    {
+      "text": "Government of Canada (2023). Menstrual products now available at no cost to employees in federally regulated workplaces.",
+      "link": "https://www.canada.ca/en/employment-social-development/news/2023/12/menstrual-products-now-available-at-no-cost-to-employees-in-federally-regulated-workplaces.html"
+    },
+    {
+      "text": "Ministère de la Santé, France (2026). Reusable period products covered by health insurance from October 1, 2026.",
+      "link": "https://sante.gouv.fr/lutte-contre-la-precarite-menstruelle-entree-en-vigueur-de-la-prise-en-charge-des-protections-periodiques-reutilisables-par-lassurance-maladie-compter-du-1er-octobre-2026"
+    },
+    {
+      "text": "Supreme Court of India (30 January 2026). Dr. Jaya Thakur v. Government of India, 2026 INSC 97. Reported by Supreme Court Observer.",
+      "link": "https://www.scobserver.in/journal/supreme-court-directs-implementation-of-menstrual-health-facilities-in-schools/"
+    },
+    {
+      "text": "Agence France-Presse, via Medical Xpress (2023). The global push for paid menstrual leave.",
+      "link": "https://medicalxpress.com/news/2023-02-global-paid-menstrual.html"
+    },
+    {
+      "text": "Study of chhaupadi knowledge and practice in Nepal after criminalization. PubMed Central, PMC6287853.",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6287853/"
+    }
+  ],
+  "related": [
+    "bigger-picture/world-map.html",
+    "stories/scotland.html",
+    "bigger-picture/period-poverty.html"
+  ],
+  "health_information": false,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "human rights policy law menstrual leave free products un human rights council advocacy campaign how to help tax"
+}

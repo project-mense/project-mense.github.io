@@ -1,0 +1,174 @@
+{
+  "name": "Stories: Share a story",
+  "file": "stories/share.html",
+  "description": "How MENSE. plans to collect personal stories safely, and two interview guides you can use with friends, family or your community.",
+  "card_title": "Share a story",
+  "card_text": "How we plan to collect stories, and two interview guides you can use now.",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Your story, on your terms"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Your story, on your terms”",
+      "text": "We want this section to hold real voices. So far it holds none, because we have not collected any yet, and we will not invent them."
+    },
+    {
+      "id": "t3",
+      "where": "Heading",
+      "text": "An open call, not open yet"
+    },
+    {
+      "id": "t4",
+      "where": "Text, under “An open call, not open yet”",
+      "text": "We are interested in first periods, late diagnoses, products that changed something, traditions worth keeping, rules that were broken for good reasons, and the people who helped. We welcome every gender, age, culture and language."
+    },
+    {
+      "id": "t5",
+      "where": "Text, under “An open call, not open yet”",
+      "text": "We cannot take submissions yet, because there is no contact address in place. When there is, it will appear on the [contact page](about/contact.html). Until then, you can use the guides below to record stories in your own family or community."
+    },
+    {
+      "id": "t6",
+      "where": "Heading",
+      "text": "What we promise"
+    },
+    {
+      "id": "t7",
+      "where": "List item, under “What we promise”",
+      "text": "You decide whether to be named. Anonymous is fine."
+    },
+    {
+      "id": "t8",
+      "where": "List item, under “What we promise”",
+      "text": "You see the final version and approve it before it appears."
+    },
+    {
+      "id": "t9",
+      "where": "List item, under “What we promise”",
+      "text": "You can change your mind at any time, and we will take it down."
+    },
+    {
+      "id": "t10",
+      "where": "List item, under “What we promise”",
+      "text": "We will not publish anything by a person under 18 without a parent or guardian’s consent as well as their own."
+    },
+    {
+      "id": "t11",
+      "where": "List item, under “What we promise”",
+      "text": "We will label personal stories as personal. They sit alongside medical evidence and do not replace it."
+    },
+    {
+      "id": "t12",
+      "where": "Heading",
+      "text": "Guide one: talking across generations"
+    },
+    {
+      "id": "t13",
+      "where": "Text, under “Guide one: talking across generations”",
+      "text": "For a conversation with a parent, grandparent, aunt, neighbor or friend."
+    },
+    {
+      "id": "t14",
+      "where": "List item, under “Guide one: talking across generations”",
+      "text": "What did people call it when you were young?"
+    },
+    {
+      "id": "t15",
+      "where": "List item, under “Guide one: talking across generations”",
+      "text": "Who told you about it first, and what did they say?"
+    },
+    {
+      "id": "t16",
+      "where": "List item, under “Guide one: talking across generations”",
+      "text": "What did you use? Where did you get it?"
+    },
+    {
+      "id": "t17",
+      "where": "List item, under “Guide one: talking across generations”",
+      "text": "Was there anything you were not allowed to do?"
+    },
+    {
+      "id": "t18",
+      "where": "List item, under “Guide one: talking across generations”",
+      "text": "Did you ever talk about it with boys or men?"
+    },
+    {
+      "id": "t19",
+      "where": "List item, under “Guide one: talking across generations”",
+      "text": "Did you go to a doctor about it? What happened?"
+    },
+    {
+      "id": "t20",
+      "where": "List item, under “Guide one: talking across generations”",
+      "text": "What do you wish you had known?"
+    },
+    {
+      "id": "t21",
+      "where": "List item, under “Guide one: talking across generations”",
+      "text": "What would you like to be different for people now?"
+    },
+    {
+      "id": "t22",
+      "where": "Heading",
+      "text": "Guide two: people who shape things"
+    },
+    {
+      "id": "t23",
+      "where": "Text, under “Guide two: people who shape things”",
+      "text": "For a teacher, nurse, shopkeeper, coach, faith leader, manager or local official."
+    },
+    {
+      "id": "t24",
+      "where": "List item, under “Guide two: people who shape things”",
+      "text": "How does menstruation come up in your work, if at all?"
+    },
+    {
+      "id": "t25",
+      "where": "List item, under “Guide two: people who shape things”",
+      "text": "What happens here if someone starts their period unexpectedly?"
+    },
+    {
+      "id": "t26",
+      "where": "List item, under “Guide two: people who shape things”",
+      "text": "Who decides whether products are provided? Who pays?"
+    },
+    {
+      "id": "t27",
+      "where": "List item, under “Guide two: people who shape things”",
+      "text": "Has anyone ever asked you to change something? What happened?"
+    },
+    {
+      "id": "t28",
+      "where": "List item, under “Guide two: people who shape things”",
+      "text": "What stops you from doing more?"
+    },
+    {
+      "id": "t29",
+      "where": "List item, under “Guide two: people who shape things”",
+      "text": "What would make it easier?"
+    },
+    {
+      "id": "t30",
+      "where": "List item, under “Guide two: people who shape things”",
+      "text": "Who else should we talk to?"
+    },
+    {
+      "id": "t31",
+      "where": "Heading",
+      "text": "Asking for consent"
+    },
+    {
+      "id": "t32",
+      "where": "Text, under “Asking for consent”",
+      "text": "Explain what the recording is for, where it will go and who will see it. Say that they can skip any question or stop. Ask again at the end, once they know what they have said. Store recordings somewhere private, and delete what you do not need."
+    },
+    {
+      "id": "t33",
+      "where": "Text, under “Asking for consent”",
+      "text": "If someone tells you about abuse, danger or a serious health problem, listen, believe them and help them reach a trusted adult or professional. A story can wait."
+    }
+  ]
+}

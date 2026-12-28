@@ -1,0 +1,219 @@
+{
+  "name": "About: mission",
+  "file": "about/index.html",
+  "description": "MENSE. is an independent educational and public health initiative led by two students. Our mission, vision, values and why we exist.",
+  "card_title": "",
+  "card_text": "",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "About MENSE."
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “About MENSE.”",
+      "text": "An independent educational initiative with one stubborn idea: your body is worth understanding."
+    },
+    {
+      "id": "t3",
+      "where": "Heading",
+      "text": "Our mission"
+    },
+    {
+      "id": "t4",
+      "where": "Text, under “Our mission”",
+      "text": "To make accurate, clear and free information about menstrual health available to anyone who wants it, and to treat the subject with the seriousness it deserves."
+    },
+    {
+      "id": "t5",
+      "where": "Heading",
+      "text": "Our vision"
+    },
+    {
+      "id": "t6",
+      "where": "Text, under “Our vision”",
+      "text": "A world where nobody is frightened by a first period, ashamed of an ordinary one, or ignored about a painful one."
+    },
+    {
+      "id": "t7",
+      "where": "Heading",
+      "text": "Why we exist"
+    },
+    {
+      "id": "t8",
+      "where": "Text, under “Why we exist”",
+      "text": "Menstruation is one of the most common experiences in human life, and one of the least explained. Science classes skip it. Families lower their voices. Doctors run out of time. Searches lead to forums, or to companies with something to sell."
+    },
+    {
+      "id": "t9",
+      "where": "Text, under “Why we exist”",
+      "text": "We wanted a place that puts the biology and the politics side by side, because people live with both at once. The cramps are physiology. The missing school bathroom is policy. MENSE. covers both, says where each fact comes from, and says so when the answer is not known."
+    },
+    {
+      "id": "t10",
+      "where": "Text, under “Why we exist”",
+      "text": "MENSE. is not a period tracker, a clinic, a brand or a medical provider. It sells nothing, carries no advertising and has no sponsors."
+    },
+    {
+      "id": "t11",
+      "where": "Heading",
+      "text": "What we hold to"
+    },
+    {
+      "id": "t12",
+      "where": "Label, under “What we hold to”",
+      "text": "Evidence first"
+    },
+    {
+      "id": "t13",
+      "where": "Text, under “What we hold to”",
+      "text": "We cite sources, prefer systematic reviews and official guidance, and mark what is uncertain."
+    },
+    {
+      "id": "t14",
+      "where": "Label, under “What we hold to”",
+      "text": "Plain words"
+    },
+    {
+      "id": "t15",
+      "where": "Text, under “What we hold to”",
+      "text": "If a term is needed, we explain it. If it is not, we leave it out."
+    },
+    {
+      "id": "t16",
+      "where": "Label, under “What we hold to”",
+      "text": "Everyone who menstruates"
+    },
+    {
+      "id": "t17",
+      "where": "Text, under “What we hold to”",
+      "text": "Not all women menstruate, and not everyone who menstruates is a woman. We write with that in mind, and use a study’s own wording when we report who it included."
+    },
+    {
+      "id": "t18",
+      "where": "Label, under “What we hold to”",
+      "text": "No shame"
+    },
+    {
+      "id": "t19",
+      "where": "Text, under “What we hold to”",
+      "text": "We use real names for body parts and real words for what they do."
+    },
+    {
+      "id": "t20",
+      "where": "Label, under “What we hold to”",
+      "text": "Privacy by default"
+    },
+    {
+      "id": "t21",
+      "where": "Text, under “What we hold to”",
+      "text": "No accounts, no tracking, no questions about your body."
+    },
+    {
+      "id": "t22",
+      "where": "Label, under “What we hold to”",
+      "text": "Honest gaps"
+    },
+    {
+      "id": "t23",
+      "where": "Text, under “What we hold to”",
+      "text": "We would rather leave a space blank than fill it with something we made up."
+    },
+    {
+      "id": "t24",
+      "where": "Heading",
+      "text": "More about us"
+    },
+    {
+      "id": "t25",
+      "where": "Card text, under “More about us”",
+      "text": "Contributors"
+    },
+    {
+      "id": "t26",
+      "where": "Card text, under “More about us”",
+      "text": "The people behind the project"
+    },
+    {
+      "id": "t27",
+      "where": "Card text, under “More about us”",
+      "text": "Open"
+    },
+    {
+      "id": "t28",
+      "where": "Card text, under “More about us”",
+      "text": "Editorial standards"
+    },
+    {
+      "id": "t29",
+      "where": "Card text, under “More about us”",
+      "text": "How we write, check, correct and review"
+    },
+    {
+      "id": "t30",
+      "where": "Card text, under “More about us”",
+      "text": "Open"
+    },
+    {
+      "id": "t31",
+      "where": "Card text, under “More about us”",
+      "text": "Sources and references"
+    },
+    {
+      "id": "t32",
+      "where": "Card text, under “More about us”",
+      "text": "Everything we cite, in one place"
+    },
+    {
+      "id": "t33",
+      "where": "Card text, under “More about us”",
+      "text": "Open"
+    },
+    {
+      "id": "t34",
+      "where": "Card text, under “More about us”",
+      "text": "Brand guide"
+    },
+    {
+      "id": "t35",
+      "where": "Card text, under “More about us”",
+      "text": "The logo, colors and type, and how to use them"
+    },
+    {
+      "id": "t36",
+      "where": "Card text, under “More about us”",
+      "text": "Open"
+    },
+    {
+      "id": "t37",
+      "where": "Card text, under “More about us”",
+      "text": "Privacy and disclaimer"
+    },
+    {
+      "id": "t38",
+      "where": "Card text, under “More about us”",
+      "text": "What we collect: nothing"
+    },
+    {
+      "id": "t39",
+      "where": "Card text, under “More about us”",
+      "text": "Open"
+    },
+    {
+      "id": "t40",
+      "where": "Card text, under “More about us”",
+      "text": "Contact"
+    },
+    {
+      "id": "t41",
+      "where": "Card text, under “More about us”",
+      "text": "Corrections, ideas and collaborations"
+    },
+    {
+      "id": "t42",
+      "where": "Card text, under “More about us”",
+      "text": "Open"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "title": "One hundred tampons for a week in space",
+  "short_title": "One hundred tampons",
+  "description": "When NASA prepared to send Sally Ride to space, the engineers had a question about tampons. What the story says about who gets to design things.",
+  "intro": "They could put a person in orbit. They could not work out how many tampons that person would need.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "one-hundred-tampons",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The question",
+      "body": "In June 1983, Sally Ride became the first American woman in space. Ride was a physicist, and had helped to develop the shuttle’s robotic arm.\n\nWhile planning the flight, engineers had to decide what to pack. The mission would last about a week. They asked Ride whether 100 tampons would be the right number. Ride told them that it would not.[1, 2]"
+    },
+    {
+      "type": "text",
+      "heading": "Why it is funny",
+      "body": "It is funny because these were some of the best problem-solvers alive. They had calculated the forces of launch, the heat of reentry and the oxygen needs of a crew. On this subject, they had a guess, and it was a wild one.\n\nTo be fair to them, they asked. That is more than many institutions have managed."
+    },
+    {
+      "type": "text",
+      "heading": "Why it is not only funny",
+      "body": "Menstruation had once been raised as a question over whether women were suited to spaceflight at all. A 1964 report did so, and engineers later worried that weightlessness might make menstrual fluid flow backward into the abdomen.[3] Women in the astronaut corps were less worried. Nobody could settle it until someone who menstruated had flown.\n\nWomen flew, and the feared problem did not appear.[3] Today, many astronauts use hormonal contraception to pause bleeding on long missions, and others do not."
+    },
+    {
+      "type": "text",
+      "heading": "A design lesson",
+      "body": "The engineers were not careless. They were missing a colleague. When a team does not include people who know a thing from the inside, its ignorance is hard to see, because everyone shares it.\n\nThe same gap shows up closer to home:\n\n- Public toilets built without bins\n- School bathrooms without locks\n- Uniform rules that insist on white shorts or trousers\n- Medicines tested without recording where people were in their cycle\n\nNone of these takes a rocket scientist to fix. It takes someone in the room who can say: no, that would not be the right number."
+    },
+    {
+      "type": "note",
+      "style": "plain",
+      "body": "Ride told this story in an oral history interview recorded by NASA in 2002. The interview covers a remarkable career, and the tampons take up only a few lines of it."
+    }
+  ],
+  "takeaways": [
+    "NASA engineers asked Sally Ride if 100 tampons would be right for a one-week flight.",
+    "Untested assumptions about menstruation once counted against women as astronauts.",
+    "Teams design better when the people affected are part of them."
+  ],
+  "references": [
+    {
+      "text": "Ride SK, interviewed by Rebecca Wright (22 October 2002). NASA Johnson Space Center Oral History Project.",
+      "link": "https://historycollection.jsc.nasa.gov/JSCHistoryPortal/history/oral_histories/RideSK/RideSK_10-22-02.htm"
+    },
+    {
+      "text": "University of California San Diego. 20 things you might not know about Sally Ride.",
+      "link": "https://today.ucsd.edu/story/20-things-you-might-not-know-about-sally-ride"
+    },
+    {
+      "text": "Popular Science. A brief history of menstruating in space.",
+      "link": "https://www.popsci.com/brief-history-menstruating-in-space"
+    }
+  ],
+  "related": [
+    "stories/products-history.html",
+    "bigger-picture/healthcare-and-research.html",
+    "explore/products.html"
+  ],
+  "health_information": false,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "sally ride nasa tampons space astronaut history women in science"
+}

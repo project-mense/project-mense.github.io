@@ -1,0 +1,104 @@
+{
+  "title": "The research that never happened",
+  "short_title": "Healthcare and research gaps",
+  "description": "Why menstrual health is under-studied, how that affects care, and which questions still have no good answer.",
+  "intro": "Until recently, hardly anyone had tested menstrual products with blood. That tells you a lot about whose questions science has asked.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "healthcare-and-research",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "A gap you can measure",
+      "body": "In 2023, researchers in the United States published a comparison of how much different menstrual products hold, using donated human red blood cells. They noted that only tampons go through industry-regulated absorbency testing.[1] Clinicians had long judged heavy bleeding by asking how many products a person used, without knowing what those products could hold.\n\nThis is a small example of a large pattern."
+    },
+    {
+      "type": "text",
+      "heading": "Follow the funding",
+      "body": "A 2021 study compared funding from the US National Institutes of Health with the burden of each disease. Where a disease mainly affected one sex, funding favored men in nearly three-quarters of cases.[2]\n\nResearchers who gathered to review the science of menstruation concluded that women’s health had been held back by a poor understanding of basic uterine and menstrual physiology.[3] That is a striking thing to say about something that around half the population experiences."
+    },
+    {
+      "type": "text",
+      "heading": "From missing research to missed diagnosis",
+      "body": "WHO reports that it takes 4 to 12 years on average to be diagnosed with endometriosis.[4] PMOS, which affects around one in eight women, went by a misleading name until 2026, which the experts behind the change said had contributed to delayed diagnosis.[5]\n\nPeriod pain is so common, and so often dismissed, that a major review found it neglected by health professionals, by pain researchers and by patients themselves, who had learned to accept it.[6]"
+    },
+    {
+      "type": "text",
+      "heading": "Not equally neglected",
+      "body": "The gap is not the same for everyone.\n\n- **Income and place.** Most research comes from high-income countries. Diagnosis and treatment of endometriosis are limited in many settings, especially in low- and middle-income countries.[4]\n- **Race.** A 2016 US study found that false beliefs about biological differences were linked to underestimating the pain of Black patients.[7] It did not look at menstrual pain, but there is no reason to assume that menstrual care is exempt.\n- **Age.** Teenagers are often told to wait and see. Studies of adult women outside the school years are scarce in low- and middle-income countries.[8]\n- **Gender.** Trans men and non-binary people are rarely counted in menstrual research.\n- **Disability.** People who need help with menstrual care are seldom asked about it."
+    },
+    {
+      "type": "text",
+      "heading": "Questions still open",
+      "body": "1. What causes endometriosis, and can it be detected without surgery?\n2. Why do some bodies react so strongly to normal hormone changes?\n3. What is a typical cycle in populations that have not been studied?\n4. How do chemicals in products behave over decades of use?\n5. Could menstrual fluid be used to detect disease?\n6. How do vaccines, illnesses and common medicines affect cycles? Trials have rarely asked."
+    },
+    {
+      "type": "text",
+      "heading": "What is changing",
+      "body": "There are good signs. Menstrual questions are being added to national surveys.[9] Large anonymous datasets have shown how much real cycles vary.[10] Patients are helping to set research priorities, as they did in renaming PMOS."
+    },
+    {
+      "type": "note",
+      "style": "uncertain",
+      "body": "More data is not automatically better data. Period apps hold intimate information. Research needs clear consent, strong privacy and people from outside the groups that are easiest to reach."
+    }
+  ],
+  "takeaways": [
+    "Funding for conditions that mainly affect women tends to be lower than their burden would suggest.",
+    "Gaps in research become delays in diagnosis.",
+    "The gap is wider for people who are poorer, racialized, disabled, very young or transgender."
+  ],
+  "references": [
+    {
+      "text": "DeLoughery E, et al. (2024). Red blood cell capacity of modern menstrual products: considerations for assessing heavy menstrual bleeding. BMJ Sexual & Reproductive Health, 50.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/37550075/"
+    },
+    {
+      "text": "Mirin AA. (2021). Gender disparity in the funding of diseases by the U.S. National Institutes of Health. Journal of Women’s Health, 30.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/33232627/"
+    },
+    {
+      "text": "Critchley HOD, et al. (2020). Menstruation: science and society. American Journal of Obstetrics and Gynecology, 223.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/32707266/"
+    },
+    {
+      "text": "World Health Organization. Endometriosis: fact sheet.",
+      "link": "https://www.who.int/news-room/fact-sheets/detail/endometriosis"
+    },
+    {
+      "text": "Teede HJ, et al. (2026). Polyendocrine metabolic ovarian syndrome, the new name for polycystic ovary syndrome: a multistep global consensus process. The Lancet, 407.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42119588/"
+    },
+    {
+      "text": "Iacovides S, Avidon I, Baker FC. (2015). What we know about primary dysmenorrhea today: a critical review. Human Reproduction Update, 21.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/26346058/"
+    },
+    {
+      "text": "Hoffman KM, et al. (2016). Racial bias in pain assessment and treatment recommendations. PNAS, 113.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/27044069/"
+    },
+    {
+      "text": "Hennegan J, et al. (2019). Women’s and girls’ experiences of menstruation in low- and middle-income countries: a systematic review and qualitative metasynthesis. PLoS Medicine, 16.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/31095568/"
+    },
+    {
+      "text": "WHO/UNICEF Joint Monitoring Programme. Menstrual health: monitoring and indicators.",
+      "link": "https://washdata.org/topics/menstrual-health"
+    },
+    {
+      "text": "Bull JR, et al. (2019). Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles. NPJ Digital Medicine, 2.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/31482137/"
+    }
+  ],
+  "related": [
+    "health/endometriosis.html",
+    "bigger-picture/world-map.html",
+    "health/pmos.html"
+  ],
+  "health_information": false,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "research gap funding bias medical gender inequality race diagnosis delay healthcare inequality nih"
+}

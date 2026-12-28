@@ -1,0 +1,84 @@
+{
+  "name": "The Bigger Picture: section page",
+  "file": "bigger-picture/index.html",
+  "description": "Period poverty, education, stigma, research gaps, rights and policy: why menstrual health is a public issue. Includes a country-by-country world map.",
+  "card_title": "",
+  "card_text": "",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "The Bigger Picture"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “The Bigger Picture”",
+      "text": "A period happens in a body. Whether it is manageable depends on money, plumbing, laws, schools and who is listening."
+    },
+    {
+      "id": "t3",
+      "where": "Card text, under “The Bigger Picture”",
+      "text": "Choose a country"
+    },
+    {
+      "id": "t4",
+      "where": "Card text, under “The Bigger Picture”",
+      "text": "Of 218 countries and territories, 61 have published any direct data on menstrual health. See where, and see who has never been asked."
+    },
+    {
+      "id": "t5",
+      "where": "Card text, under “The Bigger Picture”",
+      "text": "Open the world map →"
+    },
+    {
+      "id": "t6",
+      "where": "Card text, under “The Bigger Picture”",
+      "text": "What a period costs"
+    },
+    {
+      "id": "t7",
+      "where": "Card text, under “The Bigger Picture”",
+      "text": "Period poverty, in rich countries as well as poor ones."
+    },
+    {
+      "id": "t8",
+      "where": "Card text, under “The Bigger Picture”",
+      "text": "What schools leave out"
+    },
+    {
+      "id": "t9",
+      "where": "Card text, under “The Bigger Picture”",
+      "text": "Only about two in five schools teach menstrual health."
+    },
+    {
+      "id": "t10",
+      "where": "Card text, under “The Bigger Picture”",
+      "text": "Why we whisper"
+    },
+    {
+      "id": "t11",
+      "where": "Card text, under “The Bigger Picture”",
+      "text": "How silence is learned, and what it costs."
+    },
+    {
+      "id": "t12",
+      "where": "Card text, under “The Bigger Picture”",
+      "text": "The research that never happened"
+    },
+    {
+      "id": "t13",
+      "where": "Card text, under “The Bigger Picture”",
+      "text": "Healthcare inequality and the questions science did not ask."
+    },
+    {
+      "id": "t14",
+      "where": "Card text, under “The Bigger Picture”",
+      "text": "Whose right is it?"
+    },
+    {
+      "id": "t15",
+      "where": "Card text, under “The Bigger Picture”",
+      "text": "Human rights, public policy, and how to push for change."
+    }
+  ]
+}

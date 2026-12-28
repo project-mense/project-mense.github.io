@@ -1,0 +1,71 @@
+{
+  "title": "The flowers that blamed women",
+  "short_title": "The menotoxin affair",
+  "description": "In 1919 a respected doctor decided that menstruating women gave off a poison. Science took decades to let go of the idea.",
+  "intro": "A famous doctor, a bunch of roses, and a theory that should have died the next morning.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "menotoxin",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The roses",
+      "body": "Béla Schick was no crank. The pediatrician had already given his name to the Schick test, which showed who was immune to diphtheria and helped to save many children’s lives.\n\nAs he told it, he handed a bouquet of roses to a maid one day and found them withered the next. She said that this always happened when she had her period.[1]\n\nHe could have asked about the water. Instead, he designed an experiment."
+    },
+    {
+      "type": "text",
+      "heading": "The experiment",
+      "body": "Schick had the maid and another woman, who was not menstruating, handle fresh flowers. He tried it with gloves. He tested sweat and blood. The results contradicted one another, and at times menstruation seemed to make no difference or even to help. He concluded all the same that menstruating women gave off a plant poison.[1]\n\nIn 1920 he published the idea. The supposed substance was called **menotoxin**."
+    },
+    {
+      "type": "text",
+      "heading": "The laboratory joins in",
+      "body": "In 1923, at Johns Hopkins University, David Macht and Dorothy Lubin published a study of “menstrual toxin” and its effects on plants.[2] They tested blood, saliva, sweat, tears and even breath. Those results conflicted too.[1]\n\nOther researchers injected menstrual blood into animals. When animals became ill, few asked the obvious question of whether the samples were contaminated with bacteria.[3]"
+    },
+    {
+      "type": "text",
+      "heading": "Why it lasted",
+      "body": "It is tempting to file this under bad old science. The method is worth a closer look, because the mistake is a common one.\n\n- **The conclusion came first.** Folklore already said that menstruating women spoiled wine, bread and flowers.\n- **Conflicting results were explained away.**\n- **Nobody asked the maid** what she thought was happening, or recorded her name in the versions that have come down to us.\n\nLater work failed to support the idea, but it kept surfacing in medical journals into the 1970s.[3]"
+    },
+    {
+      "type": "text",
+      "heading": "What it left behind",
+      "body": "No such poison has ever been found. Menstrual fluid is [blood, tissue and fluid from the uterine lining](explore/menstruation.html).\n\nAnd yet many people have grown up hearing that they should not touch plants, pickles, dough or altars during a period. The laboratory did not invent that belief. It lent it a white coat."
+    },
+    {
+      "type": "note",
+      "style": "plain",
+      "body": "**A note on the evidence.** Accounts of the original event differ. Some call the woman a maid, others a nurse. We have followed the version described by *The Scientist* and noted where the details are uncertain."
+    }
+  ],
+  "takeaways": [
+    "“Menotoxin” was a supposed poison that has never been shown to exist.",
+    "The experiments gave contradictory results from the start.",
+    "Bias can shape science when a conclusion feels too familiar to question."
+  ],
+  "references": [
+    {
+      "text": "The Scientist (2022). Posies, poison, and periods, early 1920s.",
+      "link": "https://www.the-scientist.com/posies-poison-and-periods-early-1920s-69075"
+    },
+    {
+      "text": "Macht DI, Lubin DS (1923). A phyto-pharmacological study of menstrual toxin. Proceedings of the Society for Experimental Biology and Medicine, 20.",
+      "link": "https://www.ebm-journal.org/journals/experimental-biology-and-medicine/articles/10.3181/00379727-20-125/full"
+    },
+    {
+      "text": "Clancy K (2011). Menstruation is just blood and tissue you ended up not using. Scientific American blogs.",
+      "link": "https://www.scientificamerican.com/blog/context-and-variation/menstruation-blood-and-tissue/"
+    }
+  ],
+  "related": [
+    "bigger-picture/stigma.html",
+    "explore/menstruation.html",
+    "learn/myth-vs-fact.html"
+  ],
+  "health_information": false,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "menotoxin bela schick history flowers wilt poison myth history of menstruation"
+}

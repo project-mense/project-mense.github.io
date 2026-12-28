@@ -1,0 +1,99 @@
+{
+  "name": "Learn: Myth vs. Fact, top of page",
+  "file": "learn/myth-vs-fact.html",
+  "description": "Twelve common beliefs about periods, tested against the evidence. Decide for yourself, then read why.",
+  "card_title": "Myth vs. Fact",
+  "card_text": "Twelve things people say about periods, checked against the evidence.",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Myth vs. Fact"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Myth vs. Fact”",
+      "text": "Twelve things people say about periods. Make your call on each one, then see what the evidence says."
+    },
+    {
+      "id": "t3",
+      "where": "Heading",
+      "text": "Sources and references"
+    },
+    {
+      "id": "t4",
+      "where": "List item, under “Sources and references”",
+      "text": "Munro MG, et al. (2018). The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes. International Journal of Gynecology & Obstetrics, 143. [pubmed.ncbi.nlm.nih.gov/30198563](https://pubmed.ncbi.nlm.nih.gov/30198563/)"
+    },
+    {
+      "id": "t5",
+      "where": "List item, under “Sources and references”",
+      "text": "Bull JR, et al. (2019). Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles. NPJ Digital Medicine, 2. [pubmed.ncbi.nlm.nih.gov/31482137](https://pubmed.ncbi.nlm.nih.gov/31482137/)"
+    },
+    {
+      "id": "t6",
+      "where": "List item, under “Sources and references”",
+      "text": "Yang Z, Schank JC. (2006). Women do not synchronize their menstrual cycles. Human Nature, 17. [pubmed.ncbi.nlm.nih.gov/26181612](https://pubmed.ncbi.nlm.nih.gov/26181612/)"
+    },
+    {
+      "id": "t7",
+      "where": "List item, under “Sources and references”",
+      "text": "Armour M, et al. (2019). Exercise for dysmenorrhoea. Cochrane Database of Systematic Reviews. [pubmed.ncbi.nlm.nih.gov/31538328](https://pubmed.ncbi.nlm.nih.gov/31538328/)"
+    },
+    {
+      "id": "t8",
+      "where": "List item, under “Sources and references”",
+      "text": "Wilcox AJ, Dunson D, Baird DD. (2000). The timing of the “fertile window” in the menstrual cycle: day specific estimates from a prospective study. BMJ, 321. [pubmed.ncbi.nlm.nih.gov/11082086](https://pubmed.ncbi.nlm.nih.gov/11082086/)"
+    },
+    {
+      "id": "t9",
+      "where": "List item, under “Sources and references”",
+      "text": "NHS. Toxic shock syndrome. [nhs.uk/conditions/toxic-shock-syndrome](https://www.nhs.uk/conditions/toxic-shock-syndrome/)"
+    },
+    {
+      "id": "t10",
+      "where": "List item, under “Sources and references”",
+      "text": "U.S. Food and Drug Administration. The facts on tampons and tampon safety. [fda.gov/consumers/consumer-updates/facts-tampons-and-tampon-safety](https://www.fda.gov/consumers/consumer-updates/facts-tampons-and-tampon-safety)"
+    },
+    {
+      "id": "t11",
+      "where": "List item, under “Sources and references”",
+      "text": "Yonkers KA, O’Brien PMS, Eriksson E. (2008). Premenstrual syndrome. The Lancet, 371. [pubmed.ncbi.nlm.nih.gov/18395582](https://pubmed.ncbi.nlm.nih.gov/18395582/)"
+    },
+    {
+      "id": "t12",
+      "where": "List item, under “Sources and references”",
+      "text": "World Health Organization. Endometriosis: fact sheet. [who.int/news-room/fact-sheets/detail/endometriosis](https://www.who.int/news-room/fact-sheets/detail/endometriosis)"
+    },
+    {
+      "id": "t13",
+      "where": "List item, under “Sources and references”",
+      "text": "Fraser IS, et al. (1985). Blood and total fluid content of menstrual discharge. Obstetrics & Gynecology, 65. [pubmed.ncbi.nlm.nih.gov/3969232](https://pubmed.ncbi.nlm.nih.gov/3969232/)"
+    },
+    {
+      "id": "t14",
+      "where": "Text, under “Sources and references”",
+      "text": "**Medical disclaimer.** MENSE. provides general education. It is not a medical provider, and nothing here replaces advice from a qualified health professional."
+    },
+    {
+      "id": "t15",
+      "where": "Heading",
+      "text": "Keep exploring"
+    },
+    {
+      "id": "t16",
+      "where": "Card text, under “Keep exploring”",
+      "text": "Knowledge Quiz"
+    },
+    {
+      "id": "t17",
+      "where": "Card text, under “Keep exploring”",
+      "text": "Ten questions, instant explanations, nothing stored."
+    },
+    {
+      "id": "t18",
+      "where": "Card text, under “Keep exploring”",
+      "text": "Open"
+    }
+  ]
+}

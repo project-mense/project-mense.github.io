@@ -1,0 +1,19 @@
+{
+  "name": "Learn: Glossary, top of page",
+  "file": "learn/glossary.html",
+  "description": "Plain-language definitions of menstrual and reproductive health terms, from amenorrhea to withdrawal bleed.",
+  "card_title": "Menstrual Glossary",
+  "card_text": "Plain-language definitions of the words you will meet here and at the clinic.",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Menstrual Glossary"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Menstrual Glossary”",
+      "text": "The words you will meet on this site, in class and at the clinic, explained without jargon."
+    }
+  ]
+}

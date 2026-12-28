@@ -1,0 +1,115 @@
+{
+  "title": "Reproductive anatomy, plainly drawn",
+  "short_title": "Reproductive anatomy",
+  "description": "The uterus, ovaries, fallopian tubes, cervix, vagina and vulva: where they are, what they do, and the words for each.",
+  "intro": "Many adults cannot label a diagram of this part of the body. That is not a personal failing. It is what happens when the diagram is left out.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "anatomy",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The whole picture",
+      "body": "Most of the organs involved in menstruation sit low in the pelvis, between the bladder at the front and the rectum at the back. Together they are about the size of a fist with two arms."
+    },
+    {
+      "type": "diagram",
+      "diagram": "anatomy",
+      "caption": "**The reproductive system from the front.** Simplified, with the uterus opened to show its lining. You can explore this drawing in the [Anatomy Lab](learn/anatomy-lab.html)."
+    },
+    {
+      "type": "text",
+      "heading": "The uterus",
+      "body": "The **uterus**, or womb, is shaped like an upside-down pear. Its walls are thick muscle, and its inner surface is lined by the endometrium.[1]"
+    },
+    {
+      "type": "definition",
+      "term": "Myometrium",
+      "meaning": "The muscle wall of the uterus. When it contracts, you may feel a cramp."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "The muscle matters every month, not only in childbirth. During a period it tightens to help push the lining out, and that tightening is what many people feel as cramps.[2]\n\nIn most people the uterus tips forward. In many it tips backward. Both are ordinary variations."
+    },
+    {
+      "type": "text",
+      "heading": "The endometrium",
+      "body": "The **endometrium** has two layers. The deep basal layer is permanent. The functional layer above it grows and sheds with each cycle.[3, 4] After a period, the surface repairs itself quickly and without scarring, which researchers study closely because so few adult tissues can do it.[4]"
+    },
+    {
+      "type": "text",
+      "heading": "The ovaries",
+      "body": "There are usually two **ovaries**, each roughly the size and shape of an almond. They do two jobs: they store and release eggs, and they make hormones, mainly estrogen and progesterone.[1]"
+    },
+    {
+      "type": "definition",
+      "term": "Follicle",
+      "meaning": "A small fluid-filled sac in the ovary. Each one holds an immature egg."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "People are born with all the eggs they will ever have. Only a few hundred are released in a lifetime. The rest are gradually reabsorbed."
+    },
+    {
+      "type": "text",
+      "heading": "The fallopian tubes",
+      "body": "The **fallopian tubes** reach from the top corners of the uterus toward the ovaries. They end in soft fringes called fimbriae, which sweep the egg inside after ovulation. If sperm are present, this is usually where fertilization happens."
+    },
+    {
+      "type": "text",
+      "heading": "The cervix and vagina",
+      "body": "The **cervix** is the narrow lower end of the uterus. Its opening is tiny, wide enough to let menstrual fluid out but far too small for a tampon or cup to pass through. Nothing placed in the vagina can get lost in the body.\n\nThe **vagina** is a muscular canal, not an open space. Its walls usually rest against each other. It cleans itself through natural discharge, so washing inside is unnecessary and can cause irritation."
+    },
+    {
+      "type": "text",
+      "heading": "The vulva, which is not the vagina",
+      "body": "Everything you can see on the outside is the **vulva**: the labia, the clitoris, the opening of the urethra (for urine) and the opening of the vagina. The hymen is a thin, flexible fold of tissue at the vaginal opening. It comes in many shapes and cannot show whether someone has had sex."
+    },
+    {
+      "type": "note",
+      "style": "plain",
+      "body": "Using the right words is useful. It helps you describe a symptom precisely, helps a child report something wrong, and removes some of the embarrassment that keeps people from asking for help."
+    },
+    {
+      "type": "text",
+      "heading": "Bodies vary",
+      "body": "Size, position and shape differ from person to person. Some people are born without a uterus or with one shaped differently. Some have had surgery. Some have this anatomy and are not women. A diagram shows a common arrangement, not a requirement."
+    }
+  ],
+  "takeaways": [
+    "The uterus is mostly muscle, and cramps are that muscle contracting.",
+    "The cervix is too narrow for a tampon or cup to pass through.",
+    "The vulva is the outside. The vagina is the canal inside."
+  ],
+  "references": [
+    {
+      "text": "Thiyagarajan DK, Basit H, Jeanmonod R. Physiology, menstrual cycle. StatPearls, NCBI Bookshelf.",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK500020/"
+    },
+    {
+      "text": "NHS. Period pain.",
+      "link": "https://www.nhs.uk/symptoms/period-pain/"
+    },
+    {
+      "text": "Jabbour HN, et al. (2006). Endocrine regulation of menstruation. Endocrine Reviews, 27.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/16160098/"
+    },
+    {
+      "text": "Critchley HOD, et al. (2020). Menstruation: science and society. American Journal of Obstetrics and Gynecology, 223.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/32707266/"
+    }
+  ],
+  "related": [
+    "learn/anatomy-lab.html",
+    "explore/menstruation.html",
+    "learn/glossary.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "uterus ovaries womb fallopian tubes cervix vagina vulva hymen endometrium anatomy where is the uterus"
+}

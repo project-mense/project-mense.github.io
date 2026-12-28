@@ -1,0 +1,94 @@
+{
+  "title": "Pads, cups, tampons and the rest",
+  "short_title": "Menstrual products",
+  "description": "An unbranded comparison of pads, tampons, cups, discs, period underwear and cloth: how they work, how long they last and how to use them safely.",
+  "intro": "There is no best product. There is the one that suits your body, budget, bathroom and day. This guide is not sponsored by anyone.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "products",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "The options side by side",
+      "body": ""
+    },
+    {
+      "type": "table",
+      "caption": "Menstrual products compared",
+      "table": "| Product | How it works | Change or empty | Reusable |\n| --- | --- | --- | --- |\n| Disposable pads | Stick to underwear and absorb | Every 3 to 4 hours, or sooner if wet | No |\n| Cloth pads | Snap or fold onto underwear and absorb | Every 3 to 4 hours, then wash and dry fully | Yes, for years |\n| Tampons | Sit in the vagina and absorb | Every 4 to 8 hours | No |\n| Menstrual cups | Sit in the vagina and collect | Up to 12 hours; follow the maker’s instructions | Yes, for years |\n| Menstrual discs | Sit higher, behind the pubic bone, and collect | Up to 12 hours; follow the maker’s instructions | Some |\n| Period underwear | Absorbent layers built in | Depends on flow; often one pair per half day | Yes |"
+    },
+    {
+      "type": "text",
+      "heading": "How much each one holds",
+      "body": "In 2023, researchers tested 21 products using donated human red blood cells instead of the salt water often used by industry. Discs held the most, at about 61 milliliters on average. Tampons, heavy pads and cups held roughly 20 to 50. Period underwear held about 2.[1]\n\nLabels such as “super” or “heavy” are not always comparable between brands or product types. Only tampons go through standardized absorbency testing.[1]"
+    },
+    {
+      "type": "text",
+      "heading": "Using internal products safely",
+      "body": "Toxic shock syndrome (TSS) is rare and serious. It has been linked to tampons and, less often, to cups.[2] To lower the risk:\n\n- Wash your hands before and after.\n- Use the lowest absorbency you need.\n- Change tampons every 4 to 8 hours.[3]\n- Do not use a tampon when you are not bleeding.\n- Remove it before putting in another."
+    },
+    {
+      "type": "note",
+      "style": "care",
+      "body": "**Get emergency help** if you use a tampon, cup or disc and suddenly have a high fever, a sunburn-like or sandpaper-like rash, vomiting or diarrhea, faintness or confusion. Remove the product and say you were using one.[2]"
+    },
+    {
+      "type": "text",
+      "heading": "Cups and discs",
+      "body": "A 2019 review of 43 studies with about 3,300 participants found that cups were safe and worked about as well as pads or tampons, though many people needed a few cycles to get comfortable.[4] They cost more at first and much less over time. They need clean water for rinsing and a way to boil them between periods.\n\nIf you use an IUD, ask a health professional before using a cup, and break the seal before you pull."
+    },
+    {
+      "type": "text",
+      "heading": "About metals in tampons",
+      "body": "In 2024 a laboratory study found measurable amounts of metals, including lead, in 30 tampons from 14 brands.[5] It did not test whether metals leave the tampon or enter the body. The US Food and Drug Administration has since said that the amount likely to be released during use is too small to cause harm.[3]"
+    },
+    {
+      "type": "note",
+      "style": "uncertain",
+      "body": "Independent research on long-term exposure from all menstrual products is limited. That includes the chemicals used in some pads and period underwear. More testing, and clearer labels, would help everyone choose."
+    },
+    {
+      "type": "text",
+      "heading": "Choosing",
+      "body": "Ask yourself: Do I have a private place to change? Clean water? Somewhere to dry things? What can I afford today, and over a year? How do I feel about something inside my body?\n\nMany people mix products, using different ones at night, for sport or on light days. You do not owe anyone an explanation for what you use. If cost is the problem, that is a policy failure. Read about [period poverty](bigger-picture/period-poverty.html)."
+    }
+  ],
+  "takeaways": [
+    "The best product is the one that fits your life.",
+    "Change tampons every 4 to 8 hours and use the lowest absorbency you need.",
+    "Know the signs of toxic shock syndrome. It is rare, and it is an emergency."
+  ],
+  "references": [
+    {
+      "text": "DeLoughery E, et al. (2024). Red blood cell capacity of modern menstrual products: considerations for assessing heavy menstrual bleeding. BMJ Sexual & Reproductive Health, 50.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/37550075/"
+    },
+    {
+      "text": "NHS. Toxic shock syndrome.",
+      "link": "https://www.nhs.uk/conditions/toxic-shock-syndrome/"
+    },
+    {
+      "text": "U.S. Food and Drug Administration. The facts on tampons and tampon safety.",
+      "link": "https://www.fda.gov/consumers/consumer-updates/facts-tampons-and-tampon-safety"
+    },
+    {
+      "text": "van Eijk AM, et al. (2019). Menstrual cup use, leakage, acceptability, safety, and availability: a systematic review and meta-analysis. The Lancet Public Health, 4.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/31324419/"
+    },
+    {
+      "text": "Shearston JA, et al. (2024). Tampons as a source of exposure to metal(loid)s. Environment International, 190.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/38963987/"
+    }
+  ],
+  "related": [
+    "stories/products-history.html",
+    "bigger-picture/period-poverty.html",
+    "explore/first-periods.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "menstrual products pads tampons cup disc period underwear cloth reusable toxic shock syndrome tss how often change tampon which product is best"
+}

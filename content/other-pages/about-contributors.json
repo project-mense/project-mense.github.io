@@ -1,0 +1,34 @@
+{
+  "name": "About: Contributors, page text",
+  "file": "about/contributors.html",
+  "description": "The people behind MENSE.: Anushree Joshi and Sahana Suresh.",
+  "card_title": "",
+  "card_text": "",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Contributors"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Contributors”",
+      "text": "MENSE. began as a CAS project. CAS stands for creativity, activity, service, and it is part of the International Baccalaureate Diploma Programme."
+    },
+    {
+      "id": "t3",
+      "where": "Heading",
+      "text": "Who else belongs here"
+    },
+    {
+      "id": "t4",
+      "where": "Text, under “Who else belongs here”",
+      "text": "Clinicians who review our medical pages, translators, and people who correct our mistakes will be named here, with their permission. Nobody has reviewed the medical content yet, so nobody is listed."
+    },
+    {
+      "id": "t5",
+      "where": "Link or button, under “Who else belongs here”",
+      "text": "Read our editorial standards"
+    }
+  ]
+}

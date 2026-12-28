@@ -1,0 +1,79 @@
+{
+  "name": "Stories: section page",
+  "file": "stories/index.html",
+  "description": "Reported stories from the history and politics of menstruation, plus guides for recording your own.",
+  "card_title": "",
+  "card_text": "",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Stories"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Stories”",
+      "text": "Reported pieces about people, campaigns and mistakes. Every fact is sourced, and nobody has been made up."
+    },
+    {
+      "id": "t3",
+      "where": "Card text, under “Stories”",
+      "text": "The flowers that blamed women"
+    },
+    {
+      "id": "t4",
+      "where": "Card text, under “Stories”",
+      "text": "In 1920 a respected doctor announced that menstruating women gave off a poison. Science took decades to let the idea go."
+    },
+    {
+      "id": "t5",
+      "where": "Card text, under “Stories”",
+      "text": "Read the story, 3 minutes"
+    },
+    {
+      "id": "t6",
+      "where": "Card text, under “Stories”",
+      "text": "One hundred tampons for a week in space"
+    },
+    {
+      "id": "t7",
+      "where": "Card text, under “Stories”",
+      "text": "NASA had a question for Sally Ride."
+    },
+    {
+      "id": "t8",
+      "where": "Card text, under “Stories”",
+      "text": "The country that made it a right"
+    },
+    {
+      "id": "t9",
+      "where": "Card text, under “Stories”",
+      "text": "How Scotland wrote free period products into law, and what the law really says."
+    },
+    {
+      "id": "t10",
+      "where": "Card text, under “Stories”",
+      "text": "Bandages, belts and a stolen chance"
+    },
+    {
+      "id": "t11",
+      "where": "Card text, under “Stories”",
+      "text": "The inventors behind the products, including one a company walked away from."
+    },
+    {
+      "id": "t12",
+      "where": "Heading",
+      "text": "The voices that are missing"
+    },
+    {
+      "id": "t13",
+      "where": "Text, under “The voices that are missing”",
+      "text": "We have not published personal stories yet, because we have not collected any. When we do, they will be real, shared with consent, and kept separate from medical evidence."
+    },
+    {
+      "id": "t14",
+      "where": "Link or button, under “The voices that are missing”",
+      "text": "See the open call and interview guides"
+    }
+  ]
+}

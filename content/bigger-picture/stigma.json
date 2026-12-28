@@ -1,0 +1,84 @@
+{
+  "title": "Why we whisper",
+  "short_title": "Stigma and taboo",
+  "description": "How menstrual stigma works, what it costs, and how silence is learned and unlearned.",
+  "intro": "The pad hidden up a sleeve. The code word. The blue liquid in the commercial. Nobody sat us down and taught us this, but almost everyone knows it.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "stigma",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "An old idea with modern habits",
+      "body": "People have attached fear to menstruation for a very long time. In the first century, the Roman writer Pliny the Elder claimed it could sour wine and make crops barren.[1] In the 1920s, researchers tried to prove that menstruating women gave off a plant poison. ([That story is here](stories/menotoxin.html).)\n\nThe claims have faded. The habits have not. We still lower our voices."
+    },
+    {
+      "type": "text",
+      "heading": "How stigma works",
+      "body": "Stigma does not need cruelty. It works through small, ordinary things:\n\n- **Euphemism**, which teaches that the real word is not polite\n- **Concealment**, which teaches that being found out would be shameful\n- **Jokes**, which teach that anger or pain can be dismissed\n- **Silence**, which teaches that there is nothing to say\n\nIn a Dutch survey of 32,748 women and girls, only one in five of those who called in sick because of their period told their employer or school the reason.[2]"
+    },
+    {
+      "type": "text",
+      "heading": "What it costs",
+      "body": "Shame delays care. People put up with pain and heavy bleeding because they do not know it is unusual, or cannot imagine saying it aloud. It shapes research and budgets too, since it is hard to fund what no one will name.\n\nA review of 76 studies in low- and middle-income countries found that stigma was a root of many other problems. It limited what people knew, what support they received and what they were allowed to do.[3]"
+    },
+    {
+      "type": "text",
+      "heading": "When silence becomes danger",
+      "body": "In parts of western Nepal, some communities have practiced chhaupadi, in which people who are menstruating sleep outside the home, sometimes in a hut or animal shed. People have died there from smoke, cold and animal attacks. In 2017 Nepal made it a crime to force someone into it, with up to three months in jail or a fine.[4] A study carried out afterward found that knowing about the law did not reliably change what people did.[5]\n\nIt would be easy to end the story there, with a distant practice and a feeling of relief. But the logic is familiar: menstruation is something to be kept apart. The degree is very different. The idea is related."
+    },
+    {
+      "type": "text",
+      "heading": "Culture is not the enemy",
+      "body": "Many cultures and faiths have practices around menstruation. Some people find rest, privacy or meaning in them. Others feel excluded. Both can be true in the same family. The questions worth asking are simple: **Is it safe? Is it chosen? Can a person say no?**"
+    },
+    {
+      "type": "note",
+      "style": "plain",
+      "body": "Some traditions celebrate a first period with food, gifts, songs or ceremony. Welcoming menstruation is as old as fearing it."
+    },
+    {
+      "type": "text",
+      "heading": "Unlearning it",
+      "body": "- Say “period”, without a pause before it.\n- Carry a pad in your hand.\n- Do not ask whether someone’s mood is “that time of the month”.\n- Tell young people before they need to know.\n- If you manage people, make it possible to say why they need a break, and also possible not to."
+    }
+  ],
+  "takeaways": [
+    "Stigma works through ordinary habits such as euphemism, jokes and silence.",
+    "It delays care, limits research and can put people in danger.",
+    "Laws matter, but on their own they do not change beliefs."
+  ],
+  "references": [
+    {
+      "text": "Popular Science. How WWI and WWII revolutionized period products.",
+      "link": "https://www.popsci.com/health/period-product-history/"
+    },
+    {
+      "text": "Schoep ME, et al. (2019). Productivity loss due to menstruation-related symptoms: a nationwide cross-sectional survey among 32 748 women. BMJ Open, 9.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/31248919/"
+    },
+    {
+      "text": "Hennegan J, et al. (2019). Women’s and girls’ experiences of menstruation in low- and middle-income countries: a systematic review and qualitative metasynthesis. PLoS Medicine, 16.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/31095568/"
+    },
+    {
+      "text": "NPR (2017). Law in Nepal sets penalties for forcing a woman into a menstrual shed.",
+      "link": "https://www.npr.org/sections/goatsandsoda/2017/08/10/542585664/law-in-nepal-sets-penalties-for-forcing-a-woman-into-a-menstrual-shed"
+    },
+    {
+      "text": "Study of chhaupadi knowledge and practice in Nepal after criminalization. PubMed Central, PMC6287853.",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6287853/"
+    }
+  ],
+  "related": [
+    "stories/menotoxin.html",
+    "bigger-picture/menstrual-education.html",
+    "stories/one-hundred-tampons.html"
+  ],
+  "health_information": false,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "stigma taboo shame religion culture chhaupadi euphemism advertising blue liquid embarrassed"
+}

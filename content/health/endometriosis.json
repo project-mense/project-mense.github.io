@@ -1,0 +1,95 @@
+{
+  "title": "Endometriosis, explained",
+  "short_title": "Endometriosis",
+  "description": "What endometriosis is, how it feels, why diagnosis takes so long, and what treatment can and cannot do.",
+  "intro": "It affects about one in ten women of reproductive age. Many wait years to hear its name.",
+  "show": true,
+  "updated": "2026-12-28",
+  "illustration": "endometriosis",
+  "photo": "",
+  "photo_alt": "",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "What is endometriosis?",
+      "body": "Endometriosis is a disease in which tissue similar to the lining of the uterus grows outside it, causing inflammation and sometimes scar tissue.[1] It is most often found in the pelvis: on the ovaries, the fallopian tubes and the lining of the pelvic cavity. It can also affect the bowel and bladder and, less often, places such as the chest.[2]"
+    },
+    {
+      "type": "definition",
+      "term": "Lesion",
+      "meaning": "An area of abnormal tissue. In endometriosis, lesions vary in size, depth and color."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "The World Health Organization estimates that it affects about 10% of women and girls of reproductive age, or 190 million people. It can also affect transgender men and non-binary people.[1]"
+    },
+    {
+      "type": "diagram",
+      "diagram": "anatomy",
+      "caption": "**Where the uterus and its neighbors sit.** Endometriosis is most often found around the ovaries, tubes and surrounding pelvis, outside the uterus itself."
+    },
+    {
+      "type": "text",
+      "heading": "How it can feel",
+      "body": "- Severe period pain that stops normal activity\n- Pelvic or back pain at any time of the month\n- Pain during or after sex\n- Pain when urinating or having a bowel movement\n- Heavy periods\n- Exhaustion\n- Difficulty becoming pregnant[2, 1]\n\nSome people have no symptoms. The amount of pain does not reliably match the amount of disease: small lesions can hurt a great deal, and extensive ones may not.[3]"
+    },
+    {
+      "type": "text",
+      "heading": "Why diagnosis takes so long",
+      "body": "WHO puts the average time to diagnosis at 4 to 12 years.[1] A 2025 review of recent studies found figures between 0.3 and 12 years, depending on the country and on how delay was measured.[4]\n\nThe reasons add up. Symptoms overlap with other conditions. Pain is dismissed as normal. Specialists are scarce. And many people have never heard of the disease, so they do not know to ask."
+    },
+    {
+      "type": "text",
+      "heading": "How it is diagnosed",
+      "body": "A clinician starts with your history. An ultrasound or MRI can show some types of endometriosis, but a normal scan does not rule it out. Laparoscopy, a form of keyhole surgery, can confirm it.[2, 1] Treatment can often begin on the basis of symptoms, without waiting for surgery.[3]"
+    },
+    {
+      "type": "text",
+      "heading": "What treatment can do",
+      "body": "There is no known cure. Treatment aims to control symptoms.[1]\n\n- **Pain relief**, usually starting with anti-inflammatory medicines\n- **Hormonal treatment**, to reduce or stop bleeding and slow lesion activity\n- **Surgery**, to remove lesions. It can help, though symptoms may come back\n- **Fertility support**, if needed\n- **Physical therapy, mental health care and pain management**, as part of wider support\n\nPregnancy is not a treatment, and neither is a hysterectomy guaranteed to end the pain."
+    },
+    {
+      "type": "note",
+      "style": "uncertain",
+      "body": "The cause is unknown. Retrograde menstruation, genetics, the immune system and inflammation are all being studied. Research into simple, non-surgical tests is active but not yet settled."
+    },
+    {
+      "type": "text",
+      "heading": "If you recognize yourself here",
+      "body": "Write down your symptoms, when they happen and what they stop you from doing. Use the word: “Could this be endometriosis?” If your symptoms continue after treatment, ask about seeing a specialist. [Prepare for your appointment](health/seeking-care.html#preparing-for-an-appointment)."
+    }
+  ],
+  "takeaways": [
+    "Tissue similar to the uterine lining grows outside the uterus and causes inflammation.",
+    "A normal scan does not rule it out.",
+    "There is no cure yet, but there are treatments, and you can ask for them."
+  ],
+  "references": [
+    {
+      "text": "World Health Organization. Endometriosis: fact sheet.",
+      "link": "https://www.who.int/news-room/fact-sheets/detail/endometriosis"
+    },
+    {
+      "text": "NHS. Endometriosis.",
+      "link": "https://www.nhs.uk/conditions/endometriosis/"
+    },
+    {
+      "text": "Zondervan KT, Becker CM, Missmer SA. (2020). Endometriosis. New England Journal of Medicine, 382.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/32212520/"
+    },
+    {
+      "text": "De Corte P, et al. (2025). Time to diagnose endometriosis: current status, challenges and regional characteristics. A systematic literature review. BJOG, 132.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/39373298/"
+    }
+  ],
+  "related": [
+    "health/period-pain.html",
+    "bigger-picture/healthcare-and-research.html",
+    "health/seeking-care.html"
+  ],
+  "health_information": true,
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "search_words": "what is endometriosis endo symptoms diagnosis laparoscopy treatment infertility pain"
+}

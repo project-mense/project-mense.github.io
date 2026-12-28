@@ -1,0 +1,524 @@
+{
+  "name": "Learn: Cycle Lab",
+  "file": "learn/cycle-lab.html",
+  "description": "An interactive atlas of the menstrual cycle. Turn the dial to see hormones, the ovary and the uterine lining change together, and adjust the cycle length.",
+  "card_title": "The Cycle Lab",
+  "card_text": "Turn a dial through the cycle and see hormones, ovary and lining move together.",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "The Cycle Lab"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “The Cycle Lab”",
+      "text": "Turn the dial, drag the slider, or pick a phase. Everything on this page moves together. The curves show typical shape and timing. They are not measurements, and no two people’s are the same."
+    },
+    {
+      "id": "t3",
+      "where": "Text, under “The Cycle Lab”",
+      "text": "Change the length and watch where the extra days go. This is a model to explore, not a tracker. Nothing you do here is saved or sent."
+    },
+    {
+      "id": "t4",
+      "where": "Text, under “The Cycle Lab”",
+      "text": "Hormones"
+    },
+    {
+      "id": "t5",
+      "where": "Text, under “The Cycle Lab”",
+      "text": "Ovary"
+    },
+    {
+      "id": "t6",
+      "where": "Text, under “The Cycle Lab”",
+      "text": "Uterine lining"
+    },
+    {
+      "id": "t7",
+      "where": "Heading",
+      "text": "Menstruation"
+    },
+    {
+      "id": "t8",
+      "where": "Text, under “Menstruation”",
+      "text": "Around days 1 to 5"
+    },
+    {
+      "id": "t9",
+      "where": "Text, under “Menstruation”",
+      "text": "Day 1 of a cycle is the first day of bleeding. With no pregnancy, progesterone and estrogen have fallen, and the upper layer of the uterine lining can no longer be maintained. It breaks down and leaves through the cervix and vagina along with blood and mucus."
+    },
+    {
+      "id": "t10",
+      "where": "Label, under “Menstruation”",
+      "text": "Hormones"
+    },
+    {
+      "id": "t11",
+      "where": "Text, under “Menstruation”",
+      "text": "Estrogen and progesterone are both low. Without them holding it back, the pituitary gland starts releasing a little more FSH."
+    },
+    {
+      "id": "t12",
+      "where": "Label, under “Menstruation”",
+      "text": "Ovaries"
+    },
+    {
+      "id": "t13",
+      "where": "Text, under “Menstruation”",
+      "text": "A group of small follicles, each holding an immature egg, begins to respond to FSH. The next cycle is already starting while this period is still going on."
+    },
+    {
+      "id": "t14",
+      "where": "Label, under “Menstruation”",
+      "text": "Uterine lining"
+    },
+    {
+      "id": "t15",
+      "where": "Text, under “Menstruation”",
+      "text": "The upper (functional) layer sheds. The deeper (basal) layer stays in place, and repair begins within days, before bleeding has even stopped."
+    },
+    {
+      "id": "t16",
+      "where": "Small heading",
+      "text": "Words to know"
+    },
+    {
+      "id": "t17",
+      "where": "Label, under “Words to know”",
+      "text": "Menses"
+    },
+    {
+      "id": "t18",
+      "where": "Text, under “Words to know”",
+      "text": "The bleeding itself. Another word for a period."
+    },
+    {
+      "id": "t19",
+      "where": "Label, under “Words to know”",
+      "text": "Prostaglandins"
+    },
+    {
+      "id": "t20",
+      "where": "Text, under “Words to know”",
+      "text": "Chemicals released by the lining that make the uterus contract. High amounts are linked to cramps."
+    },
+    {
+      "id": "t21",
+      "where": "Label, under “Words to know”",
+      "text": "Functional layer"
+    },
+    {
+      "id": "t22",
+      "where": "Text, under “Words to know”",
+      "text": "The part of the lining that grows and sheds each cycle."
+    },
+    {
+      "id": "t23",
+      "where": "Small heading",
+      "text": "Worth remembering"
+    },
+    {
+      "id": "t24",
+      "where": "Text, under “Worth remembering”",
+      "text": "Bleeding for up to 8 days is within the typical range for adults. The follicular phase technically begins on day 1 too, so these two phases overlap."
+    },
+    {
+      "id": "t25",
+      "where": "Heading",
+      "text": "Follicular phase"
+    },
+    {
+      "id": "t26",
+      "where": "Text, under “Follicular phase”",
+      "text": "From day 1 until ovulation; shown here after bleeding ends"
+    },
+    {
+      "id": "t27",
+      "where": "Text, under “Follicular phase”",
+      "text": "Follicles compete, and usually one takes the lead. As it grows it makes more and more estrogen, which rebuilds the lining. This is the part of the cycle that varies most from person to person and month to month."
+    },
+    {
+      "id": "t28",
+      "where": "Label, under “Follicular phase”",
+      "text": "Hormones"
+    },
+    {
+      "id": "t29",
+      "where": "Text, under “Follicular phase”",
+      "text": "Estrogen climbs. FSH dips as estrogen rises, which starves the smaller follicles and leaves one dominant."
+    },
+    {
+      "id": "t30",
+      "where": "Label, under “Follicular phase”",
+      "text": "Ovaries"
+    },
+    {
+      "id": "t31",
+      "where": "Text, under “Follicular phase”",
+      "text": "The dominant follicle fills with fluid and grows to roughly 2 centimeters across before ovulation. The others stop growing and are reabsorbed."
+    },
+    {
+      "id": "t32",
+      "where": "Label, under “Follicular phase”",
+      "text": "Uterine lining"
+    },
+    {
+      "id": "t33",
+      "where": "Text, under “Follicular phase”",
+      "text": "Estrogen drives regrowth. The lining thickens from a few millimeters to around 10, and its glands and blood vessels lengthen."
+    },
+    {
+      "id": "t34",
+      "where": "Small heading",
+      "text": "Words to know"
+    },
+    {
+      "id": "t35",
+      "where": "Label, under “Words to know”",
+      "text": "Follicle"
+    },
+    {
+      "id": "t36",
+      "where": "Text, under “Words to know”",
+      "text": "A fluid-filled sac in the ovary that contains an immature egg."
+    },
+    {
+      "id": "t37",
+      "where": "Label, under “Words to know”",
+      "text": "FSH"
+    },
+    {
+      "id": "t38",
+      "where": "Text, under “Words to know”",
+      "text": "Follicle-stimulating hormone, released by the pituitary gland at the base of the brain."
+    },
+    {
+      "id": "t39",
+      "where": "Label, under “Words to know”",
+      "text": "Proliferative phase"
+    },
+    {
+      "id": "t40",
+      "where": "Text, under “Words to know”",
+      "text": "The same days seen from the lining’s point of view: a time of growth."
+    },
+    {
+      "id": "t41",
+      "where": "Small heading",
+      "text": "Worth remembering"
+    },
+    {
+      "id": "t42",
+      "where": "Text, under “Worth remembering”",
+      "text": "If ovulation comes late, the period comes late too. A stressful month, illness or travel can stretch this phase."
+    },
+    {
+      "id": "t43",
+      "where": "Heading",
+      "text": "Ovulation"
+    },
+    {
+      "id": "t44",
+      "where": "Text, under “Ovulation”",
+      "text": "Around day 14 in a 28-day example; earlier or later in others"
+    },
+    {
+      "id": "t45",
+      "where": "Text, under “Ovulation”",
+      "text": "Sustained high estrogen flips from restraining the pituitary to stimulating it. LH surges, and roughly a day and a half after the surge begins the dominant follicle opens and releases its egg into the reach of the fallopian tube."
+    },
+    {
+      "id": "t46",
+      "where": "Label, under “Ovulation”",
+      "text": "Hormones"
+    },
+    {
+      "id": "t47",
+      "where": "Text, under “Ovulation”",
+      "text": "LH spikes sharply, with a smaller FSH peak alongside it. Estrogen peaks just before the surge and then drops."
+    },
+    {
+      "id": "t48",
+      "where": "Label, under “Ovulation”",
+      "text": "Ovaries"
+    },
+    {
+      "id": "t49",
+      "where": "Text, under “Ovulation”",
+      "text": "The follicle wall opens and the egg is released. It can be fertilized for up to about 24 hours."
+    },
+    {
+      "id": "t50",
+      "where": "Label, under “Ovulation”",
+      "text": "Uterine lining"
+    },
+    {
+      "id": "t51",
+      "where": "Text, under “Ovulation”",
+      "text": "The lining is thick and ready to respond to progesterone. Cervical mucus turns clear, wet and stretchy, which helps sperm survive."
+    },
+    {
+      "id": "t52",
+      "where": "Small heading",
+      "text": "Words to know"
+    },
+    {
+      "id": "t53",
+      "where": "Label, under “Words to know”",
+      "text": "LH surge"
+    },
+    {
+      "id": "t54",
+      "where": "Text, under “Words to know”",
+      "text": "The rapid rise in luteinizing hormone that triggers ovulation."
+    },
+    {
+      "id": "t55",
+      "where": "Label, under “Words to know”",
+      "text": "Ovum"
+    },
+    {
+      "id": "t56",
+      "where": "Text, under “Words to know”",
+      "text": "The egg cell released by the ovary."
+    },
+    {
+      "id": "t57",
+      "where": "Label, under “Words to know”",
+      "text": "Mittelschmerz"
+    },
+    {
+      "id": "t58",
+      "where": "Text, under “Words to know”",
+      "text": "German for “middle pain”: a brief one-sided twinge some people feel around ovulation."
+    },
+    {
+      "id": "t59",
+      "where": "Small heading",
+      "text": "Worth remembering"
+    },
+    {
+      "id": "t60",
+      "where": "Text, under “Worth remembering”",
+      "text": "Sperm can survive for several days, so pregnancy is possible from sex in the days before ovulation as well as on the day itself."
+    },
+    {
+      "id": "t61",
+      "where": "Heading",
+      "text": "Luteal phase"
+    },
+    {
+      "id": "t62",
+      "where": "Text, under “Luteal phase”",
+      "text": "From ovulation until the next period; most often 11 to 17 days"
+    },
+    {
+      "id": "t63",
+      "where": "Text, under “Luteal phase”",
+      "text": "The emptied follicle becomes a temporary gland called the corpus luteum. It makes progesterone, which prepares the lining for a possible pregnancy. If none begins, the corpus luteum fades after about two weeks, hormones fall, and a new cycle starts."
+    },
+    {
+      "id": "t64",
+      "where": "Label, under “Luteal phase”",
+      "text": "Hormones"
+    },
+    {
+      "id": "t65",
+      "where": "Text, under “Luteal phase”",
+      "text": "Progesterone rises to its peak about a week after ovulation. Estrogen makes a second, gentler rise. Both then fall, and that fall is the signal for a period."
+    },
+    {
+      "id": "t66",
+      "where": "Label, under “Luteal phase”",
+      "text": "Ovaries"
+    },
+    {
+      "id": "t67",
+      "where": "Text, under “Luteal phase”",
+      "text": "The corpus luteum does its work and then shrinks into a small scar, unless pregnancy hormone (hCG) keeps it going."
+    },
+    {
+      "id": "t68",
+      "where": "Label, under “Luteal phase”",
+      "text": "Uterine lining"
+    },
+    {
+      "id": "t69",
+      "where": "Text, under “Luteal phase”",
+      "text": "Growth slows and the lining matures. Glands coil and begin to secrete, and spiral arteries become more twisted."
+    },
+    {
+      "id": "t70",
+      "where": "Small heading",
+      "text": "Words to know"
+    },
+    {
+      "id": "t71",
+      "where": "Label, under “Words to know”",
+      "text": "Corpus luteum"
+    },
+    {
+      "id": "t72",
+      "where": "Text, under “Words to know”",
+      "text": "Latin for “yellow body”. The gland a follicle turns into after ovulation."
+    },
+    {
+      "id": "t73",
+      "where": "Label, under “Words to know”",
+      "text": "Secretory phase"
+    },
+    {
+      "id": "t74",
+      "where": "Text, under “Words to know”",
+      "text": "The same days seen from the lining, when its glands release nutrients."
+    },
+    {
+      "id": "t75",
+      "where": "Label, under “Words to know”",
+      "text": "hCG"
+    },
+    {
+      "id": "t76",
+      "where": "Text, under “Words to know”",
+      "text": "Human chorionic gonadotropin, the hormone that pregnancy tests detect."
+    },
+    {
+      "id": "t77",
+      "where": "Small heading",
+      "text": "Worth remembering"
+    },
+    {
+      "id": "t78",
+      "where": "Text, under “Worth remembering”",
+      "text": "This phase is steadier in length than the first half of the cycle, though not a fixed 14 days for everyone. Premenstrual symptoms, when they occur, appear here."
+    },
+    {
+      "id": "t79",
+      "where": "Heading",
+      "text": "Twenty-eight days is an example, not a rule"
+    },
+    {
+      "id": "t80",
+      "where": "Text, under “Twenty-eight days is an example, not a rule”",
+      "text": "In a study of more than 600,000 cycles recorded in an app, the average was 29.3 days, and many people’s cycles changed length from one month to the next.[3] International guidance treats 24 to 38 days as typical for adults.[4]"
+    },
+    {
+      "id": "t81",
+      "where": "Text, under “Twenty-eight days is an example, not a rule”",
+      "text": "Most of the difference between a short and a long cycle comes before ovulation. That is why ovulation cannot be predicted reliably just by counting to 14."
+    },
+    {
+      "id": "t82",
+      "where": "Link or button, under “Twenty-eight days is an example, not a rule”",
+      "text": "Read the full article on the cycle"
+    },
+    {
+      "id": "t83",
+      "where": "Card text, under “Twenty-eight days is an example, not a rule”",
+      "text": "Menstruation"
+    },
+    {
+      "id": "t84",
+      "where": "Card text, under “Twenty-eight days is an example, not a rule”",
+      "text": "Follicular phase"
+    },
+    {
+      "id": "t85",
+      "where": "Card text, under “Twenty-eight days is an example, not a rule”",
+      "text": "Ovulation"
+    },
+    {
+      "id": "t86",
+      "where": "Card text, under “Twenty-eight days is an example, not a rule”",
+      "text": "Luteal phase"
+    },
+    {
+      "id": "t87",
+      "where": "Heading",
+      "text": "What this model leaves out"
+    },
+    {
+      "id": "t88",
+      "where": "Text, under “What this model leaves out”",
+      "text": "The Cycle Lab shows a cycle with ovulation and no hormonal contraception. Many real cycles differ. Some have no ovulation at all, especially in the first years of periods and the years before menopause. Pills, implants, injections and hormonal IUDs change the pattern or pause it."
+    },
+    {
+      "id": "t89",
+      "where": "Text, under “What this model leaves out”",
+      "text": "The hormone lines are each drawn against their own maximum so that their timing can be compared. In the bloodstream, they are measured in different units and very different amounts. Lining thickness is approximate and varies between people."
+    },
+    {
+      "id": "t90",
+      "where": "Link or button, under “What this model leaves out”",
+      "text": "When cycles do not follow the pattern"
+    },
+    {
+      "id": "t91",
+      "where": "Heading",
+      "text": "Sources and references"
+    },
+    {
+      "id": "t92",
+      "where": "List item, under “Sources and references”",
+      "text": "Reed BG, Carr BR. The normal menstrual cycle and the control of ovulation. Endotext, NCBI Bookshelf. [ncbi.nlm.nih.gov/books/NBK279054](https://www.ncbi.nlm.nih.gov/books/NBK279054/)"
+    },
+    {
+      "id": "t93",
+      "where": "List item, under “Sources and references”",
+      "text": "Thiyagarajan DK, Basit H, Jeanmonod R. Physiology, menstrual cycle. StatPearls, NCBI Bookshelf. [ncbi.nlm.nih.gov/books/NBK500020](https://www.ncbi.nlm.nih.gov/books/NBK500020/)"
+    },
+    {
+      "id": "t94",
+      "where": "List item, under “Sources and references”",
+      "text": "Bull JR, et al. (2019). Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles. NPJ Digital Medicine, 2. [pubmed.ncbi.nlm.nih.gov/31482137](https://pubmed.ncbi.nlm.nih.gov/31482137/)"
+    },
+    {
+      "id": "t95",
+      "where": "List item, under “Sources and references”",
+      "text": "Munro MG, et al. (2018). The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes. International Journal of Gynecology & Obstetrics, 143. [pubmed.ncbi.nlm.nih.gov/30198563](https://pubmed.ncbi.nlm.nih.gov/30198563/)"
+    },
+    {
+      "id": "t96",
+      "where": "List item, under “Sources and references”",
+      "text": "Baerwald AR, Adams GP, Pierson RA. (2012). Ovarian antral folliculogenesis during the human menstrual cycle: a review. Human Reproduction Update, 18. [pubmed.ncbi.nlm.nih.gov/22068695](https://pubmed.ncbi.nlm.nih.gov/22068695/)"
+    },
+    {
+      "id": "t97",
+      "where": "List item, under “Sources and references”",
+      "text": "Jabbour HN, et al. (2006). Endocrine regulation of menstruation. Endocrine Reviews, 27. [pubmed.ncbi.nlm.nih.gov/16160098](https://pubmed.ncbi.nlm.nih.gov/16160098/)"
+    },
+    {
+      "id": "t98",
+      "where": "List item, under “Sources and references”",
+      "text": "Critchley HOD, et al. (2020). Menstruation: science and society. American Journal of Obstetrics and Gynecology, 223. [pubmed.ncbi.nlm.nih.gov/32707266](https://pubmed.ncbi.nlm.nih.gov/32707266/)"
+    },
+    {
+      "id": "t99",
+      "where": "Text, under “Sources and references”",
+      "text": "**Medical disclaimer.** MENSE. provides general education. It is not a medical provider, and nothing here replaces advice from a qualified health professional. The Cycle Lab must not be used to avoid or plan a pregnancy."
+    },
+    {
+      "id": "t100",
+      "where": "Heading",
+      "text": "Keep exploring"
+    },
+    {
+      "id": "t101",
+      "where": "Card text, under “Keep exploring”",
+      "text": "Hormone Visualizer"
+    },
+    {
+      "id": "t102",
+      "where": "Card text, under “Keep exploring”",
+      "text": "Isolate each hormone and follow the chain of cause and effect."
+    },
+    {
+      "id": "t103",
+      "where": "Card text, under “Keep exploring”",
+      "text": "Open"
+    }
+  ]
+}

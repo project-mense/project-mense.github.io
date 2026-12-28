@@ -1,0 +1,104 @@
+{
+  "name": "Learn: section page",
+  "file": "learn/index.html",
+  "description": "Interactive tools for understanding the menstrual cycle: the Cycle Lab, Anatomy Lab, Hormone Visualizer, Myth vs. Fact, a quiz and a glossary.",
+  "card_title": "",
+  "card_text": "",
+  "text": [
+    {
+      "id": "t1",
+      "where": "Main title",
+      "text": "Learn"
+    },
+    {
+      "id": "t2",
+      "where": "Text, under “Learn”",
+      "text": "Turn things, test yourself, look up the words. Nothing here asks who you are or saves what you do."
+    },
+    {
+      "id": "t3",
+      "where": "Heading",
+      "text": "The Cycle Lab"
+    },
+    {
+      "id": "t4",
+      "where": "Text, under “The Cycle Lab”",
+      "text": "An interactive atlas of the menstrual cycle. Pick a day, stretch the cycle from 21 to 35 days, and see what changes and what stays the same."
+    },
+    {
+      "id": "t5",
+      "where": "Link or button, under “The Cycle Lab”",
+      "text": "Start turning"
+    },
+    {
+      "id": "t6",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "The Anatomy Lab"
+    },
+    {
+      "id": "t7",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "Six structures, one drawing. Learn them, then hide the labels."
+    },
+    {
+      "id": "t8",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "Find your way around"
+    },
+    {
+      "id": "t9",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "Hormone Visualizer"
+    },
+    {
+      "id": "t10",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "Isolate one hormone or follow the chain of cause and effect."
+    },
+    {
+      "id": "t11",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "See the curves"
+    },
+    {
+      "id": "t12",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "Myth vs. Fact"
+    },
+    {
+      "id": "t13",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "Twelve claims. You decide first."
+    },
+    {
+      "id": "t14",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "Make your call"
+    },
+    {
+      "id": "t15",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "Knowledge Quiz"
+    },
+    {
+      "id": "t16",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "Ten questions with explanations. Nothing saved, no email needed."
+    },
+    {
+      "id": "t17",
+      "where": "Card text, under “The Cycle Lab”",
+      "text": "Take the quiz"
+    },
+    {
+      "id": "t18",
+      "where": "Link or button, under “The Cycle Lab”",
+      "text": "Menstrual Glossary"
+    },
+    {
+      "id": "t19",
+      "where": "Text, under “The Cycle Lab”",
+      "text": "From [amenorrhea](learn/glossary.html#gl-A) to [withdrawal bleed](learn/glossary.html#gl-W): the words in plain language, so that you can use them in a clinic, a classroom or an argument."
+    }
+  ]
+}
