@@ -619,6 +619,8 @@ content:
     type: collection
     path: content/other-pages
     subfolders: false
+    filename: "{primary}.json"
+    format: json
     operations: false
     view:
       primary: name
